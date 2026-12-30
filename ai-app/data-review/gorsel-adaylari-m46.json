@@ -1,0 +1,134 @@
+{
+  "aciklama": "M46 — Tavada Tavuk (Liman AVM) görsellerini markanın GERÇEK menü tarzına yaklaştırmak için ADAY fotoğraflar (Pexels Lisansı: ücretsiz, ticari kullanım ve düzenleme serbest). Araştırma (26.12.2026): marka; köri, kremalı mantar, cheddar, barbekü, peri peri gibi soslarla tavada tavuk bonfileyi pesto soslu makarna ve salata ile servis ediyor; ayrıca çıtır küp/popcorn tavuk, tavuklu penne ve ızgaralar var (kaynak: markanın başka şubelerinin Migros Yemek ve Yemeksepeti sayfaları). İşletmenin ve platformların KENDİ fotoğrafları izinsiz kullanılamadığı için alınmadı. Adaylar yalnız başlık/açıklama metnine göre seçildi; indirildikten sonra tek tek GÖZLE incelenir (marka/yazı içeren, kişi görünen ya da ürünü yanlış gösteren kullanılmaz). Seçilenler data-review/gorsel-kaynaklari.json dosyasına işlenir; hepsi TEMSİLİ görseldir.",
+  "secildi": "2026-12-26",
+  "adaylar": [
+    {
+      "file": "tt-tava-a.jpg",
+      "icin": "İşletme kapağı / soslu tavuk tavalar — soslu tavuk + makarna + salata aynı tabakta (markanın servis biçimi)",
+      "pexelsId": 23996341,
+      "page": "https://www.pexels.com/photo/23996341/",
+      "download": "https://images.pexels.com/photos/23996341/pexels-photo-23996341.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-tava-b.jpg",
+      "icin": "Mantar Tarlası (kremalı mantar soslu tavuk) — kremalı mantarlı tavuk tabağı",
+      "pexelsId": 31233887,
+      "page": "https://www.pexels.com/photo/31233887/",
+      "download": "https://images.pexels.com/photos/31233887/pexels-photo-31233887.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-tava-c.jpg",
+      "icin": "Köri soslu tavuk — kremalı köri soslu tavuk tabağı",
+      "pexelsId": 7111537,
+      "page": "https://www.pexels.com/photo/7111537/",
+      "download": "https://images.pexels.com/photos/7111537/pexels-photo-7111537.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-tava-d.jpg",
+      "icin": "Soslu tavuk — kremalı soslu tavuk, sebze ve salata",
+      "pexelsId": 23370999,
+      "page": "https://www.pexels.com/photo/23370999/",
+      "download": "https://images.pexels.com/photos/23370999/pexels-photo-23370999.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-tava-e.jpg",
+      "icin": "Soslu tavuk — kremalı tavuk, patates ve salata",
+      "pexelsId": 35872317,
+      "page": "https://www.pexels.com/photo/35872317/",
+      "download": "https://images.pexels.com/photos/35872317/pexels-photo-35872317.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-tava-f.jpg",
+      "icin": "Soslu bonfile — kremalı soslu tavuk göğsü",
+      "pexelsId": 8739084,
+      "page": "https://www.pexels.com/photo/8739084/",
+      "download": "https://images.pexels.com/photos/8739084/pexels-photo-8739084.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-tava-g.jpg",
+      "icin": "Soslu tavuk — kremalı soslu tavuk, patates ve sebze",
+      "pexelsId": 16845753,
+      "page": "https://www.pexels.com/photo/16845753/",
+      "download": "https://images.pexels.com/photos/16845753/pexels-photo-16845753.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-penne-a.jpg",
+      "icin": "Tavuklu penne — ızgara tavuklu kremalı makarna",
+      "pexelsId": 13294544,
+      "page": "https://www.pexels.com/photo/13294544/",
+      "download": "https://images.pexels.com/photos/13294544/pexels-photo-13294544.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-penne-b.jpg",
+      "icin": "Kremalı mantarlı tavuklu penne — tavuklu mantarlı kremalı makarna",
+      "pexelsId": 13294537,
+      "page": "https://www.pexels.com/photo/13294537/",
+      "download": "https://images.pexels.com/photos/13294537/pexels-photo-13294537.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-penne-c.jpg",
+      "icin": "Tavuklu penne — kremalı makarna üstünde dilimli tavuk",
+      "pexelsId": 33515064,
+      "page": "https://www.pexels.com/photo/33515064/",
+      "download": "https://images.pexels.com/photos/33515064/pexels-photo-33515064.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-penne-d.jpg",
+      "icin": "Tavuklu makarna — kasede tavuklu makarna",
+      "pexelsId": 9760210,
+      "page": "https://www.pexels.com/photo/9760210/",
+      "download": "https://images.pexels.com/photos/9760210/pexels-photo-9760210.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-citir-a.jpg",
+      "icin": "Çıtır küp tabağı — sos eşliğinde çıtır tavuk parçaları",
+      "pexelsId": 39853099,
+      "page": "https://www.pexels.com/photo/39853099/",
+      "download": "https://images.pexels.com/photos/39853099/pexels-photo-39853099.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-citir-b.jpg",
+      "icin": "Çıtır küp tabağı — sos ve domatesle çıtır tavuk",
+      "pexelsId": 31300944,
+      "page": "https://www.pexels.com/photo/31300944/",
+      "download": "https://images.pexels.com/photos/31300944/pexels-photo-31300944.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-citir-c.jpg",
+      "icin": "Popcorn tavuk — sepette popcorn tavuk",
+      "pexelsId": 28573376,
+      "page": "https://www.pexels.com/photo/28573376/",
+      "download": "https://images.pexels.com/photos/28573376/pexels-photo-28573376.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-citir-d.jpg",
+      "icin": "Çıtır küp tabağı — domates soslu çıtır tavuk",
+      "pexelsId": 39551220,
+      "page": "https://www.pexels.com/photo/39551220/",
+      "download": "https://images.pexels.com/photos/39551220/pexels-photo-39551220.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    },
+    {
+      "file": "tt-citir-e.jpg",
+      "icin": "Çıtır tavuk — tabakta çıtır tavuk parçaları",
+      "pexelsId": 33254639,
+      "page": "https://www.pexels.com/photo/33254639/",
+      "download": "https://images.pexels.com/photos/33254639/pexels-photo-33254639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+    }
+  ]
+}

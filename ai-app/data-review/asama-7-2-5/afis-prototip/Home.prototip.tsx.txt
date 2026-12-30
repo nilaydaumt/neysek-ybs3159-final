@@ -1,0 +1,538 @@
+/**
+ * Ana sayfa (Aşama 7.2.2 · premium tasarım).
+ * Sıra: logo + konum + profil → tarih ve karşılama → "Bugün ne yesek?" afişi → anlık arama → yemek türleri →
+ * günlük bütçe → Haftanın Öğrenci Dostu → sıradaki öğün → bütçeye uygun öneriler → restoranlar → Yemek Asistanı.
+ * Arama aynı ekranda çalışır (useSmartSearch, Aşama 7.1 motoru): yazınca/tür seçince sonuçlar burada görünür,
+ * diğer bölümler geçici olarak gizlenir; temizleyince ana sayfa geri gelir. Bütçe hesapları değişmedi (store/budget).
+ */
+import { useEffect, useRef, useState } from 'react';
+import { IS_DEMO, IS_PRESENTATION } from '../config/mode';
+import { useCatalogStatus } from '../features/catalog/loadCatalog';
+import { DishCard, FavButton } from '../components/cards';
+import { FoodImage, Logo } from '../components/common';
+import { HScroll } from '../components/HScroll';
+import { Icon } from '../components/Icon';
+import { useUI } from '../components/ui';
+import { RESTAURANTS } from '../data/restaurants';
+import { imagePosition, imageSrc } from '../data/images/registry';
+import { welcomeBurger800 } from '../data/images';
+import { HeroArt, WeeklyMedia, heroV, weeklyV } from './_bannerProto';
+import { mealKindForHour, proposeReplan, type MealStatus } from '../lib/budget';
+import type { MealKind } from '../domain/types';
+import { formatLongDate } from '../lib/date';
+import { formatTL, type Kurus } from '../lib/money';
+import { clearDrafts } from '../lib/onboardingDraft';
+import { mealPhotoKey } from '../lib/mealPhoto';
+import { LocationLayer } from '../features/location/LocationLayer';
+import { loadLocation, locationLabel } from '../features/location/locationStore';
+import { IcDown, IcPin } from '../features/location/icons';
+import { budgetContext, rankDishes } from '../lib/recommend';
+import { EXAMPLE_PROMPTS } from '../lib/assistant';
+import { navigate } from '../state/router';
+import { useApp } from '../state/store';
+import { ReviewBadge } from '../features/reviews/Reviews';
+import { useReviewData } from '../features/reviews/data';
+import { SearchBody, SearchBox, SearchFilterBar } from '../features/search/SearchScreen';
+import { useSmartSearch, type SmartSearch } from '../features/search/useSmartSearch';
+import { cachedIndex, loadSearchIndex, type LoadedIndex } from '../features/search/searchIndex';
+import { availableKinds } from '../features/search/foodKinds';
+import { representativeImage, venueSubtitle } from '../features/venues/format';
+import { KindIcon } from './home/KindIcon';
+
+const DAY_ORDER: MealKind[] = ['breakfast', 'lunch', 'coffee', 'snack', 'custom', 'dinner'];
+const isUpcoming = (k: MealKind) => k !== 'reserve' && DAY_ORDER.indexOf(k) >= DAY_ORDER.indexOf(mealKindForHour(new Date().getHours()));
+const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/** Rakam değişiminde kısa (220 ms) akıcı geçiş; hareket azaltmada anında */
+function useTween(value: number, ms = 220): number {
+  const [shown, setShown] = useState(value);
+  const from = useRef(value);
+  useEffect(() => {
+    if (reduced() || from.current === value) return void ((from.current = value), setShown(value));
+    const a = from.current;
+    const t0 = performance.now();
+    let raf = 0;
+    const step = (t: number) => {
+      const k = Math.min(1, (t - t0) / ms);
+      const v = Math.round(a + (value - a) * (1 - Math.pow(1 - k, 3)));
+      setShown(v);
+      if (k < 1) raf = requestAnimationFrame(step);
+      else from.current = value;
+    };
+    raf = requestAnimationFrame(step);
+    return () => {
+      cancelAnimationFrame(raf);
+      from.current = value;
+    };
+  }, [value, ms]);
+  return shown;
+}
+
+export function Home({ query = new URLSearchParams() }: { query?: URLSearchParams }) {
+  const { state } = useApp();
+  // Kayıtlı kullanıcıda görünen ad; ad yoksa (gerçek misafir) "Misafir"
+  const name = state.session?.name?.trim() || 'Misafir';
+  const greetName = name.toLocaleLowerCase('tr').replace(/(^|\s)(\S)/g, (_m, p: string, c: string) => p + c.toLocaleUpperCase('tr')) || 'Misafir';
+  const [loc, setLoc] = useState(() => loadLocation());
+  const [editLoc, setEditLoc] = useState(false);
+  const locLabel = locationLabel(loc);
+  useEffect(() => clearDrafts(), []); // başlangıç taslakları artık gerekmez
+  const s = useSmartSearch('/home', query);
+  const [filters, setFilters] = useState(s.filtersOn);
+  const searching = !IS_DEMO && s.active;
+
+  return (
+    <div className={'hm screen-in' + (searching ? ' is-searching' : '')}>
+      <svg className="hm__corner" viewBox="0 0 200 64" preserveAspectRatio="none" aria-hidden focusable="false">
+        <path d="M0 0H200C168 8 128 14 90 26C56 37 26 52 0 64Z" />
+      </svg>
+      <header className="hm__top">
+        <Logo variant="word" height={30} />
+        <button type="button" className="hm-loc" aria-label={`Konum: ${locLabel}. Değiştir`} onClick={() => setEditLoc(true)}>
+          <IcPin size={17} sw={2} />
+          <span>{locLabel}</span>
+          <IcDown />
+        </button>
+        <button className="hm-avatar" onClick={() => navigate('/profile')} aria-label="Profil">
+          {name.charAt(0).toLocaleUpperCase('tr')}
+        </button>
+      </header>
+
+      {!searching ? (
+        <section className="hm-greet">
+          <p className="hm-greet__date">
+            <Icon name="calendar" size={17} />
+            {formatLongDate(new Date()).replace(/^(\d{1,2} [^\s,]+) ([^\s,]+)$/, '$1, $2')}
+          </p>
+          <p className="hm-greet__hello">
+            Merhaba, {greetName} <span aria-hidden>👋</span>
+          </p>
+          <HeroBanner />
+        </section>
+      ) : null}
+
+      {!IS_DEMO ? (
+        <>
+          <SearchBox
+            s={s}
+            className="hm-search"
+            trailing={
+              <button
+                type="button"
+                className={'hm-search__filter' + (filters || s.filtersOn ? ' is-on' : '')}
+                aria-pressed={filters}
+                aria-label="Filtreler"
+                onClick={() => setFilters((f) => !f)}
+              >
+                <Icon name="sliders" size={20} />
+              </button>
+            }
+          />
+          {filters ? <SearchFilterBar s={s} tabs={searching} /> : null}
+          <KindRail s={s} />
+        </>
+      ) : null}
+
+      {searching ? (
+        <div className="hm-results">
+          <div className="hm-results__head">
+            <p className="muted small">{s.q.trim() ? `“${s.q.trim()}” için sonuçlar` : 'Seçili kategoride sonuçlar'}</p>
+            <button type="button" className="link-btn" onClick={s.resetAll}>
+              Aramayı kapat
+            </button>
+          </div>
+          <SearchBody s={s} />
+        </div>
+      ) : (
+        <HomeSections />
+      )}
+
+      {editLoc ? (
+        <LocationLayer
+          mode="edit"
+          onDone={(l) => {
+            setLoc(l);
+            setEditLoc(false);
+          }}
+          onBack={() => setEditLoc(false)}
+        />
+      ) : null}
+    </div>
+  );
+}
+
+/* ───────── "Bugün ne yesek?" afişi ───────── */
+function HeroBanner() {
+  return (
+    <div className="hm-hero">
+      <svg width="0" height="0" aria-hidden focusable="false" style={{ position: 'absolute' }}>
+        <clipPath id="hmHeroClip" clipPathUnits="objectBoundingBox">
+          <path d="M0 .42C0 .3.03.21.09.21H.5C.63.21.67.02.82 0H.93C.97 0 1 .06 1 .16V.84C1 .93.97 1 .93 1H.07C.03 1 0 .93 0 .84Z" />
+        </clipPath>
+      </svg>
+      <div className="hm-hero__bg">
+        {heroV ? <HeroArt /> : <img className="hm-hero__img" src={welcomeBurger800} alt="" width={800} height={875} decoding="async" draggable={false} />}
+      </div>
+      {/* Aşama 7.2.2.1: afiş metni "Bugün ne yesek?" — krem + turuncu, logodan bağımsız (orijinal logo değişmedi) */}
+      <h1 className="hm-hero__title" aria-label="Bugün ne yesek?">
+        <span className="hm-hero__today" aria-hidden>
+          Bugün
+        </span>
+        <span className="hm-hero__word" aria-hidden>
+          <span className="hm-hero__ne">ne</span> <span className="hm-hero__yesek">yesek</span>
+          <span className="hm-hero__q">?</span>
+          <svg className="hm-hero__swoosh" viewBox="0 0 160 14" preserveAspectRatio="none" focusable="false">
+            <path d="M3 10C48 3 108 2 157 7" />
+          </svg>
+        </span>
+        <svg className="hm-hero__spark" viewBox="0 0 40 40" aria-hidden focusable="false">
+          <path d="M8 27l7-4M15 11l5 9M29 8l-3 11" />
+        </svg>
+      </h1>
+    </div>
+  );
+}
+
+/* ───────── Yemek türleri (yalnız katalogda bulunanlar) ───────── */
+function KindRail({ s }: { s: SmartSearch }) {
+  const kinds = s.data ? availableKinds(s.data.ix.items) : [];
+  if (!s.data && s.loading)
+    return (
+      <div className="hm-kinds-wrap">
+        <div className="hm-kinds" aria-hidden>
+          {[0, 1, 2, 3, 4].map((i) => (
+            <span key={i} className="hm-kind hm-kind--skel" />
+          ))}
+        </div>
+      </div>
+    );
+  if (!kinds.length) return null;
+  // Ortak yatay kaydırma: parmak, fareyle sürükleme, klavye, oklar ve sürüklenebilir gösterge
+  return (
+    <HScroll wrapClassName="hm-kinds-wrap" className="hm-kinds" label="Yemek türleri" indicator>
+      <button type="button" className={'hm-kind' + (!s.kind ? ' is-on' : '')} aria-pressed={!s.kind} onClick={() => s.setKind(null)}>
+        <KindIcon id="all" />
+        <span>Tümü</span>
+      </button>
+      {kinds.map((k) => (
+        <button key={k.id} type="button" className={'hm-kind' + (s.kind === k.id ? ' is-on' : '')} aria-pressed={s.kind === k.id} onClick={() => s.setKind(s.kind === k.id ? null : k.id)}>
+          <KindIcon id={k.id} />
+          <span>{k.label}</span>
+        </button>
+      ))}
+    </HScroll>
+  );
+}
+
+/* ───────── Arama dışındaki bölümler ───────── */
+function HomeSections() {
+  const { state, plan, dayExpenses, summary: s, stats, overview } = useApp();
+  const { openExpense, openReplan } = useUI();
+  const catalog = useCatalogStatus();
+  const ctx = budgetContext(plan, dayExpenses);
+  const picks = rankDishes(RESTAURANTS, stats, state.prefs, ctx.limit, { max: 6 });
+  const proposal = proposeReplan(plan, dayExpenses);
+  const showReplan = dayExpenses.length > 0 && proposal.needed;
+  const next = s.meals.find((m) => ctx.meal?.id === m.id && isUpcoming(m.kind) && !m.closed);
+  // Plana eklenmiş ama henüz yenmemiş yemekler: harcama sayılmaz, ayrı gösterilir
+  // Tek doğruluk kaynağı (dayOverview): ek ürün dahil, harcamaya dönüşenler hariç — Planım ile birebir aynı
+  const plannedItems = overview.plannedOpen;
+
+  return (
+    <>
+      <BudgetCard budget={s.budget} spent={s.spent} remaining={s.remaining} planned={plannedItems} unallocated={s.unallocated} onAdd={() => openExpense({ mode: 'add' })} />
+      {showReplan ? (
+        <div className={'hm-alert' + (s.remaining < 0 ? ' is-over' : '')} role="status">
+          <Icon name="refresh" size={18} />
+          <p>{s.remaining < 0 ? `Bugünkü bütçeni ${formatTL(-s.remaining)} aştın. Kalan öğünlerini yeniden düzenleyelim.` : 'Harcamalarına göre kalan öğünlerin planı güncellenebilir.'}</p>
+          <button className="link-btn" onClick={() => openReplan()}>
+            İncele
+          </button>
+        </div>
+      ) : null}
+
+      {!IS_DEMO ? <WeeklyBanner /> : null}
+
+      {next ? <NextMealCard meal={next} /> : null}
+
+      <SectionTitle
+        icon="wallet"
+        title="Bütçene uygun öneriler"
+        sub={ctx.limit > 0 ? `${ctx.meal && ctx.meal.kind !== 'reserve' && ctx.meal.left > 0 ? `${ctx.meal.name} için ${formatTL(ctx.limit)}` : `${formatTL(ctx.limit)} ve altı`}` : 'Bu öğün için ayrılan tutar kalmadı'}
+        action="Tümü"
+        onAction={() => navigate('/discover?tab=dishes&f=budget')}
+      />
+      {catalog === 'loading' && picks.length === 0 ? (
+        <div className="hm-rail" aria-busy="true">
+          {[0, 1, 2].map((i) => (
+            <div key={i} className="hm-skel-card" />
+          ))}
+        </div>
+      ) : picks.length > 0 ? (
+        <HScroll className="hm-rail hm-rail--dishes" role="list" label="Bütçene uygun öneriler">
+          {picks.map((d) => (
+            <div role="listitem" key={d.id}>
+              <DishCard d={d} limit={ctx.limit} limitLabel={ctx.label} />
+            </div>
+          ))}
+        </HScroll>
+      ) : (
+        <div className="hm-empty">
+          <p>
+            {ctx.limit <= 0
+              ? 'Bu öğün için ayırdığın tutar kalmadı.'
+              : catalog === 'ready'
+                ? `Menülerde ${formatTL(ctx.limit)} altında ürün bulamadık.`
+                : 'Menülere şu an ulaşılamıyor; biraz sonra yeniden dene.'}
+          </p>
+          <button className="btn btn-secondary btn-sm" onClick={() => navigate('/plan')}>
+            Planımı aç
+          </button>
+        </div>
+      )}
+
+      {!IS_DEMO ? <VenueRail /> : null}
+
+      <section className="hm-assist" aria-label="Yemek Asistanı">
+        <div className="hm-assist__head">
+          <span className="hm-assist__icon">
+            <Icon name="sparkle" size={22} />
+          </span>
+          <div>
+            <h2>Kararsız mı kaldın?</h2>
+            <p>Yemek Asistanı bütçene ve tercihlerine göre seçenek önerir.</p>
+          </div>
+        </div>
+        <button className="hm-assist__prompt" onClick={() => navigate(`/assistant?q=${encodeURIComponent(EXAMPLE_PROMPTS[1])}`)}>
+          <span>“{EXAMPLE_PROMPTS[1]}”</span>
+          <Icon name="send" size={16} />
+        </button>
+        <button className="hm-btn hm-btn--orange hm-btn--block" onClick={() => navigate('/assistant')}>
+          Yemek Asistanı’na sor
+          <Icon name="sparkle" size={18} />
+        </button>
+      </section>
+
+      <details className="hm-info">
+        <summary>
+          <Icon name="info" size={16} />
+          {IS_PRESENTATION ? 'Sunum sürümü · veriler hakkında' : 'Veriler hakkında'}
+        </summary>
+        <p>
+          {IS_DEMO
+            ? 'Geliştirici test modu: örnek verilerle çalışır. Restoran, fiyat ve puanlar temsilidir.'
+            : IS_PRESENTATION
+              ? 'İşletmeler gerçektir. Doğrulanmış menüler gerçek fiyatlarla, menüsü bulunamayan şubeler “Örnek menü” / “Marka menüsü” ve tahmini fiyatlarla gösterilir. Puan ve yorumlar örnek değerlendirmelerdir; gerçek müşteri deneyimi değildir.'
+              : 'Yalnız doğrulanmış Bandırma işletmeleri ve kaynağı belli fiyatlar gösterilir. Alerjen bilgisi yayımlanmamışsa “bilinmiyor”dur.'}{' '}
+          Harcamaların yalnızca bu cihazda saklanır. Görseller temsilidir.
+        </p>
+      </details>
+    </>
+  );
+}
+
+function SectionTitle({ icon, title, sub, action, onAction }: { icon: 'wallet' | 'compass' | 'meal'; title: string; sub?: string; action?: string; onAction?: () => void }) {
+  return (
+    <div className="hm-sec">
+      <div className="hm-sec__txt">
+        <h2>
+          <Icon name={icon} size={20} />
+          {title}
+        </h2>
+        {sub ? <p>{sub}</p> : null}
+      </div>
+      {action && onAction ? (
+        <button type="button" className="hm-sec__link" onClick={onAction}>
+          {action}
+          <Icon name="chevron-right" size={16} />
+        </button>
+      ) : null}
+    </div>
+  );
+}
+
+/* ───────── Günlük bütçe (kompakt) ───────── */
+function BudgetCard({ budget, spent, remaining, planned, unallocated, onAdd }: { budget: Kurus; spent: Kurus; remaining: Kurus; planned: Kurus; unallocated: Kurus; onAdd: () => void }) {
+  const over = remaining < 0;
+  const shownRemain = useTween(remaining);
+  const shownSpent = useTween(spent);
+  // Halka: günlük bütçenin kalan yüzdesi (aşımda dolu, uyarı renginde)
+  const pct = budget > 0 ? Math.max(0, Math.min(100, Math.round((remaining / budget) * 100))) : 0;
+  const R = 29;
+  const C = 2 * Math.PI * R;
+  return (
+    <section className={'hm-budget' + (over ? ' is-over' : '')} aria-label="Günlük bütçe">
+      <div className="hm-budget__top">
+        <div className="hm-budget__main">
+          <span className="hm-budget__label">{over ? 'Bütçe aşıldı' : 'Kalan bütçen'}</span>
+          <b className="hm-budget__value tnum" aria-live="polite">
+            {over ? '−' : ''}
+            {formatTL(Math.abs(shownRemain))}
+          </b>
+          <span className="hm-budget__of tnum">Günlük bütçe {formatTL(budget)}</span>
+        </div>
+        <div className="hm-ring" role="img" aria-label={over ? `Bütçe ${formatTL(-remaining)} aşıldı` : `Günlük bütçenin yüzde ${pct}'i kaldı`}>
+          <svg viewBox="0 0 70 70" width="70" height="70" aria-hidden>
+            <circle cx="35" cy="35" r={R} className="hm-ring__track" />
+            <circle
+              cx="35"
+              cy="35"
+              r={R}
+              className="hm-ring__val"
+              strokeDasharray={`${over ? C : (C * pct) / 100} ${C}`}
+              transform="rotate(-90 35 35)"
+            />
+          </svg>
+          <span className="hm-ring__txt">
+            <b className="tnum">{over ? '!' : `%${pct}`}</b>
+            <small>{over ? 'aşım' : 'kalan'}</small>
+          </span>
+        </div>
+      </div>
+      <dl className="hm-budget__stats">
+        <div>
+          <dt>Harcanan</dt>
+          <dd className="tnum">{formatTL(shownSpent)}</dd>
+        </div>
+        <div>
+          <dt>Plandaki yemekler</dt>
+          <dd className="tnum">{formatTL(planned)}</dd>
+        </div>
+        {unallocated > 0 ? (
+          <div>
+            <dt>Dağıtılmamış</dt>
+            <dd className="tnum">{formatTL(unallocated)}</dd>
+          </div>
+        ) : null}
+      </dl>
+      <div className="hm-budget__actions">
+        <button className="hm-btn hm-btn--orange" onClick={onAdd}>
+          <Icon name="plus" size={20} />
+          Harcama ekle
+        </button>
+        <button className="hm-btn hm-btn--ghost" onClick={() => navigate('/plan')}>
+          <Icon name="calendar" size={19} />
+          Planım
+        </button>
+      </div>
+    </section>
+  );
+}
+
+/* ───────── Haftanın Öğrenci Dostu Lezzetleri (gerçek/sunum algoritması aynen) ───────── */
+function WeeklyBanner() {
+  const { weekly, weeklyStatus } = useReviewData();
+  const w = weekly?.winner;
+  const cover = w?.cover?.kind === 'library' ? w.cover.key : undefined;
+  const img = cover ? imageSrc(cover) : undefined;
+  const open = () => navigate(w ? '/venue/' + encodeURIComponent(w.branchId) : '/weekly');
+  return (
+    <button type="button" className="hm-weekly" onClick={open} aria-label={w ? `Haftanın Öğrenci Dostu: ${w.name}. Restoranı aç` : 'Haftanın Öğrenci Dostu nasıl seçilir'}>
+      <span className="hm-weekly__txt">
+        <span className="hm-weekly__eyebrow">
+          <Icon name="trophy" size={15} />
+          Haftanın Öğrenci Dostu Lezzetleri
+        </span>
+        <b className="hm-weekly__title">{w ? w.name : 'Bu hafta henüz belirlenmedi'}</b>
+        <span className="hm-weekly__meta">
+          {w ? (
+            <>
+              <span className="hm-weekly__score tnum">★ {w.score.toFixed(1).replace('.', ',')}</span> {w.count} değerlendirme
+              {IS_PRESENTATION ? <em>örnek</em> : null}
+            </>
+          ) : weeklyStatus === 'error' ? (
+            'Şu an yüklenemedi'
+          ) : weeklyStatus === 'ready' ? (
+            'Nasıl seçildiğini gör'
+          ) : (
+            'Yükleniyor…'
+          )}
+        </span>
+      </span>
+      {weeklyV ? <span className="hm-weekly__media is-proto" aria-hidden><WeeklyMedia img={img} pos={cover ? imagePosition(cover) : undefined} /></span> : null}
+      <span className="hm-weekly__media" aria-hidden style={weeklyV ? { display: 'none' } : undefined}>
+        <img src={img ?? welcomeBurger800} alt="" decoding="async" draggable={false} style={cover ? { objectPosition: imagePosition(cover) } : undefined} className={cover ? '' : 'is-fallback'} />
+      </span>
+      <span className="hm-weekly__go" aria-hidden>
+        <Icon name="chevron-right" size={20} />
+      </span>
+    </button>
+  );
+}
+
+/* ───────── Sıradaki öğün ───────── */
+function NextMealCard({ meal }: { meal: MealStatus }) {
+  const { state, dayExpenses } = useApp();
+  const item = (state.mealItems ?? []).find((i) => i.mealId === meal.id && i.status === 'planned');
+  const photo = item?.dishId ?? mealPhotoKey(meal, dayExpenses);
+  const amount = formatTL(item ? item.price : meal.planned);
+  return (
+    <section className="hm-next">
+      <SectionTitle icon="meal" title="Sıradaki öğünün" action="Planı gör" onAction={() => navigate('/plan')} />
+      <button type="button" className="hm-next__card" onClick={() => navigate('/plan')} aria-label={`Sıradaki öğün: ${meal.name}, ${item ? item.dishName : 'planlanan bütçe'} ${amount}`}>
+        <span className="hm-next__media">
+          {photo && imageSrc(photo) ? <img src={imageSrc(photo)} alt="" style={{ objectPosition: imagePosition(photo) }} /> : <Icon name="meal" size={28} />}
+        </span>
+        <span className="hm-next__txt">
+          <span className="hm-chip">{meal.name}</span>
+          <b>{item ? item.dishName : meal.kind === 'reserve' ? 'Yedek bütçe' : 'Planlanan bütçe'}</b>
+          <span className="tnum hm-next__price">
+            {amount}
+            {item?.estimated ? <small className="est-badge">Tahmini</small> : null}
+          </span>
+        </span>
+        <span className="hm-next__go" aria-hidden>
+          <Icon name="chevron-right" size={20} />
+        </span>
+      </button>
+    </section>
+  );
+}
+
+/* ───────── Restoranları keşfet (doğrulanmış şubeler; arama diziniyle aynı veri) ───────── */
+function VenueRail() {
+  const s = useSmartSearchData();
+  const { state, dispatch } = useApp();
+  const venues = s ? [...s.venues.values()].sort((a, b) => Number(!!b.hasMenu) - Number(!!a.hasMenu) || a.name.localeCompare(b.name, 'tr')).slice(0, 10) : [];
+  return (
+    <>
+      <SectionTitle icon="compass" title="Restoranları keşfet" action="Tümünü gör" onAction={() => navigate('/discover')} />
+      {!s ? (
+        <div className="hm-rail" aria-busy="true">
+          {[0, 1].map((i) => (
+            <div key={i} className="hm-skel-card hm-skel-card--wide" />
+          ))}
+        </div>
+      ) : (
+        <HScroll className="hm-rail hm-rail--venues" role="list" label="Restoranlar">
+          {venues.map((v) => {
+            const fav = state.favorites.restaurants.includes(v.id);
+            const open = () => navigate(`/venue/${encodeURIComponent(v.id)}`);
+            return (
+              <article key={v.id} role="listitem" className="hm-venue" tabIndex={0} onClick={open} onKeyDown={(e) => e.key === 'Enter' && open()}>
+                <div className="hm-venue__media">
+                  <FoodImage images={[representativeImage(v)]} alt={v.name} className="hm-venue__img" />
+                  <FavButton floating on={fav} onToggle={() => dispatch({ type: 'TOGGLE_FAV_RESTAURANT', id: v.id })} label={v.name} />
+                </div>
+                <div className="hm-venue__body">
+                  <h3>{v.name}</h3>
+                  <ReviewBadge branchId={v.id} />
+                  <p className="muted small">{venueSubtitle(v)}</p>
+                </div>
+              </article>
+            );
+          })}
+        </HScroll>
+      )}
+    </>
+  );
+}
+
+function useSmartSearchData(): LoadedIndex | null {
+  const [d, setD] = useState<LoadedIndex | null>(() => cachedIndex());
+  useEffect(() => {
+    if (!d) loadSearchIndex().then(setD).catch(() => undefined);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  return d;
+}

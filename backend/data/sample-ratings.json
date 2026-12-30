@@ -1,0 +1,369 @@
+{
+ "meta": {
+  "kind": "ornek-puanlar",
+  "stage": "7.2.7",
+  "note": "ÖRNEK (sentetik) puan özetleri. Gerçek kullanıcı değerlendirmesi DEĞİLDİR; gerçek ortalamalara ve Haftanın Öğrenci Dostu hesabına katılmaz. Yorum ve kullanıcı kimliği içermez. scripts/ornek-puanlar.ts ile üretilir."
+ },
+ "branches": {
+  "bnd-albatros-cafe": {
+   "count": 15,
+   "avg": {
+    "overall": 3.73,
+    "taste": 3.73,
+    "priceValue": 3.47,
+    "service": 3.8,
+    "studentFriendly": 3.67
+   },
+   "studentCount": 15,
+   "dist": [
+    0,
+    2,
+    4,
+    5,
+    4
+   ]
+  },
+  "bnd-callia-coffee": {
+   "count": 30,
+   "avg": {
+    "overall": 3.6,
+    "taste": 3.93,
+    "priceValue": 3.13,
+    "service": 3.77,
+    "studentFriendly": 3.57
+   },
+   "studentCount": 30,
+   "dist": [
+    2,
+    2,
+    7,
+    14,
+    5
+   ]
+  },
+  "bnd-green-cafe": {
+   "count": 20,
+   "avg": {
+    "overall": 4,
+    "taste": 3.95,
+    "priceValue": 3.65,
+    "service": 3.95,
+    "studentFriendly": 3.9
+   },
+   "studentCount": 20,
+   "dist": [
+    0,
+    0,
+    7,
+    6,
+    7
+   ]
+  },
+  "bnd-komagene-haydar-cavus": {
+   "count": 35,
+   "avg": {
+    "overall": 3.77,
+    "taste": 4,
+    "priceValue": 3.86,
+    "service": 3.6,
+    "studentFriendly": 3.8
+   },
+   "studentCount": 35,
+   "dist": [
+    1,
+    0,
+    10,
+    19,
+    5
+   ]
+  },
+  "bnd-kurtulus-pide": {
+   "count": 35,
+   "avg": {
+    "overall": 3.83,
+    "taste": 3.86,
+    "priceValue": 3.6,
+    "service": 3.57,
+    "studentFriendly": 3.57
+   },
+   "studentCount": 35,
+   "dist": [
+    0,
+    3,
+    6,
+    20,
+    6
+   ]
+  },
+  "bnd-liman-avm-arbys": {
+   "count": 15,
+   "avg": {
+    "overall": 3.87,
+    "taste": 3.6,
+    "priceValue": 3.2,
+    "service": 3.4,
+    "studentFriendly": 3.13
+   },
+   "studentCount": 15,
+   "dist": [
+    0,
+    2,
+    2,
+    7,
+    4
+   ]
+  },
+  "bnd-liman-avm-baydoner": {
+   "count": 20,
+   "avg": {
+    "overall": 3.75,
+    "taste": 3.65,
+    "priceValue": 3.55,
+    "service": 3.5,
+    "studentFriendly": 3.6
+   },
+   "studentCount": 20,
+   "dist": [
+    0,
+    2,
+    5,
+    9,
+    4
+   ]
+  },
+  "bnd-liman-avm-burger-king": {
+   "count": 25,
+   "avg": {
+    "overall": 3.64,
+    "taste": 3.76,
+    "priceValue": 3.6,
+    "service": 3.52,
+    "studentFriendly": 3.64
+   },
+   "studentCount": 25,
+   "dist": [
+    0,
+    1,
+    10,
+    11,
+    3
+   ]
+  },
+  "bnd-liman-avm-bursa-kebap-evi": {
+   "count": 18,
+   "avg": {
+    "overall": 4.06,
+    "taste": 4.17,
+    "priceValue": 3.78,
+    "service": 4,
+    "studentFriendly": 3.72
+   },
+   "studentCount": 18,
+   "dist": [
+    0,
+    1,
+    3,
+    8,
+    6
+   ]
+  },
+  "bnd-liman-avm-kumpir-box": {
+   "count": 15,
+   "avg": {
+    "overall": 3.6,
+    "taste": 3.53,
+    "priceValue": 3.27,
+    "service": 3.8,
+    "studentFriendly": 3.33
+   },
+   "studentCount": 15,
+   "dist": [
+    0,
+    3,
+    3,
+    6,
+    3
+   ]
+  },
+  "bnd-liman-avm-mado": {
+   "count": 20,
+   "avg": {
+    "overall": 3.95,
+    "taste": 4.15,
+    "priceValue": 3.4,
+    "service": 3.9,
+    "studentFriendly": 3.55
+   },
+   "studentCount": 20,
+   "dist": [
+    0,
+    3,
+    3,
+    6,
+    8
+   ]
+  },
+  "bnd-liman-avm-manti-keyfi": {
+   "count": 15,
+   "avg": {
+    "overall": 3.67,
+    "taste": 3.87,
+    "priceValue": 3.27,
+    "service": 3.67,
+    "studentFriendly": 3.6
+   },
+   "studentCount": 15,
+   "dist": [
+    0,
+    2,
+    4,
+    6,
+    3
+   ]
+  },
+  "bnd-liman-avm-pasaport-pizza": {
+   "count": 20,
+   "avg": {
+    "overall": 3.5,
+    "taste": 3.7,
+    "priceValue": 3.35,
+    "service": 3.5,
+    "studentFriendly": 3.45
+   },
+   "studentCount": 20,
+   "dist": [
+    0,
+    2,
+    7,
+    10,
+    1
+   ]
+  },
+  "bnd-liman-avm-popeyes": {
+   "count": 20,
+   "avg": {
+    "overall": 3.9,
+    "taste": 3.75,
+    "priceValue": 3.55,
+    "service": 3.65,
+    "studentFriendly": 3.6
+   },
+   "studentCount": 20,
+   "dist": [
+    0,
+    1,
+    5,
+    9,
+    5
+   ]
+  },
+  "bnd-liman-avm-tatlises-cigkofte": {
+   "count": 30,
+   "avg": {
+    "overall": 4.03,
+    "taste": 4.03,
+    "priceValue": 4.13,
+    "service": 3.97,
+    "studentFriendly": 4.1
+   },
+   "studentCount": 30,
+   "dist": [
+    0,
+    3,
+    6,
+    8,
+    13
+   ]
+  },
+  "bnd-liman-avm-tavada-tavuk": {
+   "count": 30,
+   "avg": {
+    "overall": 3.57,
+    "taste": 3.57,
+    "priceValue": 3.43,
+    "service": 3.5,
+    "studentFriendly": 3.6
+   },
+   "studentCount": 30,
+   "dist": [
+    0,
+    3,
+    10,
+    14,
+    3
+   ]
+  },
+  "bnd-liman-avm-terra-pizza": {
+   "count": 15,
+   "avg": {
+    "overall": 3.53,
+    "taste": 3.6,
+    "priceValue": 3.2,
+    "service": 3.67,
+    "studentFriendly": 3.4
+   },
+   "studentCount": 15,
+   "dist": [
+    0,
+    2,
+    5,
+    6,
+    2
+   ]
+  },
+  "bnd-neya-street-food": {
+   "count": 15,
+   "avg": {
+    "overall": 4.2,
+    "taste": 4,
+    "priceValue": 3.93,
+    "service": 3.87,
+    "studentFriendly": 3.87
+   },
+   "studentCount": 15,
+   "dist": [
+    0,
+    1,
+    3,
+    3,
+    8
+   ]
+  },
+  "bnd-palas-kahve": {
+   "count": 30,
+   "avg": {
+    "overall": 3.83,
+    "taste": 3.73,
+    "priceValue": 3.47,
+    "service": 3.8,
+    "studentFriendly": 3.63
+   },
+   "studentCount": 30,
+   "dist": [
+    0,
+    2,
+    11,
+    7,
+    10
+   ]
+  },
+  "bnd-snack-rice-foods": {
+   "count": 30,
+   "avg": {
+    "overall": 3.4,
+    "taste": 3.3,
+    "priceValue": 3.47,
+    "service": 3.4,
+    "studentFriendly": 3.43
+   },
+   "studentCount": 30,
+   "dist": [
+    0,
+    5,
+    8,
+    17,
+    0
+   ]
+  }
+ }
+}

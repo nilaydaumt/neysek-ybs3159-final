@@ -1,0 +1,3169 @@
+{
+  "generatedAt": "2026-11-26",
+  "city": "Bandırma",
+  "policy": "Yalnız resmî site, belediye kaynağı ya da aktif sipariş platformu şube sayfasıyla doğrulanan işletmeler. Menü ve fiyatlar yalnız işletmenin kendi yayınından (ve belediye kararı haberinden) alınmıştır; sipariş platformu fiyatları izin olmadan aktarılmamıştır. Alerjen bilgisi yayımlanmadığından tüm ürünlerde \"bilinmiyor\". Aşama 4.5: Fiyat durumu ayrıldı — \"current\" yalnız işletmenin kendi yayınladığı menüde erişim tarihinde görülen fiyattır; \"unconfirmed\" (ör. haberden alınan, işletmeden teyit edilmemiş fiyat) bütçe önerilerinde kullanılmaz, yalnız detayda uyarıyla gösterilir. İşletmenin yayınladığı ek ücretler (servis ücreti vb.) bütçe hesaplarına eklenir.",
+  "venues": [
+    {
+      "id": "bnd-palas-kahve",
+      "name": "Palas Kahve",
+      "category": "cafe",
+      "cuisines": [
+        "coffee_shop",
+        "breakfast"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 2842992208,
+        "name": "Palas Cafe"
+      },
+      "location": {
+        "lat": 40.355149,
+        "lon": 27.970422,
+        "address": "Haydar Çavuş Cumhuriyet Meydanı 1/A",
+        "neighbourhood": "Haydar Çavuş Mahallesi"
+      },
+      "openingHours": null,
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://palaskahve.com/",
+            "title": "Palas Kahve resmî sitesi",
+            "accessedAt": "2026-11-26",
+            "note": "Adres: Cumhuriyet Meydanı No 1 · Bandırma; \"Fiyat Değişim Tarihi: 15.11.2026\""
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/2842992208",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 2,
+      "menu": {
+        "source": {
+          "kind": "official_site",
+          "url": "https://palaskahve.com/",
+          "title": "Palas Kahve resmî sitesi (menü)",
+          "accessedAt": "2026-11-26",
+          "priceDate": "2026-11-15",
+          "priceStatus": "current"
+        },
+        "note": "Fiyatlara tüm vergiler dahil (sitede belirtilmiş). Alerjen bilgisi yayımlanmamış.",
+        "items": [
+          {
+            "category": "Türk Kahveleri",
+            "name": "Türk Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-turk-kahvesi",
+            "price": 14000
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Duble Türk Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-duble-turk-kahvesi",
+            "price": 21000
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Damla Sakızlı Türk Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-damla-sakizli-turk-kahvesi",
+            "price": 17500
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Vanilya Aromalı Türk Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-vanilya-aromali-turk-kahvesi",
+            "price": 17500
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Çikolata Aromalı Türk Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-cikolata-aromali-turk-kahvesi",
+            "price": 17500
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Dağ Çileği Aromalı Türk Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-dag-cilegi-aromali-turk-kahvesi",
+            "price": 17500
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Dibek Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-dibek-kahvesi",
+            "price": 17500
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Menengiç Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-menengic-kahvesi",
+            "price": 17500
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Sütlü Kahve",
+            "id": "bnd-palas-kahve__turk-kahvele-sutlu-kahve",
+            "price": 17500
+          },
+          {
+            "category": "Türk Kahveleri",
+            "name": "Double Aromalı Türk Kahvesi",
+            "id": "bnd-palas-kahve__turk-kahvele-double-aromali-turk-kahvesi",
+            "price": 24500
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Espresso",
+            "id": "bnd-palas-kahve__espresso-baz-espresso",
+            "price": 19000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Double Espresso",
+            "id": "bnd-palas-kahve__espresso-baz-double-espresso",
+            "price": 21000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Americano",
+            "id": "bnd-palas-kahve__espresso-baz-americano",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Macchiato",
+            "id": "bnd-palas-kahve__espresso-baz-macchiato",
+            "price": 21000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Aromalı Macchiato",
+            "id": "bnd-palas-kahve__espresso-baz-aromali-macchiato",
+            "price": 21500
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Cappuccino",
+            "id": "bnd-palas-kahve__espresso-baz-cappuccino",
+            "price": 21000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Aromalı Cappuccino",
+            "id": "bnd-palas-kahve__espresso-baz-aromali-cappuccino",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Latte",
+            "id": "bnd-palas-kahve__espresso-baz-latte",
+            "price": 21000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Aromalı Latte",
+            "id": "bnd-palas-kahve__espresso-baz-aromali-latte",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Latte Macchiato",
+            "id": "bnd-palas-kahve__espresso-baz-latte-macchiato",
+            "price": 21000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Espresso Con Panna",
+            "id": "bnd-palas-kahve__espresso-baz-espresso-con-panna",
+            "price": 21000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Viennese",
+            "id": "bnd-palas-kahve__espresso-baz-viennese",
+            "price": 21000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Mocha",
+            "id": "bnd-palas-kahve__espresso-baz-mocha",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "White Mocha",
+            "id": "bnd-palas-kahve__espresso-baz-white-mocha",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Cortado",
+            "id": "bnd-palas-kahve__espresso-baz-cortado",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Flat White",
+            "id": "bnd-palas-kahve__espresso-baz-flat-white",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Ice Latte",
+            "id": "bnd-palas-kahve__espresso-baz-ice-latte",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Ice Americano",
+            "id": "bnd-palas-kahve__espresso-baz-ice-americano",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Ice Mocha",
+            "id": "bnd-palas-kahve__espresso-baz-ice-mocha",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bazlı Kahveler",
+            "name": "Compana",
+            "id": "bnd-palas-kahve__espresso-baz-compana",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Sade Filtre Kahve",
+            "id": "bnd-palas-kahve__filtre-kahve-sade-filtre-kahve",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Ethiopia",
+            "id": "bnd-palas-kahve__filtre-kahve-ethiopia",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Kenya",
+            "id": "bnd-palas-kahve__filtre-kahve-kenya",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Guatemala",
+            "id": "bnd-palas-kahve__filtre-kahve-guatemala",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Colombia",
+            "id": "bnd-palas-kahve__filtre-kahve-colombia",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Brazilian",
+            "id": "bnd-palas-kahve__filtre-kahve-brazilian",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "French Vanilla",
+            "id": "bnd-palas-kahve__filtre-kahve-french-vanilla",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Chocolate Raspberry",
+            "id": "bnd-palas-kahve__filtre-kahve-chocolate-raspberry",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Hazelnut",
+            "id": "bnd-palas-kahve__filtre-kahve-hazelnut",
+            "price": 21000
+          },
+          {
+            "category": "Filtre Kahveler",
+            "name": "Irish Cream",
+            "id": "bnd-palas-kahve__filtre-kahve-irish-cream",
+            "price": 21000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Çay",
+            "id": "bnd-palas-kahve__sicak-soguk--cay",
+            "price": 7000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Oralet",
+            "id": "bnd-palas-kahve__sicak-soguk--oralet",
+            "price": 7000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Fincan Çay",
+            "id": "bnd-palas-kahve__sicak-soguk--fincan-cay",
+            "price": 12000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Nescafe",
+            "id": "bnd-palas-kahve__sicak-soguk--nescafe",
+            "price": 14000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Sütlü Nescafe",
+            "id": "bnd-palas-kahve__sicak-soguk--sutlu-nescafe",
+            "price": 19000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Sıcak Süt + Bal",
+            "id": "bnd-palas-kahve__sicak-soguk--sicak-sut-bal",
+            "price": 16000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Salep",
+            "id": "bnd-palas-kahve__sicak-soguk--salep",
+            "price": 24000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Damla Sakızlı Salep",
+            "id": "bnd-palas-kahve__sicak-soguk--damla-sakizli-salep",
+            "price": 26500
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Çikolatalı Salep",
+            "id": "bnd-palas-kahve__sicak-soguk--cikolatali-salep",
+            "price": 26500
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Sıcak Çikolata",
+            "id": "bnd-palas-kahve__sicak-soguk--sicak-cikolata",
+            "price": 24000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Beyaz Sıcak Çikolata",
+            "id": "bnd-palas-kahve__sicak-soguk--beyaz-sicak-cikolata",
+            "price": 26500
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Aromalı Sıcak Çikolata",
+            "id": "bnd-palas-kahve__sicak-soguk--aromali-sicak-cikolata",
+            "price": 26500
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Cool Lime",
+            "id": "bnd-palas-kahve__sicak-soguk--cool-lime",
+            "price": 24000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Herakles",
+            "id": "bnd-palas-kahve__sicak-soguk--herakles",
+            "price": 24000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Berry Hibiscus",
+            "id": "bnd-palas-kahve__sicak-soguk--berry-hibiscus",
+            "price": 24000
+          },
+          {
+            "category": "Sıcak & Soğuk İçecekler",
+            "name": "Kuzu Kulağı",
+            "id": "bnd-palas-kahve__sicak-soguk--kuzu-kulagi",
+            "price": 24000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Elma Çayı",
+            "id": "bnd-palas-kahve__bitki-caylar-elma-cayi",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Kuşburnu Çayı",
+            "id": "bnd-palas-kahve__bitki-caylar-kusburnu-cayi",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Kırmızı Orman Meyveli Çay",
+            "id": "bnd-palas-kahve__bitki-caylar-kirmizi-orman-meyveli-cay",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Ada Çayı",
+            "id": "bnd-palas-kahve__bitki-caylar-ada-cayi",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Papatya Çayı",
+            "id": "bnd-palas-kahve__bitki-caylar-papatya-cayi",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Ihlamur",
+            "id": "bnd-palas-kahve__bitki-caylar-ihlamur",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Nane - Limon",
+            "id": "bnd-palas-kahve__bitki-caylar-nane-limon",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Yeşil Çay",
+            "id": "bnd-palas-kahve__bitki-caylar-yesil-cay",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Melisa Çayı",
+            "id": "bnd-palas-kahve__bitki-caylar-melisa-cayi",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Kış Çayı",
+            "id": "bnd-palas-kahve__bitki-caylar-kis-cayi",
+            "price": 29000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Kavunlu Frozen",
+            "id": "bnd-palas-kahve__frozenler-li-kavunlu-frozen",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Limonlu Frozen",
+            "id": "bnd-palas-kahve__frozenler-li-limonlu-frozen",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Mangolu Frozen",
+            "id": "bnd-palas-kahve__frozenler-li-mangolu-frozen",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Böğürtlenli Frozen",
+            "id": "bnd-palas-kahve__frozenler-li-bogurtlenli-frozen",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Yeşil Elmalı Frozen",
+            "id": "bnd-palas-kahve__frozenler-li-yesil-elmali-frozen",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Şeftalili Frozen",
+            "id": "bnd-palas-kahve__frozenler-li-seftalili-frozen",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Çilekli Frozen",
+            "id": "bnd-palas-kahve__frozenler-li-cilekli-frozen",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Kırmızı Orman Meyveli Frozen",
+            "id": "bnd-palas-kahve__frozenler-li-kirmizi-orman-meyveli-frozen",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Limonata",
+            "id": "bnd-palas-kahve__frozenler-li-limonata",
+            "price": 24000
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Naneli Limonata",
+            "id": "bnd-palas-kahve__frozenler-li-naneli-limonata",
+            "price": 26500
+          },
+          {
+            "category": "Frozenler & Limonatalar",
+            "name": "Çilekli Limonata",
+            "id": "bnd-palas-kahve__frozenler-li-cilekli-limonata",
+            "price": 26500
+          },
+          {
+            "category": "Frappe & Milkshake",
+            "name": "Kahveli Frappe",
+            "id": "bnd-palas-kahve__frappe-milks-kahveli-frappe",
+            "price": 24000
+          },
+          {
+            "category": "Frappe & Milkshake",
+            "name": "Çilekli Frappe - Milkshake",
+            "id": "bnd-palas-kahve__frappe-milks-cilekli-frappe-milkshake",
+            "price": 24000
+          },
+          {
+            "category": "Frappe & Milkshake",
+            "name": "Muzlu Frappe - Milkshake",
+            "id": "bnd-palas-kahve__frappe-milks-muzlu-frappe-milkshake",
+            "price": 24000
+          },
+          {
+            "category": "Frappe & Milkshake",
+            "name": "Böğürtlenli Frappe - Milkshake",
+            "id": "bnd-palas-kahve__frappe-milks-bogurtlenli-frappe-milkshake",
+            "price": 24000
+          },
+          {
+            "category": "Frappe & Milkshake",
+            "name": "Kırmızı Orman Meyveli Milkshake",
+            "id": "bnd-palas-kahve__frappe-milks-kirmizi-orman-meyveli-milkshake",
+            "price": 24000
+          },
+          {
+            "category": "Frappe & Milkshake",
+            "name": "Mangolu Frappe",
+            "id": "bnd-palas-kahve__frappe-milks-mangolu-frappe",
+            "price": 24000
+          },
+          {
+            "category": "Frappe & Milkshake",
+            "name": "Çikolatalı Frappe - Milkshake",
+            "id": "bnd-palas-kahve__frappe-milks-cikolatali-frappe-milkshake",
+            "price": 24000
+          },
+          {
+            "category": "Frappe & Milkshake",
+            "name": "Vanilyalı Frappe - Milkshake",
+            "id": "bnd-palas-kahve__frappe-milks-vanilyali-frappe-milkshake",
+            "price": 24000
+          },
+          {
+            "category": "Taze Sıkma Meyve Suları (Mevsimlik)",
+            "name": "Sıkma Portakal Suyu",
+            "id": "bnd-palas-kahve__taze-sikma-m-sikma-portakal-suyu",
+            "price": 24000
+          },
+          {
+            "category": "Taze Sıkma Meyve Suları (Mevsimlik)",
+            "name": "Sıkma Elma Suyu",
+            "id": "bnd-palas-kahve__taze-sikma-m-sikma-elma-suyu",
+            "price": 24000
+          },
+          {
+            "category": "Taze Sıkma Meyve Suları (Mevsimlik)",
+            "name": "Sıkma Nar Suyu",
+            "id": "bnd-palas-kahve__taze-sikma-m-sikma-nar-suyu",
+            "price": 24000
+          },
+          {
+            "category": "Taze Sıkma Meyve Suları (Mevsimlik)",
+            "name": "Sıkma Havuç Suyu",
+            "id": "bnd-palas-kahve__taze-sikma-m-sikma-havuc-suyu",
+            "price": 24000
+          },
+          {
+            "category": "Taze Sıkma Meyve Suları (Mevsimlik)",
+            "name": "Karışık Duble Sıkma",
+            "id": "bnd-palas-kahve__taze-sikma-m-karisik-duble-sikma",
+            "price": 28000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Su",
+            "id": "bnd-palas-kahve__su-mesrubatl-su",
+            "price": 6000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Soda",
+            "id": "bnd-palas-kahve__su-mesrubatl-soda",
+            "price": 10000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Meyveli Soda",
+            "id": "bnd-palas-kahve__su-mesrubatl-meyveli-soda",
+            "price": 10000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Churchill",
+            "id": "bnd-palas-kahve__su-mesrubatl-churchill",
+            "price": 13000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Cola",
+            "id": "bnd-palas-kahve__su-mesrubatl-cola",
+            "price": 13000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Meyve Suyu",
+            "id": "bnd-palas-kahve__su-mesrubatl-meyve-suyu",
+            "price": 13000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Ice Tea",
+            "id": "bnd-palas-kahve__su-mesrubatl-ice-tea",
+            "price": 13000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Gazoz",
+            "id": "bnd-palas-kahve__su-mesrubatl-gazoz",
+            "price": 13000
+          },
+          {
+            "category": "Su & Meşrubatlar",
+            "name": "Ayran",
+            "id": "bnd-palas-kahve__su-mesrubatl-ayran",
+            "price": 10000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Poğaça",
+            "id": "bnd-palas-kahve__yiyecek-atis-pogaca",
+            "price": 6000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Simit Tabağı",
+            "id": "bnd-palas-kahve__yiyecek-atis-simit-tabagi",
+            "price": 28000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Karışık Pizza",
+            "id": "bnd-palas-kahve__yiyecek-atis-karisik-pizza",
+            "price": 44000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Kalem (Sigara) Böreği",
+            "id": "bnd-palas-kahve__yiyecek-atis-kalem-sigara-boregi",
+            "price": 25000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Patates Kızartması",
+            "id": "bnd-palas-kahve__yiyecek-atis-patates-kizartmasi",
+            "price": 25000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Karışık Kızartma Tabağı",
+            "id": "bnd-palas-kahve__yiyecek-atis-karisik-kizartma-tabagi",
+            "price": 44000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Çıtır Tavuk",
+            "id": "bnd-palas-kahve__yiyecek-atis-citir-tavuk",
+            "price": 44000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Ispanaklı Börek",
+            "id": "bnd-palas-kahve__yiyecek-atis-ispanakli-borek",
+            "price": 14000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Peynirli Börek",
+            "id": "bnd-palas-kahve__yiyecek-atis-peynirli-borek",
+            "price": 14000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Tereyağlı Kruvasan",
+            "id": "bnd-palas-kahve__yiyecek-atis-tereyagli-kruvasan",
+            "price": 19000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Tost Tabağı",
+            "id": "bnd-palas-kahve__yiyecek-atis-tost-tabagi",
+            "price": 28000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Sucuklu Yumurta",
+            "id": "bnd-palas-kahve__yiyecek-atis-sucuklu-yumurta",
+            "price": 29000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Yağda Yumurta",
+            "id": "bnd-palas-kahve__yiyecek-atis-yagda-yumurta",
+            "price": 19000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Menemen",
+            "id": "bnd-palas-kahve__yiyecek-atis-menemen",
+            "price": 29000
+          },
+          {
+            "category": "Yiyecek & Atıştırmalıklar",
+            "name": "Omlet",
+            "id": "bnd-palas-kahve__yiyecek-atis-omlet",
+            "price": 29000
+          },
+          {
+            "category": "Pastalar",
+            "name": "Çikolatalı Pasta",
+            "id": "bnd-palas-kahve__pastalar-cikolatali-pasta",
+            "price": 24500
+          },
+          {
+            "category": "Pastalar",
+            "name": "Mozaik Pasta",
+            "id": "bnd-palas-kahve__pastalar-mozaik-pasta",
+            "price": 24500
+          },
+          {
+            "category": "Pastalar",
+            "name": "Tiramisu",
+            "id": "bnd-palas-kahve__pastalar-tiramisu",
+            "price": 24500
+          },
+          {
+            "category": "Pastalar",
+            "name": "Cheesecake",
+            "id": "bnd-palas-kahve__pastalar-cheesecake",
+            "price": 24500
+          },
+          {
+            "category": "Pastalar",
+            "name": "Browni",
+            "id": "bnd-palas-kahve__pastalar-browni",
+            "price": 24500
+          },
+          {
+            "category": "Pastalar",
+            "name": "Magnolya",
+            "id": "bnd-palas-kahve__pastalar-magnolya",
+            "price": 24500
+          },
+          {
+            "category": "Pastalar",
+            "name": "Sufle",
+            "id": "bnd-palas-kahve__pastalar-sufle",
+            "price": 28000
+          },
+          {
+            "category": "Pastalar",
+            "name": "Dilim Kek",
+            "id": "bnd-palas-kahve__pastalar-dilim-kek",
+            "price": 19000
+          },
+          {
+            "category": "Kahvaltılar",
+            "name": "Kahvaltı Tabağı + Sınırsız Çay + Türk Kahvesi",
+            "id": "bnd-palas-kahve__kahvaltilar-kahvalti-tabagi-sinirsiz-cay-turk-kahves",
+            "price": 73000
+          },
+          {
+            "category": "Kahvaltılar",
+            "name": "Ekspres Kahvaltı",
+            "description": "Bal, tereyağı, zeytin, beyaz peynir, haşlanmış yumurta, domates, salatalık, zeytinyağı, kekik; bir fincan çay",
+            "id": "bnd-palas-kahve__kahvaltilar-ekspres-kahvalti",
+            "price": 50000
+          },
+          {
+            "category": "Kahvaltılar",
+            "name": "Serpme Kahvaltı (İki Kişilik)",
+            "description": "Sınırsız çay ve Türk kahvesi dahil",
+            "id": "bnd-palas-kahve__kahvaltilar-serpme-kahvalti-iki-kisilik",
+            "price": 135000
+          }
+        ]
+      },
+      "cover": {
+        "kind": "library",
+        "key": "kose-kahve__latte",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-callia-coffee",
+      "name": "Callia Coffee",
+      "category": "cafe",
+      "cuisines": [
+        "coffee_shop",
+        "dessert"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13238942237,
+        "name": "Callia"
+      },
+      "location": {
+        "lat": 40.342498,
+        "lon": 27.94581,
+        "address": "Şehit Hakan Palabıyık Caddesi 8/A (Central Apart)",
+        "neighbourhood": "Paşakent Mahallesi"
+      },
+      "openingHours": "Pazartesi 09:00–01:00 · Pazar 09:00–01:00 (işletme sitesinde yazdığı gibi)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://calliacoffee.com/",
+            "title": "Callia Coffee resmî sitesi",
+            "accessedAt": "2026-11-26",
+            "note": "Adres: Paşakent Mh. Şehit Hakan Palabıyık Cd. Central Apart No: 8/A"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13238942237",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 2,
+      "menu": {
+        "source": {
+          "kind": "official_site",
+          "url": "https://calliacoffee.com/menu",
+          "title": "Callia Coffee resmî sitesi (menü)",
+          "accessedAt": "2026-11-26",
+          "priceDate": null,
+          "priceStatus": "current"
+        },
+        "note": "Sayfada fiyat güncelleme tarihi yok; erişim tarihi 26.11.2026. Sitede ayrıca \"Servis Ücreti 60 TL\" yazıyor. Alerjen bilgisi yayımlanmamış.",
+        "items": [
+          {
+            "category": "Espresso Bar",
+            "name": "Espresso",
+            "id": "bnd-callia-coffee__espresso-bar-espresso",
+            "price": 11000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Double Espresso",
+            "id": "bnd-callia-coffee__espresso-bar-double-espresso",
+            "price": 14000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Espresso Macchiato",
+            "id": "bnd-callia-coffee__espresso-bar-espresso-macchiato",
+            "price": 15000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Affogato",
+            "id": "bnd-callia-coffee__espresso-bar-affogato",
+            "price": 26000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Americano",
+            "id": "bnd-callia-coffee__espresso-bar-americano",
+            "price": 20000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Sütlü Americano",
+            "id": "bnd-callia-coffee__espresso-bar-sutlu-americano",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Latte",
+            "id": "bnd-callia-coffee__espresso-bar-latte",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Aromalı Latte (Karamel, Vanilya, Fındık, Badem, Cookie, Zebra, White, Tiramisu)",
+            "id": "bnd-callia-coffee__espresso-bar-aromali-latte-karamel-vanilya-findik-bad",
+            "price": 24000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Cafe Miel",
+            "id": "bnd-callia-coffee__espresso-bar-cafe-miel",
+            "price": 25000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Flat White",
+            "id": "bnd-callia-coffee__espresso-bar-flat-white",
+            "price": 25000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Cappuccino",
+            "id": "bnd-callia-coffee__espresso-bar-cappuccino",
+            "price": 22000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Cortado",
+            "id": "bnd-callia-coffee__espresso-bar-cortado",
+            "price": 25000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Caramel Macchiato",
+            "id": "bnd-callia-coffee__espresso-bar-caramel-macchiato",
+            "price": 25000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Salted Caramel",
+            "id": "bnd-callia-coffee__espresso-bar-salted-caramel",
+            "price": 25000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Mocha",
+            "id": "bnd-callia-coffee__espresso-bar-mocha",
+            "price": 25000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "White Mocha",
+            "id": "bnd-callia-coffee__espresso-bar-white-mocha",
+            "price": 25000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Zebra Mocha",
+            "id": "bnd-callia-coffee__espresso-bar-zebra-mocha",
+            "price": 25000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Kavrulmuş Bademli Latte",
+            "id": "bnd-callia-coffee__espresso-bar-kavrulmus-bademli-latte",
+            "price": 26000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Lotus Latte",
+            "id": "bnd-callia-coffee__espresso-bar-lotus-latte",
+            "price": 27000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Tiramisu Latte",
+            "id": "bnd-callia-coffee__espresso-bar-tiramisu-latte",
+            "price": 26000
+          },
+          {
+            "category": "Espresso Bar",
+            "name": "Pumpkin Spice Latte",
+            "id": "bnd-callia-coffee__espresso-bar-pumpkin-spice-latte",
+            "price": 26000
+          },
+          {
+            "category": "Brew Bar",
+            "name": "V60",
+            "id": "bnd-callia-coffee__brew-bar-v60",
+            "price": 26000
+          },
+          {
+            "category": "Brew Bar",
+            "name": "Chemex",
+            "id": "bnd-callia-coffee__brew-bar-chemex",
+            "price": 26000
+          },
+          {
+            "category": "Brew Bar",
+            "name": "Filtre Kahve",
+            "id": "bnd-callia-coffee__brew-bar-filtre-kahve",
+            "price": 20000
+          },
+          {
+            "category": "Brew Bar",
+            "name": "Sütlü Filtre Kahve",
+            "id": "bnd-callia-coffee__brew-bar-sutlu-filtre-kahve",
+            "price": 22000
+          },
+          {
+            "category": "Brew Bar",
+            "name": "Black Eye",
+            "id": "bnd-callia-coffee__brew-bar-black-eye",
+            "price": 28000
+          },
+          {
+            "category": "Brew Bar",
+            "name": "Red Eye",
+            "id": "bnd-callia-coffee__brew-bar-red-eye",
+            "price": 24000
+          },
+          {
+            "category": "Brew Bar",
+            "name": "Death Eye",
+            "id": "bnd-callia-coffee__brew-bar-death-eye",
+            "price": 32000
+          },
+          {
+            "category": "Brew Bar",
+            "name": "Cold Brew",
+            "id": "bnd-callia-coffee__brew-bar-cold-brew",
+            "price": 22000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Americano",
+            "id": "bnd-callia-coffee__ice-coffee-ice-americano",
+            "price": 22000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Filtre Kahve",
+            "id": "bnd-callia-coffee__ice-coffee-ice-filtre-kahve",
+            "price": 22000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Latte",
+            "id": "bnd-callia-coffee__ice-coffee-ice-latte",
+            "price": 23000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Aromalı Ice Latte (Karamel, Vanilya, Fındık, Badem)",
+            "id": "bnd-callia-coffee__ice-coffee-aromali-ice-latte-karamel-vanilya-findik",
+            "price": 25000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Aromalı Ice Latte (Cookie, Zebra, White, Tiramisu)",
+            "id": "bnd-callia-coffee__ice-coffee-aromali-ice-latte-cookie-zebra-white-tir",
+            "price": 26000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Mocha",
+            "id": "bnd-callia-coffee__ice-coffee-ice-mocha",
+            "price": 26000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Flat White",
+            "id": "bnd-callia-coffee__ice-coffee-ice-flat-white",
+            "price": 26000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Red Eye",
+            "id": "bnd-callia-coffee__ice-coffee-ice-red-eye",
+            "price": 26000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Black Eye",
+            "id": "bnd-callia-coffee__ice-coffee-ice-black-eye",
+            "price": 28000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Lotus Latte",
+            "id": "bnd-callia-coffee__ice-coffee-ice-lotus-latte",
+            "price": 28000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Death Eye",
+            "id": "bnd-callia-coffee__ice-coffee-ice-death-eye",
+            "price": 32000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Ice Frappe",
+            "id": "bnd-callia-coffee__ice-coffee-ice-frappe",
+            "price": 24000
+          },
+          {
+            "category": "Ice Coffee",
+            "name": "Aromalı Ice Frappe (Karamel, Çikolata)",
+            "id": "bnd-callia-coffee__ice-coffee-aromali-ice-frappe-karamel-cikolata",
+            "price": 25000
+          },
+          {
+            "category": "Matcha & Mate",
+            "name": "Matcha Latte",
+            "id": "bnd-callia-coffee__matcha-mate-matcha-latte",
+            "price": 26000
+          },
+          {
+            "category": "Matcha & Mate",
+            "name": "Aromalı Matcha Latte (Çilek, Lavanta)",
+            "id": "bnd-callia-coffee__matcha-mate-aromali-matcha-latte-cilek-lavanta",
+            "price": 28000
+          },
+          {
+            "category": "Matcha & Mate",
+            "name": "Ice Matcha Latte",
+            "id": "bnd-callia-coffee__matcha-mate-ice-matcha-latte",
+            "price": 26000
+          },
+          {
+            "category": "Matcha & Mate",
+            "name": "Aromalı Ice Matcha Latte (Lavanta, Mango, Çilek)",
+            "id": "bnd-callia-coffee__matcha-mate-aromali-ice-matcha-latte-lavanta-mango-c",
+            "price": 28000
+          },
+          {
+            "category": "Matcha & Mate",
+            "name": "Ice Çilekli Matcha Latte",
+            "id": "bnd-callia-coffee__matcha-mate-ice-cilekli-matcha-latte",
+            "price": 28000
+          },
+          {
+            "category": "Matcha & Mate",
+            "name": "Matea",
+            "id": "bnd-callia-coffee__matcha-mate-matea",
+            "price": 20000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Çay",
+            "id": "bnd-callia-coffee__hot-drinks-cay",
+            "price": 7000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Fincan Çay",
+            "id": "bnd-callia-coffee__hot-drinks-fincan-cay",
+            "price": 12000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Sütlü Çay",
+            "id": "bnd-callia-coffee__hot-drinks-sutlu-cay",
+            "price": 12000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Türk Kahvesi",
+            "id": "bnd-callia-coffee__hot-drinks-turk-kahvesi",
+            "price": 14000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Double Türk Kahvesi",
+            "id": "bnd-callia-coffee__hot-drinks-double-turk-kahvesi",
+            "price": 16000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Damla Sakızlı Türk Kahvesi",
+            "id": "bnd-callia-coffee__hot-drinks-damla-sakizli-turk-kahvesi",
+            "price": 15000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Sütlü Menengiç",
+            "id": "bnd-callia-coffee__hot-drinks-sutlu-menengic",
+            "price": 16000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Sıcak Çikolata",
+            "id": "bnd-callia-coffee__hot-drinks-sicak-cikolata",
+            "price": 22000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Beyaz Çikolata",
+            "id": "bnd-callia-coffee__hot-drinks-beyaz-cikolata",
+            "price": 22000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Salep",
+            "id": "bnd-callia-coffee__hot-drinks-salep",
+            "price": 22000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Chai Tea Latte",
+            "id": "bnd-callia-coffee__hot-drinks-chai-tea-latte",
+            "price": 22000
+          },
+          {
+            "category": "Hot Drinks",
+            "name": "Ballı Süt",
+            "id": "bnd-callia-coffee__hot-drinks-balli-sut",
+            "price": 15000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Ihlamur",
+            "id": "bnd-callia-coffee__bitki-caylar-ihlamur",
+            "price": 20000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Yeşil Çay",
+            "id": "bnd-callia-coffee__bitki-caylar-yesil-cay",
+            "price": 20000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Yaseminli Yeşil Çay",
+            "id": "bnd-callia-coffee__bitki-caylar-yaseminli-yesil-cay",
+            "price": 20000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Kış Çayı",
+            "id": "bnd-callia-coffee__bitki-caylar-kis-cayi",
+            "price": 20000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Ada Çayı",
+            "id": "bnd-callia-coffee__bitki-caylar-ada-cayi",
+            "price": 20000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Hibiscus",
+            "id": "bnd-callia-coffee__bitki-caylar-hibiscus",
+            "price": 20000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Papatya Çayı",
+            "id": "bnd-callia-coffee__bitki-caylar-papatya-cayi",
+            "price": 20000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Lord Grey No:11",
+            "id": "bnd-callia-coffee__bitki-caylar-lord-grey-no-11",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Blend Sonbahar Çayı No:12",
+            "id": "bnd-callia-coffee__bitki-caylar-blend-sonbahar-cayi-no-12",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Blend Yeşil Çayı No:13",
+            "id": "bnd-callia-coffee__bitki-caylar-blend-yesil-cayi-no-13",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Blend Kış Çayı No:14",
+            "id": "bnd-callia-coffee__bitki-caylar-blend-kis-cayi-no-14",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Rooibos No:15",
+            "id": "bnd-callia-coffee__bitki-caylar-rooibos-no-15",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Guara Ginseng No:16",
+            "id": "bnd-callia-coffee__bitki-caylar-guara-ginseng-no-16",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Lady Grey No:17",
+            "id": "bnd-callia-coffee__bitki-caylar-lady-grey-no-17",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Mango Yeşil Çay No:18",
+            "id": "bnd-callia-coffee__bitki-caylar-mango-yesil-cay-no-18",
+            "price": 22000
+          },
+          {
+            "category": "Bitki Çayları",
+            "name": "Oolong Çayı No:19",
+            "id": "bnd-callia-coffee__bitki-caylar-oolong-cayi-no-19",
+            "price": 22000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Çilekli Mojito",
+            "id": "bnd-callia-coffee__handmade-moc-cilekli-mojito",
+            "price": 27000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Bubble Gum",
+            "id": "bnd-callia-coffee__handmade-moc-bubble-gum",
+            "price": 27000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Nane Mojito",
+            "id": "bnd-callia-coffee__handmade-moc-nane-mojito",
+            "price": 27000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Hermosa",
+            "id": "bnd-callia-coffee__handmade-moc-hermosa",
+            "price": 27000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Aurora",
+            "id": "bnd-callia-coffee__handmade-moc-aurora",
+            "price": 30000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Asian Breeze",
+            "id": "bnd-callia-coffee__handmade-moc-asian-breeze",
+            "price": 27000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Island Serenity",
+            "id": "bnd-callia-coffee__handmade-moc-island-serenity",
+            "price": 27000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Chili Cloud",
+            "id": "bnd-callia-coffee__handmade-moc-chili-cloud",
+            "price": 30000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Sour Sorrel",
+            "id": "bnd-callia-coffee__handmade-moc-sour-sorrel",
+            "price": 30000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Berry Hibiscus",
+            "id": "bnd-callia-coffee__handmade-moc-berry-hibiscus",
+            "price": 25000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Cool Lime",
+            "id": "bnd-callia-coffee__handmade-moc-cool-lime",
+            "price": 25000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Limonata",
+            "id": "bnd-callia-coffee__handmade-moc-limonata",
+            "price": 15000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Çilekli Limonata",
+            "id": "bnd-callia-coffee__handmade-moc-cilekli-limonata",
+            "price": 17000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Naneli Limonata",
+            "id": "bnd-callia-coffee__handmade-moc-naneli-limonata",
+            "price": 17000
+          },
+          {
+            "category": "Handmade & Moctail",
+            "name": "Yaban Mersini Limonata",
+            "id": "bnd-callia-coffee__handmade-moc-yaban-mersini-limonata",
+            "price": 17000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Çilek Smoothie",
+            "id": "bnd-callia-coffee__smoothie-mil-cilek-smoothie",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Muz Smoothie",
+            "id": "bnd-callia-coffee__smoothie-mil-muz-smoothie",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Blueberry Smoothie",
+            "id": "bnd-callia-coffee__smoothie-mil-blueberry-smoothie",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Mango Smoothie",
+            "id": "bnd-callia-coffee__smoothie-mil-mango-smoothie",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Mango Ananas Smoothie",
+            "id": "bnd-callia-coffee__smoothie-mil-mango-ananas-smoothie",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Çilek Muz Smoothie",
+            "id": "bnd-callia-coffee__smoothie-mil-cilek-muz-smoothie",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Çikolata Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-cikolata-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Vişne Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-visne-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Kavun Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-kavun-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Çilek Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-cilek-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Oreo Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-oreo-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Bal Badem Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-bal-badem-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Karamel Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-karamel-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Lotus Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-lotus-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Karadut Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-karadut-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Smoothie & Milkshake",
+            "name": "Espresso Milkshake",
+            "id": "bnd-callia-coffee__smoothie-mil-espresso-milkshake",
+            "price": 25000
+          },
+          {
+            "category": "Iced Chocolate & Frozen",
+            "name": "Iced Chocolate",
+            "id": "bnd-callia-coffee__iced-chocola-iced-chocolate",
+            "price": 21000
+          },
+          {
+            "category": "Iced Chocolate & Frozen",
+            "name": "Aromalı Iced Chocolate (Çilek, Vanilya, Frambuaz, Hazelnut)",
+            "id": "bnd-callia-coffee__iced-chocola-aromali-iced-chocolate-cilek-vanilya-fra",
+            "price": 23000
+          },
+          {
+            "category": "Iced Chocolate & Frozen",
+            "name": "Iced White Chocolate",
+            "id": "bnd-callia-coffee__iced-chocola-iced-white-chocolate",
+            "price": 21000
+          },
+          {
+            "category": "Iced Chocolate & Frozen",
+            "name": "Aromalı Iced White Chocolate (Strawberry, Frambuaz, Hazelnut)",
+            "id": "bnd-callia-coffee__iced-chocola-aromali-iced-white-chocolate-strawberry-",
+            "price": 23000
+          },
+          {
+            "category": "Iced Chocolate & Frozen",
+            "name": "Çilek Frozen",
+            "id": "bnd-callia-coffee__iced-chocola-cilek-frozen",
+            "price": 22000
+          },
+          {
+            "category": "Iced Chocolate & Frozen",
+            "name": "Blueberry Frozen",
+            "id": "bnd-callia-coffee__iced-chocola-blueberry-frozen",
+            "price": 22000
+          },
+          {
+            "category": "Iced Chocolate & Frozen",
+            "name": "Mango Frozen",
+            "id": "bnd-callia-coffee__iced-chocola-mango-frozen",
+            "price": 22000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Su",
+            "id": "bnd-callia-coffee__soft-drinks-su",
+            "price": 6000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Soda",
+            "id": "bnd-callia-coffee__soft-drinks-soda",
+            "price": 10000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Karpuz Çilek Soda",
+            "id": "bnd-callia-coffee__soft-drinks-karpuz-cilek-soda",
+            "price": 12000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Limonlu Soda",
+            "id": "bnd-callia-coffee__soft-drinks-limonlu-soda",
+            "price": 12000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Kivili Soda",
+            "id": "bnd-callia-coffee__soft-drinks-kivili-soda",
+            "price": 12000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Narlı Soda",
+            "id": "bnd-callia-coffee__soft-drinks-narli-soda",
+            "price": 12000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Churchill",
+            "id": "bnd-callia-coffee__soft-drinks-churchill",
+            "price": 12000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Red Bull",
+            "id": "bnd-callia-coffee__soft-drinks-red-bull",
+            "price": 20000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Schweppes Original",
+            "id": "bnd-callia-coffee__soft-drinks-schweppes-original",
+            "price": 15000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Schweppes Bitter Lemon",
+            "id": "bnd-callia-coffee__soft-drinks-schweppes-bitter-lemon",
+            "price": 15000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Coca Cola",
+            "id": "bnd-callia-coffee__soft-drinks-coca-cola",
+            "price": 15000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Coca Cola Zero",
+            "id": "bnd-callia-coffee__soft-drinks-coca-cola-zero",
+            "price": 15000
+          },
+          {
+            "category": "Soft Drinks",
+            "name": "Sprite",
+            "id": "bnd-callia-coffee__soft-drinks-sprite",
+            "price": 15000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Suffle",
+            "id": "bnd-callia-coffee__tatlilar-suffle",
+            "price": 25000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Dolce Triade",
+            "id": "bnd-callia-coffee__tatlilar-dolce-triade",
+            "price": 36000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Belçika Rüyası",
+            "id": "bnd-callia-coffee__tatlilar-belcika-ruyasi",
+            "price": 36000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Lotus Cup",
+            "id": "bnd-callia-coffee__tatlilar-lotus-cup",
+            "price": 26000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Brownie",
+            "id": "bnd-callia-coffee__tatlilar-brownie",
+            "price": 36000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Redy",
+            "id": "bnd-callia-coffee__tatlilar-redy",
+            "price": 36000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Tiramisu",
+            "id": "bnd-callia-coffee__tatlilar-tiramisu",
+            "price": 25000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Callia",
+            "id": "bnd-callia-coffee__tatlilar-callia",
+            "price": 39000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Lotus Dreams",
+            "id": "bnd-callia-coffee__tatlilar-lotus-dreams",
+            "price": 36000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "San Sebastian",
+            "id": "bnd-callia-coffee__tatlilar-san-sebastian",
+            "price": 30000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Mini Kruvasan Tabağı (Tek Kişilik)",
+            "id": "bnd-callia-coffee__tatlilar-mini-kruvasan-tabagi-tek-kisilik",
+            "price": 30000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Mini Kruvasan Tabağı (İki Kişilik)",
+            "id": "bnd-callia-coffee__tatlilar-mini-kruvasan-tabagi-iki-kisilik",
+            "price": 45000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Berry Dome",
+            "id": "bnd-callia-coffee__tatlilar-berry-dome",
+            "price": 25000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Cherry Dome",
+            "id": "bnd-callia-coffee__tatlilar-cherry-dome",
+            "price": 25000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Lotus Cheesecake",
+            "id": "bnd-callia-coffee__tatlilar-lotus-cheesecake",
+            "price": 25000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Trattoria Tiramisu",
+            "id": "bnd-callia-coffee__tatlilar-trattoria-tiramisu",
+            "price": 25000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Lotus Magnolia Cup",
+            "id": "bnd-callia-coffee__tatlilar-lotus-magnolia-cup",
+            "price": 28000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Dubai Cup",
+            "id": "bnd-callia-coffee__tatlilar-dubai-cup",
+            "price": 28000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Bol Çikolatalı Pasta",
+            "id": "bnd-callia-coffee__tatlilar-bol-cikolatali-pasta",
+            "price": 27000
+          },
+          {
+            "category": "Tatlılar",
+            "name": "Yaban Mersinli Çıtır Pasta",
+            "id": "bnd-callia-coffee__tatlilar-yaban-mersinli-citir-pasta",
+            "price": 27000
+          },
+          {
+            "category": "Callia Duo",
+            "name": "Filtre Kahve + Kruvasan (Tek Kişilik)",
+            "id": "bnd-callia-coffee__callia-duo-filtre-kahve-kruvasan-tek-kisilik",
+            "price": 45000
+          },
+          {
+            "category": "Callia Duo",
+            "name": "Filtre Kahve + Callia",
+            "id": "bnd-callia-coffee__callia-duo-filtre-kahve-callia",
+            "price": 50000
+          },
+          {
+            "category": "Callia Duo",
+            "name": "Filtre Kahve + Redy",
+            "id": "bnd-callia-coffee__callia-duo-filtre-kahve-redy",
+            "price": 48000
+          },
+          {
+            "category": "Callia Duo",
+            "name": "Filtre Kahve + Lotus Dreams",
+            "id": "bnd-callia-coffee__callia-duo-filtre-kahve-lotus-dreams",
+            "price": 48000
+          },
+          {
+            "category": "Dondurma",
+            "name": "Dondurma (top başı, en az iki top)",
+            "id": "bnd-callia-coffee__dondurma-dondurma-top-basi-en-az-iki-top",
+            "price": 8000
+          }
+        ],
+        "fees": [
+          {
+            "label": "Servis ücreti",
+            "amount": 6000,
+            "per": "unspecified",
+            "note": "İşletme menüsünde \"Ekstralar\" altında açıklamasız \"Servis Ücreti 60 TL\" satırı var; kişi, masa ya da sipariş başına olduğu belirtilmemiş. Fiyatlara eklenmez; bütçe önerileri en kötü durumda bir kez alınacağını varsayar.",
+            "source": {
+              "url": "https://calliacoffee.com/menu",
+              "accessedAt": "2026-11-26"
+            }
+          }
+        ]
+      },
+      "cover": {
+        "kind": "library",
+        "key": "kose-kahve__filtre",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-kent-lokantasi-kurtulus",
+      "name": "Kent Lokantası (Kurtuluş Caddesi)",
+      "category": "restaurant",
+      "cuisines": [
+        "homestyle"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 12962099264,
+        "name": "Bandırma Belediyesi Kent Lokantası"
+      },
+      "location": {
+        "lat": 40.351576,
+        "lon": 27.981544,
+        "address": "Kurtuluş Caddesi 104/H",
+        "neighbourhood": "17 Eylül Mahallesi"
+      },
+      "openingHours": null,
+      "verification": {
+        "status": "verified",
+        "basis": "municipal",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "news",
+            "url": "https://www.bandirmasehir.com/kent-lokantasi-2-subesi-hizmeye-girdi/",
+            "title": "Bandırma Şehir: Kent Lokantası 2. şubesi hizmete girdi",
+            "accessedAt": "2026-11-26",
+            "publishedAt": "2024-10",
+            "note": "Birinci şube Kapalı Pazaryeri ve Yaşam Alanı'nda; ikincisi Eski Hal Binası'nda — iki ayrı şube"
+          },
+          {
+            "kind": "news",
+            "url": "https://www.istiklal.com.tr/siyaset/bandirmada-kent-lokantasi-acildi-850917h",
+            "title": "İstiklal: Bandırma'da kent lokantası açıldı",
+            "accessedAt": "2026-11-26"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/12962099264",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": {
+        "source": {
+          "kind": "news",
+          "url": "https://www.bandirma.com.tr/bandirmada-kent-lokantasi-ucretleri-aciklandi-80-tllik-menu-detaylari-burada/",
+          "title": "Bandırma Haber: Kent lokantası ücretleri (meclis kararı)",
+          "accessedAt": "2026-11-26",
+          "note": "Mart ayı meclis toplantısında kent lokantalarında yemek fiyatı 80 TL olarak belirlendi",
+          "publishedAt": "2026-03",
+          "priceDate": "2026-03",
+          "priceStatus": "unconfirmed"
+        },
+        "note": "Fiyat Mart 2026 tarihli yerel haberdeki meclis kararından alındı; işletmeden teyit edilmedi, güncel fiyat olarak kullanılmaz. Menü içeriği günlük değişir.",
+        "items": [
+          {
+            "category": "Günün Menüsü",
+            "name": "Günün menüsü (3 çeşit yemek)",
+            "description": "Belediye kent lokantası; içerik günlük değişir",
+            "id": "bnd-kent-lokantasi-kurtulus__gunun-menusu-gunun-menusu-3-cesit-yemek",
+            "price": 8000
+          }
+        ]
+      },
+      "brand": {
+        "id": "kent-lokantasi",
+        "name": "Kent Lokantası (Bandırma Belediyesi)",
+        "branchLabel": "Kurtuluş Caddesi"
+      },
+      "branchNote": "İki ayrı belediye şubesi (açılış: 17 Eylül 2024 ve 29 Ekim 2024). Mart 2026 meclis kararı haberi \"kent lokantaları\" için tek fiyat bildiriyor; 2026 faaliyeti bu haberle dolaylı olarak destekleniyor, şube bazında ayrıca teyit edilmedi.",
+      "addressNote": "Başka bir sayfada kapı numarası \"104/L\" olarak geçiyor (yayıncısı doğrulanamadı); OSM kaydı 104/H. Yerinde teyit önerilir.",
+      "cover": {
+        "kind": "library",
+        "key": "kampus-bistro__corba-kofte",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-kent-lokantasi-hal",
+      "name": "Kent Lokantası (Eski Hal Binası)",
+      "category": "restaurant",
+      "cuisines": [
+        "homestyle"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 12962099263,
+        "name": "Bandırma Belediyesi Kent Lokantası"
+      },
+      "location": {
+        "lat": 40.352816,
+        "lon": 27.973448,
+        "address": "Hal Caddesi 6 (Eski Hal Binası)",
+        "neighbourhood": "17 Eylül Mahallesi"
+      },
+      "openingHours": null,
+      "verification": {
+        "status": "verified",
+        "basis": "municipal",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "municipal",
+            "url": "https://bandirma.bel.tr/haber/bandirma-belediyesi-2-kent-lokantasi-hizmete-acildi",
+            "title": "Bandırma Belediyesi: 2. Kent Lokantası hizmete açıldı",
+            "accessedAt": "2026-11-26",
+            "note": "Belediyenin resmî sitesi; ikinci şube Eski Hal Binası'nda"
+          },
+          {
+            "kind": "news",
+            "url": "https://www.politikam.com/bandirmanin-ikinci-kent-lokantasi-cumhuriyet-bayraminda-aciliyor",
+            "title": "Politikam: İkinci Kent Lokantası Eski Hal Binası'nda açılıyor",
+            "accessedAt": "2026-11-26"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/12962099263",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": {
+        "source": {
+          "kind": "news",
+          "url": "https://www.bandirma.com.tr/bandirmada-kent-lokantasi-ucretleri-aciklandi-80-tllik-menu-detaylari-burada/",
+          "title": "Bandırma Haber: Kent lokantası ücretleri (meclis kararı)",
+          "accessedAt": "2026-11-26",
+          "note": "Mart ayı meclis toplantısında kent lokantalarında yemek fiyatı 80 TL olarak belirlendi",
+          "publishedAt": "2026-03",
+          "priceDate": "2026-03",
+          "priceStatus": "unconfirmed"
+        },
+        "note": "Fiyat Mart 2026 tarihli yerel haberdeki meclis kararından alındı; işletmeden teyit edilmedi, güncel fiyat olarak kullanılmaz. Menü içeriği günlük değişir.",
+        "items": [
+          {
+            "category": "Günün Menüsü",
+            "name": "Günün menüsü (3 çeşit yemek)",
+            "description": "Belediye kent lokantası; içerik günlük değişir",
+            "id": "bnd-kent-lokantasi-hal__gunun-menusu-gunun-menusu-3-cesit-yemek",
+            "price": 8000
+          }
+        ]
+      },
+      "brand": {
+        "id": "kent-lokantasi",
+        "name": "Kent Lokantası (Bandırma Belediyesi)",
+        "branchLabel": "Eski Hal Binası"
+      },
+      "branchNote": "İki ayrı belediye şubesi (açılış: 17 Eylül 2024 ve 29 Ekim 2024). Mart 2026 meclis kararı haberi \"kent lokantaları\" için tek fiyat bildiriyor; 2026 faaliyeti bu haberle dolaylı olarak destekleniyor, şube bazında ayrıca teyit edilmedi.",
+      "cover": {
+        "kind": "library",
+        "key": "kampus-bistro__gunun-corbasi",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-komagene-haydar-cavus",
+      "name": "Komagene (Haydar Çavuş)",
+      "category": "fast_food",
+      "cuisines": [
+        "cig_kofte"
+      ],
+      "osm": {
+        "type": "way",
+        "id": 1419239556,
+        "name": "Komagene"
+      },
+      "location": {
+        "lat": 40.353055,
+        "lon": 27.9697,
+        "address": "İsmet İnönü Caddesi 15",
+        "neighbourhood": "Haydar Çavuş Mahallesi"
+      },
+      "openingHours": "Her gün 09:00–02:00 (platform)",
+      "verification": {
+        "status": "verified",
+        "basis": "delivery_platform",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "delivery_platform",
+            "url": "https://www.migros.com.tr/yemek/komagene-etsiz-cig-kofte-bandirma-haydar-cavus-mah-st-22c86",
+            "title": "Migros Yemek şube sayfası",
+            "accessedAt": "2026-11-26",
+            "note": "Aktif şube: Komagene Etsiz Çiğ Köfte, Bandırma (Haydar Çavuş Mah.) · Çalışma saatleri (platformda yazdığı gibi, 25.12.2026): her gün 09:00–02:00"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/way/1419239556",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-cig-kofte",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-kurtulus-pide",
+      "name": "Kurtuluş Pide & Lahmacun & Kebap",
+      "category": "restaurant",
+      "cuisines": [
+        "pide",
+        "lahmacun",
+        "kebab"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13357340830,
+        "name": "Kurtuluş Pide Salonu"
+      },
+      "location": {
+        "lat": 40.354539,
+        "lon": 27.976345,
+        "address": "Kurtuluş Caddesi 77/A",
+        "neighbourhood": "Paşamescit Mahallesi"
+      },
+      "openingHours": null,
+      "verification": {
+        "status": "verified",
+        "basis": "delivery_platform",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "delivery_platform",
+            "url": "https://getir.com/yemek/restoran/kurtulus-pide-lahmacun-kebap-bandirma-pasamescit-mah-bandirma-balikesir/",
+            "title": "Getir Yemek şube sayfası",
+            "accessedAt": "2026-11-26",
+            "note": "Aktif: Kurtuluş Pide & Lahmacun & Kebap, Bandırma (Paşamescit Mah.)"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13357340830",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-pide",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-albatros-cafe",
+      "name": "Albatros (Albo) Cafe",
+      "category": "cafe",
+      "cuisines": [
+        "coffee_shop",
+        "breakfast"
+      ],
+      "osm": null,
+      "location": null,
+      "openingHours": "10:00–01:00 (işletme sitesi)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://albocafe.com/",
+            "title": "Albatros Cafe resmî sitesi",
+            "accessedAt": "2026-11-26",
+            "note": "Adres ve açılış saati sitede; menü sayfaları otomatik erişime yanıt vermedi"
+          }
+        ]
+      },
+      "studentPriority": 3,
+      "menu": null,
+      "addressOnly": {
+        "address": "Atatürk Caddesi No:9 D:3 (İş Bankası yanı)",
+        "neighbourhood": "Haydar Çavuş Mahallesi"
+      },
+      "cover": {
+        "kind": "library",
+        "key": "kampus-bistro__kahve-kurabiye",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-neya-street-food",
+      "name": "Neya Street Food",
+      "category": "fast_food",
+      "cuisines": [
+        "burger"
+      ],
+      "osm": null,
+      "location": null,
+      "openingHours": "Per 16:00–23:45 · Cum 12:30–00:45 · Cmt 12:45–23:45 · Paz 13:15–23:45 (platformda görünen günler)",
+      "verification": {
+        "status": "verified",
+        "basis": "delivery_platform",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "delivery_platform",
+            "url": "https://www.migros.com.tr/yemek/neya-street-food-bandirma-haci-yusuf-mah-st-32a77",
+            "title": "Migros Yemek şube sayfası",
+            "accessedAt": "2026-11-26",
+            "note": "Aktif: Neya Street Food, Bandırma (Hacı Yusuf Mah.)"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addressOnly": {
+        "address": null,
+        "neighbourhood": "Hacı Yusuf Mahallesi"
+      },
+      "cover": {
+        "kind": "library",
+        "key": "liman-burger__klasik",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-snack-rice-foods",
+      "name": "Snack & Rice Food's",
+      "category": "fast_food",
+      "cuisines": [
+        "rice",
+        "pasta"
+      ],
+      "osm": null,
+      "location": null,
+      "openingHours": "Her gün 10:30–05:00 (platform)",
+      "verification": {
+        "status": "verified",
+        "basis": "delivery_platform",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "delivery_platform",
+            "url": "https://www.migros.com.tr/yemek/snack-rice-foods-bandirma-pasakonak-mah-st-2198d",
+            "title": "Migros Yemek şube sayfası",
+            "accessedAt": "2026-11-26",
+            "note": "Aktif: Snack & Rice Food's, Bandırma"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addressOnly": {
+        "address": null,
+        "neighbourhood": "Paşakonak Mah. (platformda yazdığı gibi)"
+      },
+      "cover": {
+        "kind": "library",
+        "key": "makarna-atolyesi__tavuklu-kremali",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-green-cafe",
+      "name": "Green Cafe Bandırma",
+      "category": "cafe",
+      "cuisines": [
+        "coffee_shop",
+        "sandwich"
+      ],
+      "osm": null,
+      "location": null,
+      "openingHours": null,
+      "verification": {
+        "status": "verified",
+        "basis": "delivery_platform",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "delivery_platform",
+            "url": "https://www.yemeksepeti.com/restaurant/j8bb/green-cafe-bandirma",
+            "title": "Yemeksepeti şube sayfası",
+            "accessedAt": "2026-11-26",
+            "note": "Aktif: Green Cafe Bandırma, Balıkesir"
+          }
+        ]
+      },
+      "studentPriority": 2,
+      "menu": null,
+      "addressOnly": {
+        "address": null,
+        "neighbourhood": null
+      },
+      "cover": {
+        "kind": "library",
+        "key": "kose-kahve__sandvic",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-burger-king",
+      "name": "Burger King (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "burger"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647410,
+        "name": "Burger King"
+      },
+      "location": {
+        "lat": 40.3439,
+        "lon": 27.98042,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Burger King\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647410",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "liman-burger__menu",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-baydoner",
+      "name": "Baydöner (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "kebab",
+        "doner"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647409,
+        "name": "Baydöner"
+      },
+      "location": {
+        "lat": 40.34382,
+        "lon": 27.98051,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Bay Döner\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647409",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-doner",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-bursa-kebap-evi",
+      "name": "Bursa Kebap Evi (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "kebab"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647408,
+        "name": "Bursa Kebap Evi"
+      },
+      "location": {
+        "lat": 40.34373,
+        "lon": 27.9806,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Bursa Kebap Evi\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647408",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-iskender",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-arbys",
+      "name": "Arby's (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "sandwich"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647407,
+        "name": "Arby's"
+      },
+      "location": {
+        "lat": 40.34365,
+        "lon": 27.98069,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Arby's\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647407",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 2,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-roast-beef",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-popeyes",
+      "name": "Popeyes (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "chicken"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393640000,
+        "name": "Popeyes"
+      },
+      "location": {
+        "lat": 40.34358,
+        "lon": 27.98058,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Popeyes\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393640000",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-citir-tavuk",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-tavada-tavuk",
+      "name": "Tavada Tavuk (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "chicken"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647401,
+        "name": "Tavada Tavuk"
+      },
+      "location": {
+        "lat": 40.34366,
+        "lon": 27.98049,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Tavada Tavuk\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647401",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__soslu-tavuk-makarna",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-pasaport-pizza",
+      "name": "Pasaport Pizza (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "pizza"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647403,
+        "name": "Pasaport Pizza"
+      },
+      "location": {
+        "lat": 40.34383,
+        "lon": 27.98031,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Pasaport Pizza\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647403",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-pizza-1",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-terra-pizza",
+      "name": "Terra Pizza (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "pizza"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393639997,
+        "name": "Terra Pizza"
+      },
+      "location": {
+        "lat": 40.34333,
+        "lon": 27.98085,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Terra Pizza\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393639997",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-pizza-2",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-manti-keyfi",
+      "name": "Mantı Keyfi (Liman AVM)",
+      "category": "restaurant",
+      "cuisines": [
+        "manti"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647404,
+        "name": "Mantı Keyfi"
+      },
+      "location": {
+        "lat": 40.3434,
+        "lon": 27.98097,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Mantı Keyfi\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647404",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 2,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-manti",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-kumpir-box",
+      "name": "Kumpir Box (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "kumpir"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647406,
+        "name": "Kumpir Box"
+      },
+      "location": {
+        "lat": 40.34357,
+        "lon": 27.98078,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Kumpir Box\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647406",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 2,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-kumpir",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-tatlises-cigkofte",
+      "name": "Tatlıses Çiğ Köfte (Liman AVM)",
+      "category": "fast_food",
+      "cuisines": [
+        "cig_kofte"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647402,
+        "name": "Tatlıses Çiğ Köfte"
+      },
+      "location": {
+        "lat": 40.34375,
+        "lon": 27.9804,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Tatlıses Çiğköfte\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647402",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 1,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-cig-kofte-2",
+        "representative": true
+      }
+    },
+    {
+      "id": "bnd-liman-avm-mado",
+      "name": "Mado (Liman AVM)",
+      "category": "cafe",
+      "cuisines": [
+        "dessert",
+        "coffee_shop"
+      ],
+      "osm": {
+        "type": "node",
+        "id": 13393647405,
+        "name": "Mado"
+      },
+      "location": {
+        "lat": 40.34348,
+        "lon": 27.98088,
+        "address": "Atatürk Caddesi 150 (Liman AVM)",
+        "neighbourhood": "Liman AVM"
+      },
+      "openingHours": "AVM çalışma saatlerine tabidir (ayrı saat yayımlanmamış)",
+      "verification": {
+        "status": "verified",
+        "basis": "official_site",
+        "checkedAt": "2026-11-26",
+        "sources": [
+          {
+            "kind": "official_site",
+            "url": "https://www.limanavm.com.tr/kategori-detay.php?id=9",
+            "title": "Liman AVM resmî sitesi (mağaza listesi)",
+            "accessedAt": "2026-11-26",
+            "note": "Liman AVM, Atatürk Cad. No:150 · Bandırma — yeme-içme kiracıları listesinde yer alıyor (\"Mado\")"
+          },
+          {
+            "kind": "osm",
+            "url": "https://www.openstreetmap.org/node/13393647405",
+            "title": "OpenStreetMap kaydı",
+            "accessedAt": "2026-11-26",
+            "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+          }
+        ]
+      },
+      "studentPriority": 3,
+      "menu": null,
+      "addedIn": "4.5",
+      "cover": {
+        "kind": "library",
+        "key": "temsili__kapak-dondurma",
+        "representative": true
+      }
+    }
+  ],
+  "pending": [
+    {
+      "name": "Noir Cafe & Kitchen",
+      "osm": "node/13096897997",
+      "address": "Cumhuriyet Caddesi 10/1, Haydar Çavuş",
+      "independentSources": "Wanderlog; eniyikahvalti.com (\"Noir Kitchen And Pub\", 08:00–23:00)",
+      "note": "Menü bulunamadı",
+      "extraSources45": "4.5 araştırmasında yeni bağımsız kaynak bulunamadı."
+    },
+    {
+      "name": "İnegöl Et Restoran",
+      "osm": "node/2840935801",
+      "address": "Haydar Çavuş Cumhuriyet Meydanı 5/A",
+      "independentSources": "TripAdvisor; enuygun.com rehberi",
+      "note": "",
+      "extraSources45": "OSM'de aynı adla ikinci kayıt (node/13043087911, Sevgi Yolu 8/D) — iki şube ya da tekrar olabilir. Resmî site/menü bulunamadı."
+    },
+    {
+      "name": "Tarihi Bandırma İskendercisi",
+      "osm": "node/13045558579",
+      "address": "Saatçiler Caddesi 17/B",
+      "independentSources": "TripAdvisor",
+      "note": "Yakında benzer adlı ikinci OSM kaydı var (way/1183760425) — tekrar olabilir",
+      "extraSources45": "TripAdvisor (134 yorum) ve enuygun.com rehberinde geçiyor; OSM'de üç benzer kayıt (node/13045558579, way/1183760425, \"Gerçek Tarihi… İsmail Usta\"). Resmî site yok."
+    },
+    {
+      "name": "Şeyhmus Usta",
+      "osm": "node/10995855927",
+      "address": "İstiklal Caddesi 14-16/A",
+      "independentSources": "Restaurant Guru (\"Çarşı Şube\")",
+      "note": "Paşakent'te ikinci şube kaydı (node/13282948700)",
+      "extraSources45": "OSM'de iki şube (İstiklal Cad. 14-16/A ve Şehit Cem Güçlü Cad. 25/B); RestaurantGuru'da \"Çarşı Şube\" ve \"Günaydın Mah.\" olarak iki kayıt. Resmî site/menü bulunamadı."
+    },
+    {
+      "name": "Şehir Restoran",
+      "osm": "way/1183760100",
+      "address": "Cumhuriyet Caddesi 49, Hacı Yusuf",
+      "independentSources": "TripAdvisor; Restaurant Guru",
+      "note": "Alkollü servis olabilir",
+      "extraSources45": "OSM way/1183760100 (Cumhuriyet Cad. 49); RestaurantGuru 778 değerlendirme. qrmenue.com müşteri listesinde \"Şehir Gurme Kahvaltı\" var ama aynı işletme olduğu doğrulanamadı."
+    },
+    {
+      "name": "Riva Et Balık Restaurant",
+      "osm": "node/13045558570",
+      "address": "12003 Sokak 4/A",
+      "independentSources": "Restaurant Guru (\"Bandırma Riva Restaurant\")",
+      "note": "",
+      "extraSources45": "RestaurantGuru (327 değerlendirme) — rehber kaynağı, doğrulama için yeterli sayılmaz."
+    },
+    {
+      "name": "ByBalık Lokantası",
+      "osm": "node/10009947665",
+      "address": "Sahil Sokağı 76/A",
+      "independentSources": "OSM website etiketi (bybalik.net, açılamadı); Restaurant Guru",
+      "note": "",
+      "extraSources45": "OSM kaydında resmî site bybalik.net; RestaurantGuru'da 11.10.2025 tarihli ziyaret yorumu. Site otomatik erişime yanıt vermedi."
+    },
+    {
+      "name": "Goldfingers",
+      "osm": "node/13042900434",
+      "address": "Sevgi Yolu 7/D",
+      "independentSources": "Restaurant Guru (\"Goldenfingers Bandırma\")",
+      "note": "",
+      "extraSources45": "RestaurantGuru'da \"Goldenfingers Bandırma\" (düşük puan) — rehber kaynağı."
+    },
+    {
+      "name": "Nuvola Coffee",
+      "osm": "node/13021672840",
+      "address": "11000 Sokak 2/A",
+      "independentSources": "Restaurant Guru (\"Nuvola Cafe\")",
+      "note": "",
+      "extraSources45": "4.5 araştırmasında yeni bağımsız kaynak bulunamadı."
+    },
+    {
+      "name": "Lobi Coffee Roasting",
+      "osm": "node/12504380699",
+      "address": "17026 Sokak 6/A, Paşakent",
+      "independentSources": "Restaurant Guru",
+      "note": "",
+      "extraSources45": "RestaurantGuru kaydı — rehber kaynağı."
+    },
+    {
+      "name": "Tostçu Mehmet'in Yeri",
+      "osm": "way/447660381",
+      "address": "Cumhuriyet Caddesi 19",
+      "independentSources": "enuygun.com rehberi (\"Tostçu Mehmet Amca'nın Yeri\")",
+      "note": "",
+      "extraSources45": "enuygun.com rehberinde \"Tostçu Mehmet Amca'nın Yeri\"."
+    },
+    {
+      "name": "Tostçu Demir",
+      "osm": "way/1424805369",
+      "address": "Saatçiler Caddesi 36/1",
+      "independentSources": "enuygun.com rehberi",
+      "note": "",
+      "extraSources45": "OSM way/1424805369 (Saatçiler Cad. 36/1) ve enuygun.com rehberi."
+    },
+    {
+      "name": "Kahve Diyarı",
+      "osm": "way/1183760436",
+      "address": "Haydar Çavuş Cumhuriyet Meydanı 10",
+      "independentSources": "menuharitasi.com (üçüncü taraf; QR menü bağlantısı açılmadı)",
+      "note": "",
+      "extraSources45": "4.5 araştırmasında yeni bağımsız kaynak bulunamadı."
+    },
+    {
+      "name": "Burger King",
+      "osm": "way/1183760435",
+      "address": "Saatçiler Caddesi 9",
+      "independentSources": "Restaurant Guru (\"Burger King – Liman AVM\" farklı şube olabilir)",
+      "note": "Resmî şube bulucuyla teyit edilmeli",
+      "extraSources45": "Markanın resmî restoran bulucusu otomatik erişime yanıt vermedi. Not: Liman AVM şubesi ayrı olarak AVM'nin resmî sitesiyle doğrulandı."
+    },
+    {
+      "name": "Starbucks (Palas Otel)",
+      "osm": "node/13096916124",
+      "address": "Haydar Çavuş Sokağı 2/A",
+      "independentSources": "OSM website etiketi: Starbucks resmî mağaza bulucu bağlantısı",
+      "note": "Bağlantı tarafımızdan açılmadı",
+      "extraSources45": "4.5 araştırmasında yeni bağımsız kaynak bulunamadı."
+    },
+    {
+      "name": "Starbucks (Opet)",
+      "osm": "way/902693802",
+      "address": "Gönen Karayolu Caddesi 4/2",
+      "independentSources": "OSM website etiketi: Starbucks resmî mağaza bulucu bağlantısı",
+      "note": "Bağlantı tarafımızdan açılmadı",
+      "extraSources45": "4.5 araştırmasında yeni bağımsız kaynak bulunamadı."
+    }
+  ],
+  "filtered": [
+    {
+      "name": "Popcorn-Su",
+      "osm": "node/13681643475",
+      "reason": "Yalnız OSM kaydı; adres yok; bağımsız hiçbir kaynakta bulunamadı",
+      "category": "doğrulanamadı"
+    },
+    {
+      "name": "Beşiktaşlılar Kahvesi",
+      "osm": "node/2840935694",
+      "reason": "Yalnız OSM kaydı; adres yok; bağımsız kaynak bulunamadı (aramada yalnız İstanbul Beşiktaş sonuçları)",
+      "category": "doğrulanamadı"
+    },
+    {
+      "name": "Latife",
+      "osm": "node/5221405823",
+      "reason": "OSM'de var; Bandırma şubesine ait çevrimiçi menü ya da bağımsız kaynak bulunamadı (bulunan Latife sayfaları İstanbul şubeleri)",
+      "category": "doğrulanamadı"
+    },
+    {
+      "name": "Patroon Cafe & Hookah",
+      "osm": "node/13096916145",
+      "reason": "Sitedeki adres (Saatçiler Sk. No:16) ile OSM adresi (Kırkmerdiven Sk. 3/A) çelişiyor; nargile salonu",
+      "category": "adres çelişkisi / kategori"
+    },
+    {
+      "name": "Hayal Kahvesi",
+      "osm": "way/1182957266",
+      "reason": "Konser ve canlı müzik mekânı (iticket, Songkick); yemek önceliği değil",
+      "category": "yanlış kategori"
+    },
+    {
+      "name": "Kent Lokantası (Cumhuriyet Meydanı 11)",
+      "osm": "way/1424805367",
+      "reason": "Belediye kent lokantalarıyla aynı adı taşıyan, kaynağı bulunamayan ayrı kayıt",
+      "category": "doğrulanamadı / ad çakışması"
+    },
+    {
+      "name": "Kurtuluş Taksi",
+      "osm": "node/9400843274",
+      "reason": "Yemek işletmesi değil (taksi durağı) — yalnız ad araması sırasında çıktı",
+      "category": "ilgisiz"
+    }
+  ],
+  "notImported": {
+    "Patroon Cafe & Hookah": {
+      "url": "https://patrooncafe.com/yemek-cesitleri",
+      "reason": "adres çelişkisi",
+      "items": [
+        {
+          "name": "Kaşarlı Gözleme",
+          "priceTRY": 180
+        },
+        {
+          "name": "Sucuklu Gözleme",
+          "priceTRY": 180
+        },
+        {
+          "name": "Salamlı Gözleme",
+          "priceTRY": 180
+        },
+        {
+          "name": "Ispanaklı Gözleme",
+          "priceTRY": 180
+        },
+        {
+          "name": "Patatesli Gözleme",
+          "priceTRY": 180
+        },
+        {
+          "name": "Karışık Gözleme",
+          "priceTRY": 200
+        },
+        {
+          "name": "Kaşarlı Tost",
+          "priceTRY": 160
+        },
+        {
+          "name": "Sucuklu Tost",
+          "priceTRY": 160
+        },
+        {
+          "name": "Salamlı Tost",
+          "priceTRY": 160
+        },
+        {
+          "name": "Karışık Tost",
+          "priceTRY": 180
+        },
+        {
+          "name": "Hamburger",
+          "priceTRY": 350
+        },
+        {
+          "name": "Patates Kızartması",
+          "priceTRY": 150
+        }
+      ]
+    }
+  },
+  "proposed": [
+    {
+      "id": "bnd-oncu-doner",
+      "name": "Öncü Döner (İskenderun usulü soslu dürüm)",
+      "category": "fast_food",
+      "cuisines": [
+        "doner"
+      ],
+      "osm": {
+        "type": "way",
+        "id": 1182993634,
+        "name": "Öncü İskenderun Usulü Soslu Dürüm"
+      },
+      "location": {
+        "lat": 40.35428,
+        "lon": 27.97215,
+        "address": "Kaşif Acar Caddesi 29",
+        "neighbourhood": "Haydar Çavuş Mahallesi"
+      },
+      "whyPending": "İşletme sitesi (bandirma.oncudoner.online) Bandırma telefon kodlu (0266) numara veriyor ama açık adres yazmıyor; OSM kaydının adı farklı (\"Öncü İskenderun Usulü Soslu Dürüm\"). Aynı işletme olduğu yerinde ya da telefonla teyit edilmeli. Sayfada fiyat tarihi yok; üstü çizili eski fiyat ve yeni fiyat gösteriliyor.",
+      "sources": [
+        {
+          "kind": "official_site",
+          "url": "https://bandirma.oncudoner.online/",
+          "title": "Bandırma Öncü Döner sitesi (menü)",
+          "accessedAt": "2026-11-26",
+          "note": "Tel 0266 718 54 10; adres yok; fiyat tarihi yok"
+        },
+        {
+          "kind": "osm",
+          "url": "https://www.openstreetmap.org/way/1182993634",
+          "title": "OpenStreetMap kaydı",
+          "accessedAt": "2026-11-26",
+          "note": "© OpenStreetMap katkıda bulunanlar, ODbL"
+        }
+      ],
+      "menu": {
+        "source": {
+          "kind": "official_site",
+          "url": "https://bandirma.oncudoner.online/",
+          "title": "Bandırma Öncü Döner sitesi (menü)",
+          "accessedAt": "2026-11-26",
+          "priceDate": null,
+          "priceStatus": "current"
+        },
+        "note": "Sitede gösterilen güncel (üstü çizili olmayan) fiyatlar. Fiyat tarihi yok; erişim tarihi 26.11.2026. Alerjen bilgisi yayımlanmamış.",
+        "items": [
+          {
+            "category": "Tavuk Menüler",
+            "name": "Tavuk Combo Menü",
+            "description": "Tavuk (80 gr) + patates + Pepsi",
+            "price": 24000,
+            "id": "bnd-oncu-doner__tavuk-menule-tavuk-combo-menu"
+          },
+          {
+            "category": "Tavuk Menüler",
+            "name": "Tavuk Avantaj Menü",
+            "description": "Tavuk dürüm (80 gr) + patates + ayran",
+            "price": 21000,
+            "id": "bnd-oncu-doner__tavuk-menule-tavuk-avantaj-menu"
+          },
+          {
+            "category": "Tavuk Menüler",
+            "name": "Tavuk Zurna Avantaj Menü",
+            "description": "Tavuk (120 gr) + patates + ayran",
+            "price": 26000,
+            "id": "bnd-oncu-doner__tavuk-menule-tavuk-zurna-avantaj-menu"
+          },
+          {
+            "category": "Tavuk Menüler",
+            "name": "Tavuk Zurna Combo Menü",
+            "description": "Tavuk (120 gr) + patates + Pepsi",
+            "price": 29000,
+            "id": "bnd-oncu-doner__tavuk-menule-tavuk-zurna-combo-menu"
+          },
+          {
+            "category": "Tavuk Menüler",
+            "name": "Tavuk 2'li Menü",
+            "description": "2 tavuk dürüm (80 gr) + 1 patates + 2 Pepsi Zero",
+            "price": 42000,
+            "id": "bnd-oncu-doner__tavuk-menule-tavuk-2-li-menu"
+          },
+          {
+            "category": "Et Menüler",
+            "name": "Et Avantaj Menü",
+            "description": "Et dürüm (80 gr) + patates + ayran",
+            "price": 28000,
+            "id": "bnd-oncu-doner__et-menuler-et-avantaj-menu"
+          },
+          {
+            "category": "Et Menüler",
+            "name": "Et Combo Menü",
+            "description": "Et dürüm (80 gr) + patates + Pepsi",
+            "price": 31000,
+            "id": "bnd-oncu-doner__et-menuler-et-combo-menu"
+          },
+          {
+            "category": "Et Menüler",
+            "name": "Et İkili Menü",
+            "description": "2 et dürüm (80 gr) + 1 patates + 2 Pepsi Zero",
+            "price": 58000,
+            "id": "bnd-oncu-doner__et-menuler-et-ikili-menu"
+          },
+          {
+            "category": "Dürümler",
+            "name": "Tavuk Dürüm",
+            "description": "Tavuk (80 gr)",
+            "price": 13500,
+            "id": "bnd-oncu-doner__durumler-tavuk-durum"
+          },
+          {
+            "category": "Dürümler",
+            "name": "Tavuk Zurna",
+            "description": "Tavuk (120 gr)",
+            "price": 17500,
+            "id": "bnd-oncu-doner__durumler-tavuk-zurna"
+          },
+          {
+            "category": "Dürümler",
+            "name": "Et Dürüm",
+            "description": "Et (80 gr)",
+            "price": 21500,
+            "id": "bnd-oncu-doner__durumler-et-durum"
+          },
+          {
+            "category": "Dürümler",
+            "name": "Et Zurna Dürüm",
+            "description": "Et (120 gr)",
+            "price": 28500,
+            "id": "bnd-oncu-doner__durumler-et-zurna-durum"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+ "aciklama": "M25 canlı pasifleştirme SONRASI doğrulama — NEYSEK Supabase projesi (14 Aralık 2026)",
+ "hedef": [
+  {
+   "name": "Compana",
+   "slug": "bnd-palas-kahve__espresso-baz-compana",
+   "status": "published",
+   "fiyat_kaydi": 1,
+   "is_available": false
+  },
+  {
+   "name": "Matea",
+   "slug": "bnd-callia-coffee__matcha-mate-matea",
+   "status": "published",
+   "fiyat_kaydi": 1,
+   "is_available": false
+  }
+ ],
+ "pasifler": [
+  "bnd-palas-kahve__espresso-baz-compana",
+  "bnd-callia-coffee__matcha-mate-matea"
+ ],
+ "sayilar": {
+  "sube": 22,
+  "urun": 279,
+  "fiyat": 279,
+  "marka": 21,
+  "urun_pasif": 2,
+  "urun_mevcut": 277,
+  "urun_yayimli_mevcut": 277
+ },
+ "fiyat_parmak_izi": "46112f6ee12480ccd32bdeeafbcbf576 (öncekiyle aynı)",
+ "diger_urun_parmak_izi": "a8028c3ca69c1c72c1ac3401dc76cec2 (öncekiyle aynı)"
+}

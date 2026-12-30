@@ -1,0 +1,37 @@
+/* M33 · Akıllı ekran kapısı: içerik hazır olana kadar gizli; hazır olunca kısa ve akıcı açılış.
+ * Örtü yalnız ana alanı kaplar (alt menü ve tarayıcı/cihaz geri tuşu çalışır). Arka plan, uygulama zeminiyle aynı (beyaz ekran yok). */
+.app-main.is-gating > * {
+  opacity: 0;
+  pointer-events: none;
+}
+.app-main.is-gated > * {
+  animation: gateIn .2s ease-out both;
+}
+/* Sabit/yapışkan öğeleri olan ekranlarda (geri tuşu, alt eylem alanı) kalıcı animasyon bırakma */
+@keyframes gateIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.gate-veil {
+  position: fixed;
+  left: 50%;
+  top: 0;
+  bottom: calc(var(--nav-h, 0px) + var(--safe-b, 0px));
+  width: 100%;
+  max-width: var(--app-w, 100%);
+  transform: translateX(-50%);
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  background: var(--cream, #F7F4EC);
+  animation: gateIn .16s ease-out both;
+}
+.gate-veil--full {
+  bottom: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-main.is-gated > *,
+  .gate-veil {
+    animation: none;
+  }
+}

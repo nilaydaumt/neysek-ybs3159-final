@@ -1,0 +1,3072 @@
+{
+ "aciklama": "NEYSEK Aşama 7 temsili görsel kaynakları. Tümü Pexels Lisansı ile ücretsiz; gerçek restoran fotoğrafı DEĞİLDİR, arayüzde 'Temsili görsel' etiketiyle gösterilir.",
+ "gorseller": [
+  {
+   "file": "turk-kahvesi.webp",
+   "pexelsId": 30146001,
+   "title": "Close-Up of a Cup of Rich Turkish Coffee",
+   "photographer": "Ahmed",
+   "page": "https://www.pexels.com/photo/30146001/",
+   "download": "https://images.pexels.com/photos/30146001/pexels-photo-30146001.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6219,
+    4146
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "espresso.webp",
+   "pexelsId": 19257831,
+   "title": "Espresso in Glass Cup on Table",
+   "photographer": "Anselmo Machado",
+   "page": "https://www.pexels.com/photo/19257831/",
+   "download": "https://images.pexels.com/photos/19257831/pexels-photo-19257831.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5208,
+    3184
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "cappuccino.webp",
+   "pexelsId": 19252265,
+   "title": "Cup of Coffee",
+   "photographer": "Vladimir Srajber",
+   "page": "https://www.pexels.com/photo/19252265/",
+   "download": "https://images.pexels.com/photos/19252265/pexels-photo-19252265.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4000,
+    2667
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kremali-kahve.webp",
+   "pexelsId": 17506136,
+   "title": "A Glass with Coffee with Whipped Cream and Chocolate on",
+   "photographer": "Franco Monsalvo",
+   "page": "https://www.pexels.com/photo/17506136/",
+   "download": "https://images.pexels.com/photos/17506136/pexels-photo-17506136.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5324,
+    3549
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "buzlu-latte.webp",
+   "pexelsId": 4869290,
+   "title": "Cold Coffee Drink in Clear Drinking Glass",
+   "photographer": "ROMAN ODINTSOV",
+   "page": "https://www.pexels.com/photo/4869290/",
+   "download": "https://images.pexels.com/photos/4869290/pexels-photo-4869290.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5929,
+    3953
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "buzlu-siyah-kahve.webp",
+   "pexelsId": 31321650,
+   "title": "Refreshing Iced Coffee with Straw on Table",
+   "photographer": "Gu Ko",
+   "page": "https://www.pexels.com/photo/31321650/",
+   "download": "https://images.pexels.com/photos/31321650/pexels-photo-31321650.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5611,
+    3775
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "frappe.webp",
+   "pexelsId": 12181626,
+   "title": "Close-up of Coffee Drink with Whipped Cream",
+   "photographer": "Cihan Yüce",
+   "page": "https://www.pexels.com/photo/12181626/",
+   "download": "https://images.pexels.com/photos/12181626/pexels-photo-12181626.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6016,
+    4016
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "matcha-latte.webp",
+   "pexelsId": 34334882,
+   "title": "Heart-shaped Latte Art on Matcha Green Tea",
+   "photographer": "Maria Eduarda Godoi",
+   "page": "https://www.pexels.com/photo/34334882/",
+   "download": "https://images.pexels.com/photos/34334882/pexels-photo-34334882.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4000,
+    3000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "buzlu-matcha.webp",
+   "pexelsId": 5946977,
+   "title": "Refreshing matcha latte served with yummy pie",
+   "photographer": "Charlotte May",
+   "page": "https://www.pexels.com/photo/5946977/",
+   "download": "https://images.pexels.com/photos/5946977/pexels-photo-5946977.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5040,
+    3360
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "demleme-kahve.webp",
+   "pexelsId": 32391648,
+   "title": "Brewing Coffee with a V60 Dripper",
+   "photographer": "Pascal",
+   "page": "https://www.pexels.com/photo/32391648/",
+   "download": "https://images.pexels.com/photos/32391648/pexels-photo-32391648.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5918,
+    3945
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "cay.webp",
+   "pexelsId": 33168165,
+   "title": "Elegant Tea Setup with Lemons on White Table",
+   "photographer": "Zulfugar Karimov",
+   "page": "https://www.pexels.com/photo/33168165/",
+   "download": "https://images.pexels.com/photos/33168165/pexels-photo-33168165.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    3371
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "bitki-cayi.webp",
+   "pexelsId": 40425499,
+   "title": "Chamomile Tea in Glass Cup on Open Book",
+   "photographer": "azra melek",
+   "page": "https://www.pexels.com/photo/40425499/",
+   "download": "https://images.pexels.com/photos/40425499/pexels-photo-40425499.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "yesil-cay.webp",
+   "pexelsId": 9659756,
+   "title": "Teapot on the Table",
+   "photographer": "faye Fan",
+   "page": "https://www.pexels.com/photo/9659756/",
+   "download": "https://images.pexels.com/photos/9659756/pexels-photo-9659756.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4288,
+    2848
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "meyve-cayi.webp",
+   "pexelsId": 38278288,
+   "title": "Red Hibiscus Tea with Fresh Flowers Still Life",
+   "photographer": "Masuma Rahaman",
+   "page": "https://www.pexels.com/photo/38278288/",
+   "download": "https://images.pexels.com/photos/38278288/pexels-photo-38278288.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4096,
+    3072
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "sicak-cikolata.webp",
+   "pexelsId": 1839882,
+   "title": "Hot Choco in Black Mug Beside White Bowl",
+   "photographer": "Isaiah Quindo",
+   "page": "https://www.pexels.com/photo/1839882/",
+   "download": "https://images.pexels.com/photos/1839882/pexels-photo-1839882.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4542,
+    3028
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "salep.webp",
+   "pexelsId": 11588452,
+   "title": "Milk with Cinnamon in Glass on Wooden Coaster",
+   "photographer": "Büşra Arabacı",
+   "page": "https://www.pexels.com/photo/11588452/",
+   "download": "https://images.pexels.com/photos/11588452/pexels-photo-11588452.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "chai-latte.webp",
+   "pexelsId": 5946641,
+   "title": "Glass of hot drink with anise",
+   "photographer": "Charlotte May",
+   "page": "https://www.pexels.com/photo/5946641/",
+   "download": "https://images.pexels.com/photos/5946641/pexels-photo-5946641.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5040,
+    3360
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "limonata.webp",
+   "pexelsId": 18142598,
+   "title": "Yellow Cocktail with Lemon Slice",
+   "photographer": "Denys Gromov",
+   "page": "https://www.pexels.com/photo/18142598/",
+   "download": "https://images.pexels.com/photos/18142598/pexels-photo-18142598.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7008,
+    4672
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "mojito.webp",
+   "pexelsId": 7259040,
+   "title": "A Glass of Mojito on a Black Background",
+   "photographer": "Aram Diseño",
+   "page": "https://www.pexels.com/photo/7259040/",
+   "download": "https://images.pexels.com/photos/7259040/pexels-photo-7259040.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5184,
+    3456
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "mocktail.webp",
+   "pexelsId": 12419177,
+   "title": "Cold Colored Drinks With Blueberries",
+   "photographer": "Denys Gromov",
+   "page": "https://www.pexels.com/photo/12419177/",
+   "download": "https://images.pexels.com/photos/12419177/pexels-photo-12419177.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "frozen.webp",
+   "pexelsId": 12497800,
+   "title": "A Glass of Cold Drink with a Straw",
+   "photographer": "Matheus Bertelli",
+   "page": "https://www.pexels.com/photo/12497800/",
+   "download": "https://images.pexels.com/photos/12497800/pexels-photo-12497800.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6720,
+    4480
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "smoothie.webp",
+   "pexelsId": 8169597,
+   "title": "Close-Up Shot of a Delicious Strawberry Smoothie",
+   "photographer": "Jugoslocos",
+   "page": "https://www.pexels.com/photo/8169597/",
+   "download": "https://images.pexels.com/photos/8169597/pexels-photo-8169597.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3840,
+    2160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "milkshake.webp",
+   "pexelsId": 6463660,
+   "title": "Close-Up Shot of Milkshakes",
+   "photographer": "alleksana",
+   "page": "https://www.pexels.com/photo/6463660/",
+   "download": "https://images.pexels.com/photos/6463660/pexels-photo-6463660.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5865,
+    3910
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "portakal-suyu.webp",
+   "pexelsId": 6412584,
+   "title": "Orange Slices and Juice in Glass",
+   "photographer": "Tymur Khakimov",
+   "page": "https://www.pexels.com/photo/6412584/",
+   "download": "https://images.pexels.com/photos/6412584/pexels-photo-6412584.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5338,
+    3559
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "nar-suyu.webp",
+   "pexelsId": 18142601,
+   "title": "Glass of Pomegranate Juice with Lemon Slice",
+   "photographer": "Denys Gromov",
+   "page": "https://www.pexels.com/photo/18142601/",
+   "download": "https://images.pexels.com/photos/18142601/pexels-photo-18142601.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7008,
+    4672
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "meyve-suyu.webp",
+   "pexelsId": 18071816,
+   "title": "Fruit, Glass of Juice, and a Plate",
+   "photographer": "Jaycee300s",
+   "page": "https://www.pexels.com/photo/18071816/",
+   "download": "https://images.pexels.com/photos/18071816/pexels-photo-18071816.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "su.webp",
+   "pexelsId": 7509048,
+   "title": "Glass Bottles of Water Near Stones on a White Surface",
+   "photographer": "Marina Leonova",
+   "page": "https://www.pexels.com/photo/7509048/",
+   "download": "https://images.pexels.com/photos/7509048/pexels-photo-7509048.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4000,
+    2667
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "soda.webp",
+   "pexelsId": 1660191,
+   "title": "Lime In Wine Glass",
+   "photographer": "Dan Gold",
+   "page": "https://www.pexels.com/photo/1660191/",
+   "download": "https://images.pexels.com/photos/1660191/pexels-photo-1660191.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kola.webp",
+   "pexelsId": 8879622,
+   "title": "Close-Up Shot of a Soft Drink with Ice Cubes",
+   "photographer": "Ron Lach",
+   "page": "https://www.pexels.com/photo/8879622/",
+   "download": "https://images.pexels.com/photos/8879622/pexels-photo-8879622.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5242,
+    3495
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "gazli-icecek.webp",
+   "pexelsId": 7376921,
+   "title": "A Glass Of Icy Cold Drinks with Ice Cubes",
+   "photographer": "Arina Krasnikova",
+   "page": "https://www.pexels.com/photo/7376921/",
+   "download": "https://images.pexels.com/photos/7376921/pexels-photo-7376921.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4000,
+    2670
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "ice-tea.webp",
+   "pexelsId": 11009226,
+   "title": "Cold Drink with Lemon Slices",
+   "photographer": "Shameel mukkath",
+   "page": "https://www.pexels.com/photo/11009226/",
+   "download": "https://images.pexels.com/photos/11009226/pexels-photo-11009226.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6720,
+    4480
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "pogaca.webp",
+   "pexelsId": 18780287,
+   "title": "Buns with Sesame Seeds",
+   "photographer": "Vladimir Srajber",
+   "page": "https://www.pexels.com/photo/18780287/",
+   "download": "https://images.pexels.com/photos/18780287/pexels-photo-18780287.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    8368,
+    5584
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "simit.webp",
+   "pexelsId": 19642548,
+   "title": "Pretzels in a Bakery",
+   "photographer": "Zeki Okur",
+   "page": "https://www.pexels.com/photo/19642548/",
+   "download": "https://images.pexels.com/photos/19642548/pexels-photo-19642548.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "pizza.webp",
+   "pexelsId": 5903316,
+   "title": "Baked Pizzas on a Table",
+   "photographer": "ROMAN ODINTSOV",
+   "page": "https://www.pexels.com/photo/5903316/",
+   "download": "https://images.pexels.com/photos/5903316/pexels-photo-5903316.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6720,
+    4480
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-pizza-1.webp",
+   "pexelsId": 31450842,
+   "title": "Delicious Margherita Pizza with Fresh Basil",
+   "photographer": "pedro furtado",
+   "page": "https://www.pexels.com/photo/31450842/",
+   "download": "https://images.pexels.com/photos/31450842/pexels-photo-31450842.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5768,
+    3634
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-pizza-2.webp",
+   "pexelsId": 27025471,
+   "title": "Close-up of a Pizza",
+   "photographer": "Raymond Petrik",
+   "page": "https://www.pexels.com/photo/27025471/",
+   "download": "https://images.pexels.com/photos/27025471/pexels-photo-27025471.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5472,
+    3648
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "sigara-boregi.webp",
+   "pexelsId": 4001867,
+   "title": "Spring Rolls On White Ceramic Plate",
+   "photographer": "Dima Valkov",
+   "page": "https://www.pexels.com/photo/4001867/",
+   "download": "https://images.pexels.com/photos/4001867/pexels-photo-4001867.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6720,
+    4480
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "borek.webp",
+   "pexelsId": 30674035,
+   "title": "Freshly Baked Sesame Seeded Savory Pie",
+   "photographer": "Enes Beydilli",
+   "page": "https://www.pexels.com/photo/30674035/",
+   "download": "https://images.pexels.com/photos/30674035/pexels-photo-30674035.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kizartma-tabagi.webp",
+   "pexelsId": 12557560,
+   "title": "Close-up of an Appetizer Basket",
+   "photographer": "Alejandro Aznar",
+   "page": "https://www.pexels.com/photo/12557560/",
+   "download": "https://images.pexels.com/photos/12557560/pexels-photo-12557560.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3904,
+    2624
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "citir-tavuk.webp",
+   "pexelsId": 33068077,
+   "title": "Crispy Fried Chicken Tenders with Dipping Sauces",
+   "photographer": "Eric Moura",
+   "page": "https://www.pexels.com/photo/33068077/",
+   "download": "https://images.pexels.com/photos/33068077/pexels-photo-33068077.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-citir-tavuk.webp",
+   "pexelsId": 20532527,
+   "title": "Chicken, Fries and Salad",
+   "photographer": "Audy of Course",
+   "page": "https://www.pexels.com/photo/20532527/",
+   "download": "https://images.pexels.com/photos/20532527/pexels-photo-20532527.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5435,
+    3298
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kruvasan.webp",
+   "pexelsId": 10165877,
+   "title": "Bread on White Ceramic Plate",
+   "photographer": "Vladimír Sládek",
+   "page": "https://www.pexels.com/photo/10165877/",
+   "download": "https://images.pexels.com/photos/10165877/pexels-photo-10165877.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4440,
+    3552
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kruvasan-tabagi.webp",
+   "pexelsId": 6202224,
+   "title": "Close-Up Shot of Croissants",
+   "photographer": "Claudio Segovia",
+   "page": "https://www.pexels.com/photo/6202224/",
+   "download": "https://images.pexels.com/photos/6202224/pexels-photo-6202224.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5184,
+    3456
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "sahanda-yumurta.webp",
+   "pexelsId": 6294382,
+   "title": "Delicious breakfast with fried eggs on wooden board",
+   "photographer": "Klaus Nielsen",
+   "page": "https://www.pexels.com/photo/6294382/",
+   "download": "https://images.pexels.com/photos/6294382/pexels-photo-6294382.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5040,
+    3360
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "sucuklu-yumurta.webp",
+   "pexelsId": 37206716,
+   "title": "Traditional Turkish Sucuk Dish with Bread",
+   "photographer": "Mavi Yıldız Restoran Cumalıkızık Bursa",
+   "page": "https://www.pexels.com/photo/37206716/",
+   "download": "https://images.pexels.com/photos/37206716/pexels-photo-37206716.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5507,
+    3700
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "menemen.webp",
+   "pexelsId": 3904924,
+   "title": "Food In A Stainless Pot",
+   "photographer": "Engin Akyurt",
+   "page": "https://www.pexels.com/photo/3904924/",
+   "download": "https://images.pexels.com/photos/3904924/pexels-photo-3904924.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6148,
+    4098
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "omlet.webp",
+   "pexelsId": 11654228,
+   "title": "Egg Omelette on White Ceramic Plate",
+   "photographer": "adrian vieriu",
+   "page": "https://www.pexels.com/photo/11654228/",
+   "download": "https://images.pexels.com/photos/11654228/pexels-photo-11654228.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6048,
+    4024
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kahvalti-tabagi.webp",
+   "pexelsId": 35549596,
+   "title": "Traditional Turkish Breakfast Plate with Olives",
+   "photographer": "Yasin Onuş",
+   "page": "https://www.pexels.com/photo/35549596/",
+   "download": "https://images.pexels.com/photos/35549596/pexels-photo-35549596.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "serpme-kahvalti.webp",
+   "pexelsId": 37206728,
+   "title": "Traditional Turkish Breakfast Spread in Bursa",
+   "photographer": "Mavi Yıldız Restoran Cumalıkızık Bursa",
+   "page": "https://www.pexels.com/photo/37206728/",
+   "download": "https://images.pexels.com/photos/37206728/pexels-photo-37206728.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5319,
+    2987
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "tabldot.webp",
+   "pexelsId": 38343257,
+   "title": "Plate of Rice with Vegetables and Meat",
+   "photographer": "Gizem Gökce",
+   "page": "https://www.pexels.com/photo/38343257/",
+   "download": "https://images.pexels.com/photos/38343257/pexels-photo-38343257.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5813,
+    3874
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "pasta-dilim.webp",
+   "pexelsId": 132694,
+   "title": "Sliced Chocolate Cake on Ceramic Saucer",
+   "photographer": "Alexander Dummer",
+   "page": "https://www.pexels.com/photo/132694/",
+   "download": "https://images.pexels.com/photos/132694/pexels-photo-132694.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6683,
+    4460
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "mozaik-pasta.webp",
+   "pexelsId": 30350316,
+   "title": "Chocolate Biscuit Cake on Decorative Plate",
+   "photographer": "Anthony Rahayel",
+   "page": "https://www.pexels.com/photo/30350316/",
+   "download": "https://images.pexels.com/photos/30350316/pexels-photo-30350316.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7483,
+    4989
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kek.webp",
+   "pexelsId": 18572877,
+   "title": "Cake with Lemon Slices",
+   "photographer": "The Design Lady",
+   "page": "https://www.pexels.com/photo/18572877/",
+   "download": "https://images.pexels.com/photos/18572877/pexels-photo-18572877.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "tiramisu.webp",
+   "pexelsId": 37934621,
+   "title": "Delicious Tiramisu Dessert on Plate",
+   "photographer": "Tochukwu Ekeh",
+   "page": "https://www.pexels.com/photo/37934621/",
+   "download": "https://images.pexels.com/photos/37934621/pexels-photo-37934621.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    2972,
+    2378
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "cheesecake.webp",
+   "pexelsId": 7227435,
+   "title": "A Close-Up Shot of a Cheesecake with Berries",
+   "photographer": "Suzy Hazelwood",
+   "page": "https://www.pexels.com/photo/7227435/",
+   "download": "https://images.pexels.com/photos/7227435/pexels-photo-7227435.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5830,
+    3376
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "san-sebastian.webp",
+   "pexelsId": 38920688,
+   "title": "Slice of Basque Cheesecake on Sunlit Table",
+   "photographer": "Anna Lupa",
+   "page": "https://www.pexels.com/photo/38920688/",
+   "download": "https://images.pexels.com/photos/38920688/pexels-photo-38920688.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4230,
+    3144
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "magnolia.webp",
+   "pexelsId": 13554344,
+   "title": "Dessert in Clear Glass Cup",
+   "photographer": "Angela Khebou",
+   "page": "https://www.pexels.com/photo/13554344/",
+   "download": "https://images.pexels.com/photos/13554344/pexels-photo-13554344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "sufle.webp",
+   "pexelsId": 20377567,
+   "title": "Chocolate Lava Cake Sprinkled with Powdered Sugar",
+   "photographer": "Aida Shukuhi",
+   "page": "https://www.pexels.com/photo/20377567/",
+   "download": "https://images.pexels.com/photos/20377567/pexels-photo-20377567.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    2953,
+    1968
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "mus-dome.webp",
+   "pexelsId": 6025821,
+   "title": "Tasty piece of cake served on plate",
+   "photographer": "Piotr Arnoldes",
+   "page": "https://www.pexels.com/photo/6025821/",
+   "download": "https://images.pexels.com/photos/6025821/pexels-photo-6025821.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7360,
+    4912
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "dondurma.webp",
+   "pexelsId": 36576782,
+   "title": "Delicious Tamarind Ice Cream on Wooden Board",
+   "photographer": "Kunal Lakhotia",
+   "page": "https://www.pexels.com/photo/36576782/",
+   "download": "https://images.pexels.com/photos/36576782/pexels-photo-36576782.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7249,
+    4941
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "yaban-mersinli-tart.webp",
+   "pexelsId": 12931395,
+   "title": "A Blueberry Tart on a Corkboard",
+   "photographer": "Iryna Riabchykova",
+   "page": "https://www.pexels.com/photo/12931395/",
+   "download": "https://images.pexels.com/photos/12931395/pexels-photo-12931395.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-dondurma.webp",
+   "pexelsId": 7491892,
+   "title": "Close-up of Scoops of Ice Cream in Bowls",
+   "photographer": "minchephoto photography",
+   "page": "https://www.pexels.com/photo/7491892/",
+   "download": "https://images.pexels.com/photos/7491892/pexels-photo-7491892.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5616,
+    3744
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-pide.webp",
+   "pexelsId": 36445045,
+   "title": "Traditional Turkish Pide with Meat Filling",
+   "photographer": "Yasin Onuş",
+   "page": "https://www.pexels.com/photo/36445045/",
+   "download": "https://images.pexels.com/photos/36445045/pexels-photo-36445045.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7008,
+    4672
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-doner.webp",
+   "pexelsId": 15202777,
+   "title": "Doner, Fries and Pide behind",
+   "photographer": "Shawkat Galib",
+   "page": "https://www.pexels.com/photo/15202777/",
+   "download": "https://images.pexels.com/photos/15202777/pexels-photo-15202777.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-iskender.webp",
+   "pexelsId": 30991499,
+   "title": "Traditional Turkish Iskender Kebab Plate",
+   "photographer": "Markus Winkler",
+   "page": "https://www.pexels.com/photo/30991499/",
+   "download": "https://images.pexels.com/photos/30991499/pexels-photo-30991499.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3999,
+    2666
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-roast-beef.webp",
+   "pexelsId": 19585043,
+   "title": "Roast Beef Sandwiches",
+   "photographer": "Anthony Rahayel",
+   "page": "https://www.pexels.com/photo/19585043/",
+   "download": "https://images.pexels.com/photos/19585043/pexels-photo-19585043.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    9520,
+    6336
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-manti.webp",
+   "pexelsId": 37206708,
+   "title": "Traditional Turkish Mantı with Yogurt Sauce",
+   "photographer": "Mavi Yıldız Restoran Cumalıkızık Bursa",
+   "page": "https://www.pexels.com/photo/37206708/",
+   "download": "https://images.pexels.com/photos/37206708/pexels-photo-37206708.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5760,
+    3840
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-kumpir.webp",
+   "pexelsId": 30146061,
+   "title": "Delicious Loaded Baked Potatoes on Wood Surface",
+   "photographer": "tom davis",
+   "page": "https://www.pexels.com/photo/30146061/",
+   "download": "https://images.pexels.com/photos/30146061/pexels-photo-30146061.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5286,
+    3524
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-cig-kofte.webp",
+   "pexelsId": 9399948,
+   "title": "Close-Up Shot of Turkish Cig Kofte",
+   "photographer": "Engin Akyurt",
+   "page": "https://www.pexels.com/photo/9399948/",
+   "download": "https://images.pexels.com/photos/9399948/pexels-photo-9399948.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7662,
+    5108
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "kapak-cig-kofte-2.webp",
+   "pexelsId": 30028943,
+   "title": "Delicious Raw Kofta with Olive Oil and Leaf Garnish",
+   "photographer": "Anthony Rahayel",
+   "page": "https://www.pexels.com/photo/30028943/",
+   "download": "https://images.pexels.com/photos/30028943/pexels-photo-30028943.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    8122,
+    5404
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "kullanim": "M23 (14.12.2026): KULLANIM DIŞI — çiğ et izlenimi veriyor. Anahtar registry.ts içinde cig-kofte-aile-tabagi görseline yönlendirildi; bu dosya pakete girmez."
+  },
+  {
+   "file": "kapak-tavuk-sote.webp",
+   "pexelsId": 5190684,
+   "title": "Cooking Food in a Pan",
+   "photographer": "Maor Attias",
+   "page": "https://www.pexels.com/photo/5190684/",
+   "download": "https://images.pexels.com/photos/5190684/pexels-photo-5190684.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5472,
+    3648
+   ],
+   "kind": "cover",
+   "representative": true,
+   "selectedAt": "2026-11-28"
+  },
+  {
+   "file": "burger-menu-2.webp",
+   "pexelsId": 14773005,
+   "title": "Burger, Chips, Drink and Brownie on a Cutting Board",
+   "photographer": "Smit Karkar",
+   "page": "https://www.pexels.com/photo/14773005/",
+   "download": "https://images.pexels.com/photos/14773005/pexels-photo-14773005.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "burger-menu-3.webp",
+   "pexelsId": 18713428,
+   "title": "Hamburger and French Fries Served in a Restaurant",
+   "photographer": "Jonathan Borba",
+   "page": "https://www.pexels.com/photo/18713428/",
+   "download": "https://images.pexels.com/photos/18713428/pexels-photo-18713428.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3408,
+    2272
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "burger-2.webp",
+   "pexelsId": 8162589,
+   "title": "Close-Up Shot of Beef Burgers",
+   "photographer": "Vinícius Caricatte",
+   "page": "https://www.pexels.com/photo/8162589/",
+   "download": "https://images.pexels.com/photos/8162589/pexels-photo-8162589.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4878,
+    3252
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "burger-3.webp",
+   "pexelsId": 4315148,
+   "title": "Burgers on Brown Wooden Chopping Board",
+   "photographer": "Horizon Content",
+   "page": "https://www.pexels.com/photo/4315148/",
+   "download": "https://images.pexels.com/photos/4315148/pexels-photo-4315148.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5184,
+    3456
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "cheeseburger.webp",
+   "pexelsId": 8305726,
+   "title": "Homemade Burger on Wooden Plate",
+   "photographer": "Ricardo Suarez",
+   "page": "https://www.pexels.com/photo/8305726/",
+   "download": "https://images.pexels.com/photos/8305726/pexels-photo-8305726.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5184,
+    3456
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "tavuk-sandvic.webp",
+   "pexelsId": 19585045,
+   "title": "Close up of Fast Food with Meat and Sauce",
+   "photographer": "Anthony Rahayel",
+   "page": "https://www.pexels.com/photo/19585045/",
+   "download": "https://images.pexels.com/photos/19585045/pexels-photo-19585045.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    9520,
+    6336
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "tavuk-sandvic-2.webp",
+   "pexelsId": 2874990,
+   "title": "Close-Up Photo Of Burger",
+   "photographer": "Thiago Lazaro",
+   "page": "https://www.pexels.com/photo/2874990/",
+   "download": "https://images.pexels.com/photos/2874990/pexels-photo-2874990.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    2592,
+    1728
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "tavuk-kanat.webp",
+   "pexelsId": 6941026,
+   "title": "Chili Peppers and Fried Chicken Wings on Plate",
+   "photographer": "Alena Shekhovtcova",
+   "page": "https://www.pexels.com/photo/6941026/",
+   "download": "https://images.pexels.com/photos/6941026/pexels-photo-6941026.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "sogan-halkasi.webp",
+   "pexelsId": 34528321,
+   "title": "Crispy Onion Rings with Mustard Dip on Plate",
+   "photographer": "Aurore Paiement",
+   "page": "https://www.pexels.com/photo/34528321/",
+   "download": "https://images.pexels.com/photos/34528321/pexels-photo-34528321.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4096,
+    3072
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "peynir-cubuk.webp",
+   "pexelsId": 9650081,
+   "title": "Mozzarella Sticks on a Plate",
+   "photographer": "Alberta Studios",
+   "page": "https://www.pexels.com/photo/9650081/",
+   "download": "https://images.pexels.com/photos/9650081/pexels-photo-9650081.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5238,
+    3665
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "salgam.webp",
+   "pexelsId": 5946647,
+   "title": "Red Drink in a Drinking Glass",
+   "photographer": "Charlotte May",
+   "page": "https://www.pexels.com/photo/5946647/",
+   "download": "https://images.pexels.com/photos/5946647/pexels-photo-5946647.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4946,
+    3297
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "pizza-dilim.webp",
+   "pexelsId": 1653877,
+   "title": "Close-Up Photo of Person Holding Pizza",
+   "photographer": "Muffin Creatives",
+   "page": "https://www.pexels.com/photo/1653877/",
+   "download": "https://images.pexels.com/photos/1653877/pexels-photo-1653877.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5184,
+    3456
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kunefe.webp",
+   "pexelsId": 37206691,
+   "title": "Delicious Turkish Kunefe on Checkered Cloth",
+   "photographer": "Mavi Yıldız Restoran Cumalıkızık Bursa",
+   "page": "https://www.pexels.com/photo/37206691/",
+   "download": "https://images.pexels.com/photos/37206691/pexels-photo-37206691.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5760,
+    3840
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "baklava.webp",
+   "pexelsId": 5323489,
+   "title": "A Close-Up Shot of Delicious Baklava",
+   "photographer": "Jacob Yavin",
+   "page": "https://www.pexels.com/photo/5323489/",
+   "download": "https://images.pexels.com/photos/5323489/pexels-photo-5323489.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5754,
+    3305
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "sutlac.webp",
+   "pexelsId": 15794017,
+   "title": "Puddings with Pistachio Sprinkle",
+   "photographer": "Orhan Pergel",
+   "page": "https://www.pexels.com/photo/15794017/",
+   "download": "https://images.pexels.com/photos/15794017/pexels-photo-15794017.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    11648,
+    8736
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "profiterol.webp",
+   "pexelsId": 40499979,
+   "title": "Delicious Chocolate Profiteroles on Decorative Plate",
+   "photographer": "Paloma Clarice",
+   "page": "https://www.pexels.com/photo/40499979/",
+   "download": "https://images.pexels.com/photos/40499979/pexels-photo-40499979.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4603,
+    3069
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "adana-kebap.webp",
+   "pexelsId": 7439809,
+   "title": "Flat Lay Photography of Adana Kebab on Wooden Plate",
+   "photographer": "Furkan Tumer",
+   "page": "https://www.pexels.com/photo/7439809/",
+   "download": "https://images.pexels.com/photos/7439809/pexels-photo-7439809.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "gozleme.webp",
+   "pexelsId": 16790663,
+   "title": "Flatbread Frying on the Hearth",
+   "photographer": "Samet Kaplan",
+   "page": "https://www.pexels.com/photo/16790663/",
+   "download": "https://images.pexels.com/photos/16790663/pexels-photo-16790663.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "waffle.webp",
+   "pexelsId": 11405307,
+   "title": "Waffles with Strawberries and Kiwi",
+   "photographer": "Denis Liendo",
+   "page": "https://www.pexels.com/photo/11405307/",
+   "download": "https://images.pexels.com/photos/11405307/pexels-photo-11405307.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "lahmacun.webp",
+   "pexelsId": 7813738,
+   "title": "Brown and Red Pizza on White Ceramic Plate",
+   "photographer": "Engin Akyurt",
+   "page": "https://www.pexels.com/photo/7813738/",
+   "download": "https://images.pexels.com/photos/7813738/pexels-photo-7813738.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    8192,
+    5464
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "tavuk-durum.webp",
+   "pexelsId": 9980749,
+   "title": "Shawarma with Lettuce and Cucumber",
+   "photographer": "Karen Laårk Boshoff",
+   "page": "https://www.pexels.com/photo/9980749/",
+   "download": "https://images.pexels.com/photos/9980749/pexels-photo-9980749.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4272,
+    2848
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "mercimek-corbasi.webp",
+   "pexelsId": 40135526,
+   "title": "Delicious Red Lentil Soup with Croutons and Lemon",
+   "photographer": "mehmetakifarts",
+   "page": "https://www.pexels.com/photo/40135526/",
+   "download": "https://images.pexels.com/photos/40135526/pexels-photo-40135526.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4785,
+    3840
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "coban-salata.webp",
+   "pexelsId": 12959342,
+   "title": "Healthy Vegetable Salad in Bowl on Table",
+   "photographer": "Angela Khebou",
+   "page": "https://www.pexels.com/photo/12959342/",
+   "download": "https://images.pexels.com/photos/12959342/pexels-photo-12959342.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5576,
+    3717
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "mevsim-salata.webp",
+   "pexelsId": 4958946,
+   "title": "Vegetable Salad on Black and White Ceramic Plate",
+   "photographer": "ROMAN ODINTSOV",
+   "page": "https://www.pexels.com/photo/4958946/",
+   "download": "https://images.pexels.com/photos/4958946/pexels-photo-4958946.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5851,
+    3901
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "mevsim-salata-2.webp",
+   "pexelsId": 1352199,
+   "title": "Green Vegetable in White Bowl",
+   "photographer": "Kai Pilger",
+   "page": "https://www.pexels.com/photo/1352199/",
+   "download": "https://images.pexels.com/photos/1352199/pexels-photo-1352199.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5409,
+    3606
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kasarli-tost.webp",
+   "pexelsId": 4394139,
+   "title": "Toasted Sandwich with Cheese and Ham on a Plate",
+   "photographer": "Rulo Davila",
+   "page": "https://www.pexels.com/photo/4394139/",
+   "download": "https://images.pexels.com/photos/4394139/pexels-photo-4394139.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4896,
+    3264
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kasarli-tost-2.webp",
+   "pexelsId": 9240536,
+   "title": "Toasted Sandwiches on Black Ceramic Plate",
+   "photographer": "Akil Vignesh Jr",
+   "page": "https://www.pexels.com/photo/9240536/",
+   "download": "https://images.pexels.com/photos/9240536/pexels-photo-9240536.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4800,
+    3300
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "sandvic.webp",
+   "pexelsId": 15362507,
+   "title": "Sandwiches on a Plate",
+   "photographer": "Yuen Tou Zan",
+   "page": "https://www.pexels.com/photo/15362507/",
+   "download": "https://images.pexels.com/photos/15362507/pexels-photo-15362507.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7008,
+    4672
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "izgara-kofte.webp",
+   "pexelsId": 5419345,
+   "title": "Meatballs and Roasted Vegetables on a Plate",
+   "photographer": "Polina Tankilevitch",
+   "page": "https://www.pexels.com/photo/5419345/",
+   "download": "https://images.pexels.com/photos/5419345/pexels-photo-5419345.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3000,
+    2000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "turk-kahvesi-2.webp",
+   "pexelsId": 24783440,
+   "title": "Cup of Espresso",
+   "photographer": "Ersan Yılmaz",
+   "page": "https://www.pexels.com/photo/24783440/",
+   "download": "https://images.pexels.com/photos/24783440/pexels-photo-24783440.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3790,
+    2846
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "turk-kahvesi-3.webp",
+   "pexelsId": 39338758,
+   "title": "Traditional Turkish Coffee with Silver Serving Set",
+   "photographer": "Yaşar Başkurt",
+   "page": "https://www.pexels.com/photo/39338758/",
+   "download": "https://images.pexels.com/photos/39338758/pexels-photo-39338758.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "turk-kahvesi-4.webp",
+   "pexelsId": 16633875,
+   "title": "Ornate Cups of Coffee",
+   "photographer": "Ebru DOĞAN",
+   "page": "https://www.pexels.com/photo/16633875/",
+   "download": "https://images.pexels.com/photos/16633875/pexels-photo-16633875.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3882,
+    2588
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "latte-2.webp",
+   "pexelsId": 6205779,
+   "title": "Crop barista making latte art",
+   "photographer": "Tim Douglas",
+   "page": "https://www.pexels.com/photo/6205779/",
+   "download": "https://images.pexels.com/photos/6205779/pexels-photo-6205779.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3743,
+    2742
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "latte-3.webp",
+   "pexelsId": 36094445,
+   "title": "Top View of Latte Art in Pink Cup",
+   "photographer": "Paul T.",
+   "page": "https://www.pexels.com/photo/36094445/",
+   "download": "https://images.pexels.com/photos/36094445/pexels-photo-36094445.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4898,
+    3266
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "filtre-2.webp",
+   "pexelsId": 1659037,
+   "title": "White Ceramic Mug With Black Coffee",
+   "photographer": "Alex Fu",
+   "page": "https://www.pexels.com/photo/1659037/",
+   "download": "https://images.pexels.com/photos/1659037/pexels-photo-1659037.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4000,
+    2250
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "espresso-2.webp",
+   "pexelsId": 4921523,
+   "title": "Close-Up Shot of a Person Holding a Cup of Coffee",
+   "photographer": "RDNE Stock project",
+   "page": "https://www.pexels.com/photo/4921523/",
+   "download": "https://images.pexels.com/photos/4921523/pexels-photo-4921523.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "espresso-3.webp",
+   "pexelsId": 4349840,
+   "title": "Crop barista passing cup of fresh espresso",
+   "photographer": "Ketut Subiyanto",
+   "page": "https://www.pexels.com/photo/4349840/",
+   "download": "https://images.pexels.com/photos/4349840/pexels-photo-4349840.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5826,
+    3884
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "cappuccino-2.webp",
+   "pexelsId": 2226091,
+   "title": "Coffee Latte With Heart Art",
+   "photographer": "Du Tử Mộng",
+   "page": "https://www.pexels.com/photo/2226091/",
+   "download": "https://images.pexels.com/photos/2226091/pexels-photo-2226091.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5472,
+    3648
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "milkshake-2.webp",
+   "pexelsId": 14373648,
+   "title": "A Chocolate Milkshake",
+   "photographer": "Jacqueline Spotto",
+   "page": "https://www.pexels.com/photo/14373648/",
+   "download": "https://images.pexels.com/photos/14373648/pexels-photo-14373648.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3370,
+    2250
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "milkshake-3.webp",
+   "pexelsId": 3908198,
+   "title": "Photo Of A Milkshake",
+   "photographer": "Lucio Panerai",
+   "page": "https://www.pexels.com/photo/3908198/",
+   "download": "https://images.pexels.com/photos/3908198/pexels-photo-3908198.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    3960,
+    2640
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "frozen-2.webp",
+   "pexelsId": 8375246,
+   "title": "Icy Drinks on Cocktail Drinks",
+   "photographer": "Denys Gromov",
+   "page": "https://www.pexels.com/photo/8375246/",
+   "download": "https://images.pexels.com/photos/8375246/pexels-photo-8375246.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6000,
+    4000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "smoothie-2.webp",
+   "pexelsId": 28117065,
+   "title": "strawberry",
+   "photographer": "Erick Arce",
+   "page": "https://www.pexels.com/photo/28117065/",
+   "download": "https://images.pexels.com/photos/28117065/pexels-photo-28117065.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    2500,
+    2000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "smoothie-3.webp",
+   "pexelsId": 8743863,
+   "title": "Assorted Flavor of Fruit Shakes on Tall Glasses",
+   "photographer": "Farhad Ibrahimzade",
+   "page": "https://www.pexels.com/photo/8743863/",
+   "download": "https://images.pexels.com/photos/8743863/pexels-photo-8743863.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6410,
+    5432
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "mocktail-2.webp",
+   "pexelsId": 8771964,
+   "title": "Close-Up Shot of Glasses of Cocktails",
+   "photographer": "Lucas Albino",
+   "page": "https://www.pexels.com/photo/8771964/",
+   "download": "https://images.pexels.com/photos/8771964/pexels-photo-8771964.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5317,
+    3545
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "mocktail-3.webp",
+   "pexelsId": 10986583,
+   "title": "Blue and White Drink on Clear Cocktail Glass",
+   "photographer": "Shameel mukkath",
+   "page": "https://www.pexels.com/photo/10986583/",
+   "download": "https://images.pexels.com/photos/10986583/pexels-photo-10986583.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6720,
+    4480
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "limonata-2.webp",
+   "pexelsId": 37515852,
+   "title": "Refreshing Iced Mint Lemonade in a Plastic Cup",
+   "photographer": "Kunal Lakhotia",
+   "page": "https://www.pexels.com/photo/37515852/",
+   "download": "https://images.pexels.com/photos/37515852/pexels-photo-37515852.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    9504,
+    6336
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "bitki-cayi-2.webp",
+   "pexelsId": 34344554,
+   "title": "Cozy Afternoon Tea with Glass Teacups and Infuser",
+   "photographer": "betül nur akyürek",
+   "page": "https://www.pexels.com/photo/34344554/",
+   "download": "https://images.pexels.com/photos/34344554/pexels-photo-34344554.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4965,
+    3725
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "bitki-cayi-3.webp",
+   "pexelsId": 10240648,
+   "title": "Cup of Tea with Pumpkins",
+   "photographer": "Sena",
+   "page": "https://www.pexels.com/photo/10240648/",
+   "download": "https://images.pexels.com/photos/10240648/pexels-photo-10240648.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5184,
+    3456
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "cay-2.webp",
+   "pexelsId": 34493365,
+   "title": "Turkish Tea Glass on Rustic Outdoor Table",
+   "photographer": "betül nur akyürek",
+   "page": "https://www.pexels.com/photo/34493365/",
+   "download": "https://images.pexels.com/photos/34493365/pexels-photo-34493365.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4654,
+    3102
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "cay-3.webp",
+   "pexelsId": 13335814,
+   "title": "Clear Drinking Glass with Tea",
+   "photographer": "Sametraw",
+   "page": "https://www.pexels.com/photo/13335814/",
+   "download": "https://images.pexels.com/photos/13335814/pexels-photo-13335814.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "meyve-cayi-2.webp",
+   "pexelsId": 5389352,
+   "title": "Herbal tea poured from glass teapot",
+   "photographer": "itschansy",
+   "page": "https://www.pexels.com/photo/5389352/",
+   "download": "https://images.pexels.com/photos/5389352/pexels-photo-5389352.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4608,
+    3072
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "sicak-cikolata-2.webp",
+   "pexelsId": 5429267,
+   "title": "Cocoa Drink Beside a Chocolate Bar",
+   "photographer": "TREEDEO.ST",
+   "page": "https://www.pexels.com/photo/5429267/",
+   "download": "https://images.pexels.com/photos/5429267/pexels-photo-5429267.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5760,
+    3840
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "cheesecake-2.webp",
+   "pexelsId": 38495630,
+   "title": "Delicious Cherry Cheesecake Slice on Plate",
+   "photographer": "Valeria Boltneva",
+   "page": "https://www.pexels.com/photo/38495630/",
+   "download": "https://images.pexels.com/photos/38495630/pexels-photo-38495630.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    8192,
+    5464
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "pasta-dilim-2.webp",
+   "pexelsId": 10249461,
+   "title": "Close up of Chocolate Cakes",
+   "photographer": "Nishant Sharma",
+   "page": "https://www.pexels.com/photo/10249461/",
+   "download": "https://images.pexels.com/photos/10249461/pexels-photo-10249461.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5812,
+    3875
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "pasta-dilim-3.webp",
+   "pexelsId": 40864264,
+   "title": "Delicious Trio of Gourmet Layered Cakes",
+   "photographer": "Zubeyir K",
+   "page": "https://www.pexels.com/photo/40864264/",
+   "download": "https://images.pexels.com/photos/40864264/pexels-photo-40864264.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5883,
+    3309
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "tiramisu-2.webp",
+   "pexelsId": 26838690,
+   "title": "Piece of Cake on a Plate",
+   "photographer": "Arian Fernandez",
+   "page": "https://www.pexels.com/photo/26838690/",
+   "download": "https://images.pexels.com/photos/26838690/pexels-photo-26838690.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "buzlu-latte-3.webp",
+   "pexelsId": 38275924,
+   "title": "Refreshing Iced Coffee with Milk in a Glass",
+   "photographer": "Sóc Năng Động",
+   "page": "https://www.pexels.com/photo/38275924/",
+   "download": "https://images.pexels.com/photos/38275924/pexels-photo-38275924.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7360,
+    4912
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "matcha-latte-2.webp",
+   "pexelsId": 28730004,
+   "title": "Cozy Matcha Latte Art with Knitted Sweater Vibes",
+   "photographer": "Raymond Petrik",
+   "page": "https://www.pexels.com/photo/28730004/",
+   "download": "https://images.pexels.com/photos/28730004/pexels-photo-28730004.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5472,
+    3648
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "buzlu-matcha-2.webp",
+   "pexelsId": 38345070,
+   "title": "Refreshing Iced Matcha Latte on Wooden Table",
+   "photographer": "U.Lucas Dubé-Cantin",
+   "page": "https://www.pexels.com/photo/38345070/",
+   "download": "https://images.pexels.com/photos/38345070/pexels-photo-38345070.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    7160,
+    4773
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "soda-2.webp",
+   "pexelsId": 3912124,
+   "title": "Drinking Glass With Water",
+   "photographer": "Kate Trifo",
+   "page": "https://www.pexels.com/photo/3912124/",
+   "download": "https://images.pexels.com/photos/3912124/pexels-photo-3912124.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6240,
+    4160
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kapak-iskender-2.webp",
+   "pexelsId": 18062060,
+   "title": "Iskender Kebab with Roast Pepper",
+   "photographer": "Oben Kural",
+   "page": "https://www.pexels.com/photo/18062060/",
+   "download": "https://images.pexels.com/photos/18062060/pexels-photo-18062060.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6720,
+    4480
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kremali-kahve-2.webp",
+   "pexelsId": 17506128,
+   "title": "Close-up of Woman Holding a Spoon next to Her Coffee with Whipped Cream",
+   "photographer": "Franco Monsalvo",
+   "page": "https://www.pexels.com/photo/17506128/",
+   "download": "https://images.pexels.com/photos/17506128/pexels-photo-17506128.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4000,
+    6000
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kapak-kumpir-2.webp",
+   "pexelsId": 9203735,
+   "title": "Stuffed Baked Potatoes",
+   "photographer": "Erik Mclean",
+   "page": "https://www.pexels.com/photo/9203735/",
+   "download": "https://images.pexels.com/photos/9203735/pexels-photo-9203735.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5472,
+    3648
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "magnolia-2.webp",
+   "pexelsId": 14417919,
+   "title": "Pudding with Strawberries on Top",
+   "photographer": "Xuân Thống Trần",
+   "page": "https://www.pexels.com/photo/14417919/",
+   "download": "https://images.pexels.com/photos/14417919/pexels-photo-14417919.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5168,
+    3448
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kapak-pide-2.webp",
+   "pexelsId": 7813733,
+   "title": "Sliced Cheese Pide on a Ceramic Plate",
+   "photographer": "Engin Akyurt",
+   "page": "https://www.pexels.com/photo/7813733/",
+   "download": "https://images.pexels.com/photos/7813733/pexels-photo-7813733.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    8192,
+    5464
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kapak-pide-3.webp",
+   "pexelsId": 7813736,
+   "title": "Pizza Bread on White Ceramic Plate With Toppings",
+   "photographer": "Engin Akyurt",
+   "page": "https://www.pexels.com/photo/7813736/",
+   "download": "https://images.pexels.com/photos/7813736/pexels-photo-7813736.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    8192,
+    5464
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "buzlu-siyah-kahve-2.webp",
+   "pexelsId": 31320323,
+   "title": "Cozy Coffee with Dried Flowers in Vase",
+   "photographer": "Nguyễn Tiến Thịnh",
+   "page": "https://www.pexels.com/photo/31320323/",
+   "download": "https://images.pexels.com/photos/31320323/pexels-photo-31320323.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    6960,
+    4640
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kapak-roast-beef-2.webp",
+   "pexelsId": 19585039,
+   "title": "Close-up of Toasts with Beef",
+   "photographer": "Anthony Rahayel",
+   "page": "https://www.pexels.com/photo/19585039/",
+   "download": "https://images.pexels.com/photos/19585039/pexels-photo-19585039.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5336,
+    3551
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "kapak-manti-2.webp",
+   "pexelsId": 37206712,
+   "title": "Delicious Turkish Mantı with Yogurt Sauce",
+   "photographer": "Mavi Yıldız Restoran Cumalıkızık Bursa",
+   "page": "https://www.pexels.com/photo/37206712/",
+   "download": "https://images.pexels.com/photos/37206712/pexels-photo-37206712.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    5760,
+    3840
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "citir-tavuk-2.webp",
+   "pexelsId": 6697493,
+   "title": "Fries and Meat",
+   "photographer": "Marcelo Oliveira Santana",
+   "page": "https://www.pexels.com/photo/6697493/",
+   "download": "https://images.pexels.com/photos/6697493/pexels-photo-6697493.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    4000,
+    2667
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.0.1"
+  },
+  {
+   "file": "affogato.webp",
+   "pexelsId": 32972513,
+   "title": "Pouring Espresso over Vanilla Ice Cream Affogato",
+   "photographer": "dickydikiw (Pexels kullanıcı adı)",
+   "page": "https://www.pexels.com/photo/32972513/",
+   "download": "https://images.pexels.com/photos/32972513/pexels-photo-32972513.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    1800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "bulgur-pilavi.webp",
+   "pexelsId": 35578778,
+   "title": "Delicious Turkish Bulgur Pilaf Dish on Plate",
+   "photographer": "mehmetography (Pexels kullanıcı adı)",
+   "page": "https://www.pexels.com/photo/35578778/",
+   "download": "https://images.pexels.com/photos/35578778/pexels-photo-35578778.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    2133
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "pirinc-pilavi.webp",
+   "pexelsId": 14518996,
+   "title": "Rice on a Plate",
+   "photographer": "jx588 (Pexels kullanıcı adı)",
+   "page": "https://www.pexels.com/photo/14518996/",
+   "download": "https://images.pexels.com/photos/14518996/pexels-photo-14518996.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "dilim-pizza-tabak.webp",
+   "pexelsId": 35181407,
+   "title": "Cheesy Pizza Slice on Blue Ceramic Plate",
+   "photographer": "er-shyama-charan-prasad (Pexels kullanıcı adı)",
+   "page": "https://www.pexels.com/photo/35181407/",
+   "download": "https://images.pexels.com/photos/35181407/pexels-photo-35181407.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    1596
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "sarimsakli-ekmek.webp",
+   "pexelsId": 13062441,
+   "title": "Garlic Bread on White Ceramic Plate",
+   "photographer": "nikhil-bali (Pexels kullanıcı adı)",
+   "page": "https://www.pexels.com/photo/13062441/",
+   "download": "https://images.pexels.com/photos/13062441/pexels-photo-13062441.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "tirnak-pide.webp",
+   "pexelsId": 20645732,
+   "title": "Stack of Ramadan Pitas in a Bakery",
+   "photographer": "zekiokur (Pexels kullanıcı adı)",
+   "page": "https://www.pexels.com/photo/20645732/",
+   "download": "https://images.pexels.com/photos/20645732/pexels-photo-20645732.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "yogurt.webp",
+   "pexelsId": 10809221,
+   "title": "White Ceramic Bowl with White Creamy Soup (Turkish yogurt)",
+   "photographer": "eliftekkaya (Pexels kullanıcı adı)",
+   "page": "https://www.pexels.com/photo/10809221/",
+   "download": "https://images.pexels.com/photos/10809221/pexels-photo-10809221.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    1798
+   ],
+   "kind": "dish",
+   "representative": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "pilav-ustu-doner.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Pilav üstünde et döner, közlenmiş biber ve domates",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (8.12.2026, paket: NEYSEK_M16_1_Gorsel_Tamamlama.zip); kullanıcının beyanına göre ChatGPT ile üretildi",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "9712a6f31c93c7a236028bf56a587357fd1d36e44cffd411e491c50ffb711b6b",
+   "original": [
+    1254,
+    1254
+   ],
+   "use": "Bursa Kebap Evi › Pilav Üstü Döner (örnek menü)",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "yayla-corbasi.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Kâsede yayla çorbası (yoğurt, pirinç, nane)",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (8.12.2026, paket: NEYSEK_M16_1_Gorsel_Tamamlama.zip); kullanıcının beyanına göre ChatGPT ile üretildi",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "16b957893f4233c0c33205e3372974cb5d622779e75bef10414b85817c0b911d",
+   "original": [
+    1254,
+    1254
+   ],
+   "use": "Mantı Keyfi › Yayla Çorbası (örnek menü)",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "beyaz-cikolata.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Saplı cam bardakta beyaz çikolatalı sıcak içecek, krema",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (8.12.2026, paket: NEYSEK_M16_1_Gorsel_Tamamlama.zip); kullanıcının beyanına göre ChatGPT ile üretildi",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "0927b09730d1999ba935bdeb2d7a488b645a83870f3a37ef7a708e369010f342",
+   "original": [
+    1254,
+    1254
+   ],
+   "use": "Callia Coffee › Beyaz Çikolata (Hot Drinks)",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "beyaz-sicak-cikolata.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Kupada beyaz sıcak çikolata, krema ve beyaz çikolata parçaları",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (8.12.2026, paket: NEYSEK_M16_1_Gorsel_Tamamlama.zip); kullanıcının beyanına göre ChatGPT ile üretildi",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "c6fc3d39fa6a46201635d55d3fd1243e9e24510f711a413970efad5be39b7a48",
+   "original": [
+    1254,
+    1254
+   ],
+   "use": "Palas Kahve › Beyaz Sıcak Çikolata",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "kazandibi.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Tabakta kazandibi dilimi",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (8.12.2026, paket: NEYSEK_M16_1_Gorsel_Tamamlama.zip); kullanıcının beyanına göre ChatGPT ile üretildi",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "25b5b5d266239508357e59b4995f90e1f63205a03343be003fdffd9cad21ff94",
+   "original": [
+    1254,
+    1254
+   ],
+   "use": "Mado › Kazandibi (yalnız sunum)",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-08",
+   "stage": "M16.1"
+  },
+  {
+   "file": "cig-kofte-durum.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Kesilmiş klasik çiğ köfte dürüm (iki yarım), marul ve limon",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (14.12.2026, paket: NEYSEK_M23_Cig_Kofte_Gorsel_Paketi.zip); paket açıklamasına göre yapay zekâ ile üretildi (ChatGPT). WebP dosyası paketten olduğu gibi alındı (yeniden sıkıştırılmadı).",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "f467601472c5341c25d3820db1b6674eaea7b2416e723b696847b75e2099b96a",
+   "sha256Webp": "ec44e3fc0c37638f4d7e194fe1f761bb7fa06eccc6f26cfb641e4f2607d9e400",
+   "original": [
+    1448,
+    1086
+   ],
+   "use": "Komagene › Çiğ Köfte Dürüm, Mega Dürüm Menü · Tatlıses › Çiğ Köfte Dürüm, Acılı Çiğ Köfte Dürüm, Dürüm Menü",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-14",
+   "stage": "M23"
+  },
+  {
+   "file": "cig-kofte-sis.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Çubukta çiğ köfte şiş, marul, limon ve sos",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (14.12.2026, paket: NEYSEK_M23_Cig_Kofte_Gorsel_Paketi.zip); paket açıklamasına göre yapay zekâ ile üretildi (ChatGPT). WebP dosyası paketten olduğu gibi alındı (yeniden sıkıştırılmadı).",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "b766abd682b367797c70eb68b5e6435a496038d87707c72197fc2d6f4750d832",
+   "sha256Webp": "257944c7a699dcdad515908828cdefbcd82a93ddb10f2275e472a5069ceb1ed0",
+   "original": [
+    1448,
+    1086
+   ],
+   "use": "Komagene › Çiğ Köfte Şişi",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-14",
+   "stage": "M23"
+  },
+  {
+   "file": "cig-kofte-aile-tabagi.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Büyük çiğ köfte tabağı: marul, limon, lavaş, nar ekşisi ve sos",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (14.12.2026, paket: NEYSEK_M23_Cig_Kofte_Gorsel_Paketi.zip); paket açıklamasına göre yapay zekâ ile üretildi (ChatGPT). WebP dosyası paketten olduğu gibi alındı (yeniden sıkıştırılmadı).",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "34fa4c8150a18379ed969766850beb729292ac4c83224e73f67db3bcdaa96f7d",
+   "sha256Webp": "3a7e08f401e19b5d2049af9920fbf7b9ff60aa52b86ee3fec1478976462f0292",
+   "original": [
+    1448,
+    1086
+   ],
+   "use": "Komagene › Parti Boy Çiğ Köfte (500 g / 1000 g) · Tatlıses › Çiğ Köfte Tabağı · Tatlıses Çiğ Köfte kapağı (kapak-cig-kofte-2 anahtarı)",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-14",
+   "stage": "M23"
+  },
+  {
+   "file": "doritoslu-tako.webp",
+   "kaynak": "yapay-zeka",
+   "title": "Katlanmış tako lavaşında çiğ köfte, tako peyniri, Meksika fasulyesi, sos ve mısır cipsi (tek tako)",
+   "source": "Kullanıcı tarafından NEYSEK için sağlandı (14.12.2026, paket: NEYSEK_M23_Cig_Kofte_Gorsel_Paketi.zip); paket açıklamasına göre yapay zekâ ile üretildi (ChatGPT). WebP dosyası paketten olduğu gibi alındı (yeniden sıkıştırılmadı).",
+   "license": "Yapay zekâ ile üretilmiş temsili görsel; proje sahibinin sağladığı görsel, NEYSEK içinde kullanım için. Pexels kaynağı DEĞİLDİR; gerçek ürün/işletme fotoğrafı DEĞİLDİR.",
+   "sha256Original": "c50d74fb0efb349f481a94458c8f88edcb4f29d8a378bcd79f7c529deae77137",
+   "sha256Webp": "aa068f9c44ba164b8ac374271d83447ba14e403adea2fe17cea7202366bc7ed4",
+   "original": [
+    1448,
+    1086
+   ],
+   "use": "Komagene › Doritoslu Tako Menü (2'li) — menünün ana ürünü; ikinci tako ve ayran karede yok",
+   "kind": "dish",
+   "representative": true,
+   "aiGenerated": true,
+   "selectedAt": "2026-12-14",
+   "stage": "M23"
+  },
+  {
+   "file": "soslu-tavuk-makarna.webp",
+   "pexelsId": 23996341,
+   "title": "Close-up top view of spicy chicken pasta with fresh salad on a checkered tablecloth",
+   "photographer": "Emine Gizem",
+   "page": "https://www.pexels.com/photo/23996341/",
+   "download": "https://images.pexels.com/photos/23996341/pexels-photo-23996341.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    1800
+   ],
+   "kind": "cover",
+   "representative": true,
+   "use": "Tavada Tavuk (Liman AVM) kapağı ve soslu tavuk tavalar — soslu tavuk, makarna ve salata aynı tabakta",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  },
+  {
+   "file": "soslu-tavuk-patates.webp",
+   "pexelsId": 35872317,
+   "title": "A mouthwatering plate of creamy chicken, fries, and fresh salad bathed in warm sunlight",
+   "photographer": "dameyed",
+   "page": "https://www.pexels.com/photo/35872317/",
+   "download": "https://images.pexels.com/photos/35872317/pexels-photo-35872317.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "use": "Soslu tavuk tavalar (alternatif) — kremalı soslu tavuk, patates ve salata",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  },
+  {
+   "file": "kremali-tavuk.webp",
+   "pexelsId": 8739084,
+   "title": "Delicious chicken breast with creamy sauce and vegetables",
+   "photographer": "Rafal Nawrocki",
+   "page": "https://www.pexels.com/photo/8739084/",
+   "download": "https://images.pexels.com/photos/8739084/pexels-photo-8739084.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    1600
+   ],
+   "kind": "dish",
+   "representative": true,
+   "use": "Kremalı soslu tavuk (alternatif)",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  },
+  {
+   "file": "soslu-bonfile.webp",
+   "pexelsId": 16845753,
+   "title": "Delicious gourmet chicken dish served with creamy sauce, roasted potatoes, and vegetables",
+   "photographer": "Huzaifa Bukhari",
+   "page": "https://www.pexels.com/photo/16845753/",
+   "download": "https://images.pexels.com/photos/16845753/pexels-photo-16845753.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "use": "Soslu bonfile",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  },
+  {
+   "file": "tavuklu-penne.webp",
+   "pexelsId": 33515064,
+   "title": "Sliced chicken breast over creamy pasta topped with chives and paprika",
+   "photographer": "sonniewing",
+   "page": "https://www.pexels.com/photo/33515064/",
+   "download": "https://images.pexels.com/photos/33515064/pexels-photo-33515064.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    1600
+   ],
+   "kind": "dish",
+   "representative": true,
+   "use": "Tavuklu penne",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  },
+  {
+   "file": "tavuklu-makarna-kase.webp",
+   "pexelsId": 9760210,
+   "title": "Close-up of chicken pasta in a white bowl with fresh vegetables around on a rustic table",
+   "photographer": "Biel Heinrich",
+   "page": "https://www.pexels.com/photo/9760210/",
+   "download": "https://images.pexels.com/photos/9760210/pexels-photo-9760210.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "use": "Tavuklu makarna (alternatif)",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  },
+  {
+   "file": "citir-kup.webp",
+   "pexelsId": 39853099,
+   "title": "Chicken nuggets with ketchup and herbs on a wooden plate",
+   "photographer": "Jahratreza",
+   "page": "https://www.pexels.com/photo/39853099/",
+   "download": "https://images.pexels.com/photos/39853099/pexels-photo-39853099.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "use": "Çıtır küp tabağı",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  },
+  {
+   "file": "citir-kup-2.webp",
+   "pexelsId": 31300944,
+   "title": "Crispy nuggets with dipping sauce and cherry tomatoes",
+   "photographer": "Antonio Di Giacomo",
+   "page": "https://www.pexels.com/photo/31300944/",
+   "download": "https://images.pexels.com/photos/31300944/pexels-photo-31300944.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    800
+   ],
+   "kind": "dish",
+   "representative": true,
+   "use": "Çıtır küp tabağı (alternatif)",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  },
+  {
+   "file": "citir-tavuk-serit.webp",
+   "pexelsId": 33254639,
+   "title": "Close-up of crispy fried chicken on plate",
+   "photographer": "Alankrit Saini",
+   "page": "https://www.pexels.com/photo/33254639/",
+   "download": "https://images.pexels.com/photos/33254639/pexels-photo-33254639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)",
+   "original": [
+    1200,
+    1591
+   ],
+   "kind": "dish",
+   "representative": true,
+   "use": "Çıtır tavuk (alternatif)",
+   "selectedAt": "2026-12-26",
+   "stage": "M46",
+   "note": "Fotoğrafçı adı Pexels arama sayfasındaki dosya adından alındı; indirilen boyut 1200 px genişlik. İşletmenin kendi fotoğrafı DEĞİLDİR."
+  }
+ ],
+ "ozel": [
+  {
+   "file": "giris-burger",
+   "use": "Giriş (karşılama) ekranı fotoğrafı — src/assets/welcome/giris-burger-1200.webp ve -800.webp",
+   "source": "Kullanıcı tarafından NEYSEK giriş ekranı için hazırlanıp sağlandı (28.11.2026, dosya: NEYSEK_Burger görseli, PNG 1199×1312)",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "bd32a3e106bab4249697d8b72b6bd9299990d1c450c03b6f95719d8cfb1e99ce",
+   "original": [
+    1199,
+    1312
+   ],
+   "processing": "Kırpma, renk/filtre değişikliği YOK; yalnız WebP'ye dönüştürme (1199 px q86, 800 px q84)",
+   "representative": true,
+   "selectedAt": "2026-11-28",
+   "stage": "7.2.1 (son revizyon)",
+   "replaces": "Pexels #19247579 ve #18713428 (önceki denemeler)"
+  },
+  {
+   "file": "afis-kase",
+   "use": "Ana sayfa \"Bugün ne yesek?\" afişi — src/assets/banner/afis-kase.webp (kâse + kumaş, saydam zemin, 752×662)",
+   "source": "Kullanıcının 8.12.2026'da afiş tasarım referansı olarak sağladığı görselden (PNG 784×1082) yalnız kâse kompozisyonu ayrıldı; başlık ve zemin HTML/CSS ile yeniden kuruldu",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "909b4d84ab24ad13a5ac64b7a92808409fa1cdcda927437d0fa5d1db3a850fa9",
+   "representative": true,
+   "selectedAt": "2026-12-08",
+   "stage": "7.2.5",
+   "note": "Kaynak çözünürlüğü sınırlı (kâse alanı ≈376×331 px); 2 kat büyütülerek kaydedildi. Dekoratif, bir işletmeye ait değil."
+  },
+  {
+   "file": "m50/burger",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/burger.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 01-burger.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "7b6b4543e2b228b78794afa7e069aafc3c157e01eec8fb5474084d72d9751185",
+   "original": [
+    1244,
+    1208
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (540×524), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/feslegen",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/feslegen.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 01-feslegen.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "c57088a24ae831db4df72b5dc361be6eb461214351367a940ae8319d0d042e65",
+   "original": [
+    917,
+    284
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (260×79), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/patates1",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/patates1.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 01-patates1.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "7ae01f38db1bbcc55f5fe29fdee1389fc3fa9d0e3a717e738d8f897339d6599e",
+   "original": [
+    1395,
+    149
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (330×34), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/patates2",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/patates2.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 01-patates2.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "d03d19165f60ba8c324b2cc3cba495b1ca15fc13da47b9c442eb960b763d2e8b",
+   "original": [
+    1368,
+    223
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (330×52), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/patates3",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/patates3.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 01-patates3.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "18e57206ca73f35f402d82581d507dc29c4a2705590391e62623a91bf42f501e",
+   "original": [
+    1421,
+    118
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (330×26), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/pizza",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/pizza.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 02-pizza.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "0e56c12ee5e26e030acf76448e4a3a483085bf81011cfcab1b103d88c104ead8",
+   "original": [
+    908,
+    984
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (220×239), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/susi",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/susi.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 02-susi.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "9592cd5851b0c672eeea6bd30c3afb5745b38bf16ca877d9c661e9af92fb626b",
+   "original": [
+    908,
+    913
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (220×221), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/takvim",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/takvim.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 03-takvim.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "d2b68a3d6db54e6bf12a44762426a334a82473d5c08bb86a16f90e2ca6ce45ad",
+   "original": [
+    908,
+    842
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (330×306), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/sayfa",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/sayfa.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 03-sayfa.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "4f51d7c47a6ef5d1937a7ce7574abb197714a286257b21e5902b4ad05598de25",
+   "original": [
+    908,
+    716
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (310×244), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/cuzdan",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/cuzdan.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 04-cuzdan.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "8e0698ccdc9646fca58a527a5216cde2c1019c1c9ec533f349bd478a3b620bbb",
+   "original": [
+    908,
+    619
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (420×285), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/kahve",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/kahve.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 04-kahve.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "d71b0622d19aa33752c0bae20e6e0d00a425b9ff9bec210b1e7c9653200f69a9",
+   "original": [
+    908,
+    1439
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (200×318), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/kruvasan",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/kruvasan.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 04-kruvasan.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "e5a499d0cfe0db0b2ba6fc198c6bacd42361f28cbd857e6c05738d9355c3038e",
+   "original": [
+    908,
+    635
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (250×174), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/lira",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/lira.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 04-lira.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "0befe11e2e886d8b3a75a910604b0294bfc4ca8bba71577adedd1d89e10d7a7b",
+   "original": [
+    908,
+    975
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (200×215), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/sepet",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/sepet.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 05-sepet.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "76c88c775d693d93e8a97b81ef8a817bc4c30c5ec0cf4cbdf3829eb47b18e7d4",
+   "original": [
+    908,
+    632
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (420×291), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/kulp",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/kulp.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 05-kulp.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "61f4bbb9eb5016798db5bca985419d4e54ce4a10e77dcda40bdbb0a3f54a1299",
+   "original": [
+    908,
+    576
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (400×252), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/kumas",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/kumas.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 05-kumas.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "9bef9442167a75fd085f2ce98c1b28ecdd00febbce6e6b0c7f8e0408a0e15b64",
+   "original": [
+    908,
+    731
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (440×353), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  },
+  {
+   "file": "m50/paket",
+   "use": "M50 ana sayfa afişi katmanı — src/assets/banner/m50/paket.webp",
+   "source": "Kullanıcı tarafından M50 afişleri için hazırlanıp sağlandı (26.12.2026, NEYSEK_M50_PNG.zip › 05-paket.png). Paketteki nota göre kaynaklar yapay zekâyla üretilmiştir.",
+   "license": "Proje sahibinin sağladığı görsel; NEYSEK içinde kullanım için",
+   "sha256Original": "9738330f28ac4017f651e26778caed9257d2620ba7aa7593695dff8438100a3b",
+   "original": [
+    908,
+    584
+   ],
+   "processing": "Saydam kenar kırpıldı, orantılı küçültüldü (400×256), şeffaflık korunarak WebP (q86). Renk/içerik değişikliği yok.",
+   "representative": true,
+   "selectedAt": "2026-12-26",
+   "stage": "M50"
+  }
+ ]
+}

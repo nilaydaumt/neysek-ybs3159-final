@@ -1,0 +1,531 @@
+﻿isletme,urun_id,urun,kategori,dogrulanmis_alerjen,olasi_alerjen,bilinmeyen_alerjen_sayisi,vejetaryen_cikarimi,mutfak_etiketleri,dayanak
+"Baydöner (Liman AVM)","","Tek İskender","İskenderler","","gluten | milk",12,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Baydöner (Liman AVM)","","1,5 İskender","İskenderler","","gluten | milk",12,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Baydöner (Liman AVM)","","Acılı Atom Tek İskender","İskenderler","","gluten | milk",12,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Baydöner (Liman AVM)","","Tek İskender & Turşu Menü","İskenderler","","gluten | milk | sulphites",11,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Baydöner (Liman AVM)","","2'li Dolu Dolu Menü","Kampanyalı Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Baydöner (Liman AVM)","","2'li Coss Buçuk Menü","Kampanyalı Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Baydöner (Liman AVM)","","Yoğurt (150 g)","Ekstra Lezzetler","","milk",13,unknown,"fastfood",urun_adi_cikarimi
+"Baydöner (Liman AVM)","","Tırnak Pide","Ekstra Lezzetler","","gluten",13,unknown,"fastfood | turkish",urun_adi_cikarimi
+"Baydöner (Liman AVM)","","Sufle","Tatlılar","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Baydöner (Liman AVM)","","2'li Sufle","Tatlılar","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Baydöner (Liman AVM)","","Coca-Cola (45 cl)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Baydöner (Liman AVM)","","Coca-Cola (1 L)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Baydöner (Liman AVM)","","Sprite (1 L)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Burger King (Liman AVM)","","Whopper® Menü","Menüler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","Big King® Menü","Menüler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","Double Whopper® Menü","Menüler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","King Beef Burger Menü","Menüler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","Chicken Royale® Menü","Menüler","","gluten | egg | sesame | mustard",10,no,"chicken | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","King Chicken® Menü","Menüler","","",14,no,"chicken | fastfood",bilgi_yok
+"Burger King (Liman AVM)","","Chicken Big King® Menü","Menüler","","gluten | egg | sesame | mustard",10,no,"chicken | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","Kids Hamburger Menü","Menüler","","",14,no,"meat | fastfood",bilgi_yok
+"Burger King (Liman AVM)","","Whopper®","Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","Big King®","Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","Köfteburger®","Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Burger King (Liman AVM)","","King Chicken®","Burgerler","","gluten | egg | sesame | mustard",10,no,"chicken | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","BK King Nuggets® 6'lı","Yan Ürünler","","gluten | egg",12,no,"chicken | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","BK King Nuggets® 9'lu","Yan Ürünler","","gluten | egg",12,no,"chicken | fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","Çıtır Peynir 6'lı","Yan Ürünler","","gluten | milk",12,unknown,"fastfood",urun_adi_cikarimi
+"Burger King (Liman AVM)","","Patates Kızartması (Orta)","Yan Ürünler","","",14,likely,"fastfood | vegetarian",bilgi_yok
+"Burger King (Liman AVM)","","Su 50 cl","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Burger King (Liman AVM)","","Coca-Cola 1 L","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Burger King (Liman AVM)","","Cool Lime","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Burger King (Liman AVM)","","Milkshake (Orta)","İçecekler","","milk",13,unknown,"fastfood | cafe",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","İskender (1 porsiyon)","İskender ve Döner","","gluten | milk",12,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","İskender (1,5 porsiyon)","İskender ve Döner","","gluten | milk",12,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","Pilav Üstü Döner","İskender ve Döner","","gluten | milk",12,no,"meat | fastfood | turkish | homestyle",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","Et Döner Dürüm","İskender ve Döner","","gluten | milk",12,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","Tavuk Döner Dürüm","İskender ve Döner","","gluten | milk",12,no,"chicken | fastfood | turkish",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","Köfte Porsiyon","Izgaralar","","gluten",13,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","Adana Kebap","Izgaralar","","",14,no,"meat | fastfood | turkish",bilgi_yok
+"Bursa Kebap Evi (Liman AVM)","","Mercimek Çorbası","Çorba ve Yanlar","","",14,likely,"fastfood | soup | turkish | homestyle | vegetarian",bilgi_yok
+"Bursa Kebap Evi (Liman AVM)","","Pirinç Pilavı","Çorba ve Yanlar","","",14,likely,"fastfood | turkish | homestyle | vegetarian",bilgi_yok
+"Bursa Kebap Evi (Liman AVM)","","Çoban Salata","Çorba ve Yanlar","","",14,likely,"fastfood | vegetarian",bilgi_yok
+"Bursa Kebap Evi (Liman AVM)","","Ayran","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","Şalgam","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Bursa Kebap Evi (Liman AVM)","","Künefe","Tatlılar","","gluten | milk | treenuts",11,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Bursa Kebap Evi (Liman AVM)","","Sütlaç","Tatlılar","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Komagene (Haydar Çavuş)","","Çiğ Köfte Dürüm","Dürümler","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Komagene (Haydar Çavuş)","","Mega Dürüm Menü","Dürümler","","gluten",13,unknown,"fastfood",urun_adi_cikarimi
+"Komagene (Haydar Çavuş)","","Yeşil Joker Porsiyon","Porsiyon Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Komagene (Haydar Çavuş)","","Kırmızı Joker Porsiyon","Porsiyon Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Komagene (Haydar Çavuş)","","Çiğ Köfte Şişi","Porsiyon Menüler","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Komagene (Haydar Çavuş)","","Parti Boy Çiğ Köfte (500 g)","Çiğ Köfte Porsiyonlar","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Komagene (Haydar Çavuş)","","Parti Boy Çiğ Köfte (1000 g)","Çiğ Köfte Porsiyonlar","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Komagene (Haydar Çavuş)","","Doritoslu Tako Menü (2'li)","Çiğ Köfte Tako","","gluten",13,unknown,"fastfood | world",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Lahmacun","Pide ve Lahmacun","","gluten",13,no,"meat | turkish",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Kıymalı Pide","Pide ve Lahmacun","","gluten",13,no,"meat | turkish",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Kaşarlı Pide","Pide ve Lahmacun","","gluten | milk",12,unknown,"turkish",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Kuşbaşılı Pide","Pide ve Lahmacun","","gluten",13,no,"meat | turkish",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Karışık Pide","Pide ve Lahmacun","","gluten",13,unknown,"turkish",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Yumurtalı Kaşarlı Pide","Pide ve Lahmacun","","gluten | milk | egg",11,unknown,"turkish",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Adana Kebap","Kebaplar","","",14,no,"meat | turkish",bilgi_yok
+"Kurtuluş Pide & Lahmacun & Kebap","","Urfa Kebap","Kebaplar","","",14,no,"meat | turkish",bilgi_yok
+"Kurtuluş Pide & Lahmacun & Kebap","","Tavuk Şiş","Kebaplar","","",14,no,"chicken",bilgi_yok
+"Kurtuluş Pide & Lahmacun & Kebap","","Mercimek Çorbası","Çorba ve Salata","","",14,likely,"soup | turkish | homestyle | vegetarian",bilgi_yok
+"Kurtuluş Pide & Lahmacun & Kebap","","Çoban Salata","Çorba ve Salata","","",14,likely,"vegetarian",bilgi_yok
+"Kurtuluş Pide & Lahmacun & Kebap","","Ayran","İçecekler","","milk",13,unknown,"cafe | turkish",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Şalgam","İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Kurtuluş Pide & Lahmacun & Kebap","","Künefe","Tatlılar","","gluten | milk | treenuts",11,unknown,"cafe | turkish",urun_adi_cikarimi
+"Kurtuluş Pide & Lahmacun & Kebap","","Sütlaç","Tatlılar","","milk",13,unknown,"cafe | turkish",urun_adi_cikarimi
+"Neya Street Food","","Neya Burger","Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Neya Street Food","","Trüf Burger","Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Neya Street Food","","Neya Soslu Chicken Burger","Burgerler","","gluten | egg | sesame | mustard",10,no,"chicken | fastfood",urun_adi_cikarimi
+"Neya Street Food","","Smoked Antrikot Burger","Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Neya Street Food","","Mushroom Burger","Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Neya Street Food","","Trüflü Mushroom Burger","Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Neya Street Food","","Tenders + Patates + Ayran Menü","Menüler","","gluten | milk | egg",11,no,"chicken | fastfood | turkish",urun_adi_cikarimi
+"Neya Street Food","","Neya Soslu Chicken Burger + Tenders + Ayran Menü","Menüler","","gluten | milk | egg | sesame | mustard",9,no,"chicken | fastfood | turkish",urun_adi_cikarimi
+"Neya Street Food","","Tenders (210 g)","Atıştırmalıklar","","gluten | egg",12,no,"chicken | fastfood",urun_adi_cikarimi
+"Neya Street Food","","6'lı Soğan Halkası","Atıştırmalıklar","","gluten",13,unknown,"fastfood",urun_adi_cikarimi
+"Neya Street Food","","Kajunlu Patates (250 g)","Atıştırmalıklar","","treenuts",13,likely,"fastfood | vegetarian",urun_adi_cikarimi
+"Neya Street Food","","Ayran (175 ml)","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Neya Street Food","","Büyük Ayran","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Neya Street Food","","Coca-Cola (200 ml)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Pasaport Pizza (Liman AVM)","","Combo Menü","Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Pasaport Pizza (Liman AVM)","","Cheeseburger Menü","Menüler","","milk",13,no,"meat | fastfood",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Fenomen Menü","Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Pasaport Pizza (Liman AVM)","","Çocuk Menü","Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Pasaport Pizza (Liman AVM)","","Margarita (Büyük)","Pizzalar","","gluten | milk",12,likely,"fastfood | vegetarian",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Ege (Büyük)","Pizzalar","","gluten | milk",12,unknown,"fastfood",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Füme Kaburga (Küçük)","Pizzalar","","gluten | milk",12,unknown,"fastfood",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Füme Kaburga (Orta)","Pizzalar","","gluten | milk",12,unknown,"fastfood",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Parça Pizza","Pizzalar","","gluten | milk",12,unknown,"fastfood | world",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Nugget 6'lı","Atıştırmalıklar","","gluten | egg",12,no,"chicken | fastfood",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Çıtır Tavuk 6'lı","Atıştırmalıklar","","gluten",13,no,"chicken | fastfood",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Soğan Halkası 6'lı","Atıştırmalıklar","","gluten",13,unknown,"fastfood",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Parmak Çıtır Patates","Atıştırmalıklar","","gluten",13,likely,"fastfood | vegetarian",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Sufle","Tatlılar","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Pasaport Pizza (Liman AVM)","","Künefe","Tatlılar","","gluten | milk | treenuts",11,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Mevsim Salata","Salatalar","","",14,likely,"fastfood | vegetarian",bilgi_yok
+"Pasaport Pizza (Liman AVM)","","Coca-Cola 33 cl","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Pasaport Pizza (Liman AVM)","","Ayran 30 cl","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Pasaport Pizza (Liman AVM)","","Su 50 cl","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Popeyes (Liman AVM)","","Popchicken Menü","Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Popeyes (Liman AVM)","","Maxi Ekonomix Menü","Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Popeyes (Liman AVM)","","Smoky XL Sandviç Menü","Menüler","","gluten",13,unknown,"fastfood",urun_adi_cikarimi
+"Popeyes (Liman AVM)","","3 Kalp Mini Burger Menü","Menüler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Popeyes (Liman AVM)","","3 Parça Tavuk Menü","Kemikli Tavuk","","",14,no,"chicken | fastfood",bilgi_yok
+"Popeyes (Liman AVM)","","4 Parça Tavuk Menü","Kemikli Tavuk","","",14,no,"chicken | fastfood",bilgi_yok
+"Popeyes (Liman AVM)","","4 Parça Acılı Kanat Menü","Kemikli Tavuk","","",14,no,"chicken | fastfood",bilgi_yok
+"Popeyes (Liman AVM)","","7 Parça Acılı Kanat Menü","Kemikli Tavuk","","",14,no,"chicken | fastfood",bilgi_yok
+"Popeyes (Liman AVM)","","3'lü Tenders Menü","Kemiksiz Tavuk","","gluten | egg",12,no,"chicken | fastfood",urun_adi_cikarimi
+"Popeyes (Liman AVM)","","10'lu Nuggets Menü","Kemiksiz Tavuk","","gluten | egg",12,no,"chicken | fastfood",urun_adi_cikarimi
+"Popeyes (Liman AVM)","","15'li Nuggets Menü","Kemiksiz Tavuk","","gluten | egg",12,no,"chicken | fastfood",urun_adi_cikarimi
+"Popeyes (Liman AVM)","","Popchicken","Sandviçler","","gluten",13,unknown,"fastfood",urun_adi_cikarimi
+"Popeyes (Liman AVM)","","Soğan Halkası (12'li)","Yan Ürünler","","gluten",13,unknown,"fastfood",urun_adi_cikarimi
+"Popeyes (Liman AVM)","","Patates Kızartması (Orta)","Yan Ürünler","","",14,likely,"fastfood | vegetarian",bilgi_yok
+"Snack & Rice Food's","","Kremalı Mantarlı Tavuklu Makarna","Makarnalar","","gluten | milk",12,no,"chicken | fastfood | world",urun_adi_cikarimi
+"Snack & Rice Food's","","Kajun Baharatlı Kremalı Mantarlı Tavuklu Makarna","Makarnalar","","gluten | milk | treenuts",11,no,"chicken | fastfood | world",urun_adi_cikarimi
+"Snack & Rice Food's","","Napolitan Soslu Tavuklu Makarna","Makarnalar","","gluten",13,no,"chicken | fastfood | world",urun_adi_cikarimi
+"Snack & Rice Food's","","Sweet Chili Soslu Tavuklu Makarna","Makarnalar","","gluten",13,no,"chicken | fastfood | world",urun_adi_cikarimi
+"Snack & Rice Food's","","Kremalı Mantarlı Tavuklu Makarna (Mega Boy)","Mega Boy Makarnalar","","gluten | milk",12,no,"chicken | fastfood | world",urun_adi_cikarimi
+"Snack & Rice Food's","","Kajun Baharatlı Kremalı Mantarlı Tavuklu Makarna (Mega Boy)","Mega Boy Makarnalar","","gluten | milk | treenuts",11,no,"chicken | fastfood | world",urun_adi_cikarimi
+"Snack & Rice Food's","","Napolitan Soslu Tavuklu Makarna (Mega Boy)","Mega Boy Makarnalar","","gluten",13,no,"chicken | fastfood | world",urun_adi_cikarimi
+"Snack & Rice Food's","","Sweet Chili Soslu Tavuklu Makarna (Mega Boy)","Mega Boy Makarnalar","","gluten",13,no,"chicken | fastfood | world",urun_adi_cikarimi
+"Snack & Rice Food's","","Ayran (20 cl)","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Snack & Rice Food's","","Ayran (27 cl)","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Snack & Rice Food's","","Su (50 cl)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Snack & Rice Food's","","Soda (20 cl)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Snack & Rice Food's","","Coca-Cola (33 cl)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Snack & Rice Food's","","Lipton Ice Tea Şeftali (33 cl)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Tatlıses Çiğ Köfte (Liman AVM)","","Çiğ Köfte Dürüm","Dürümler","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Tatlıses Çiğ Köfte (Liman AVM)","","Acılı Çiğ Köfte Dürüm","Dürümler","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Tatlıses Çiğ Köfte (Liman AVM)","","Dürüm Menü","Dürümler","","gluten",13,unknown,"fastfood",urun_adi_cikarimi
+"Tatlıses Çiğ Köfte (Liman AVM)","","Çiğ Köfte Porsiyon (250 g)","Porsiyonlar","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Tatlıses Çiğ Köfte (Liman AVM)","","Çiğ Köfte Porsiyon (500 g)","Porsiyonlar","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Tatlıses Çiğ Köfte (Liman AVM)","","Çiğ Köfte Tabağı","Porsiyonlar","","gluten",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Tatlıses Çiğ Köfte (Liman AVM)","","Ayran","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Tatlıses Çiğ Köfte (Liman AVM)","","Şalgam","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Tatlıses Çiğ Köfte (Liman AVM)","","Limonata","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Tatlıses Çiğ Köfte (Liman AVM)","","Sütlaç","Tatlılar","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Tatlıses Çiğ Köfte (Liman AVM)","","Sufle","Tatlılar","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Tavada Tavuk (Porsiyon)","Tavuk Yemekleri","","",14,no,"chicken | fastfood",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Kaşarlı Tavada Tavuk","Tavuk Yemekleri","","milk",13,no,"chicken | fastfood",urun_adi_cikarimi
+"Tavada Tavuk (Liman AVM)","","Acılı Tavada Tavuk","Tavuk Yemekleri","","",14,no,"chicken | fastfood",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Tavuk Sote","Tavuk Yemekleri","","",14,no,"chicken | fastfood | homestyle",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Tavuk Şiş Porsiyon","Tavuk Yemekleri","","",14,no,"chicken | fastfood",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Tavada Tavuk Menü","Menüler","","",14,no,"chicken | fastfood",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Tavuklu Pilav","Pilav ve Çorba","","",14,no,"chicken | fastfood | turkish | homestyle",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Bulgur Pilavı","Pilav ve Çorba","","gluten",13,likely,"fastfood | turkish | homestyle | vegetarian",urun_adi_cikarimi
+"Tavada Tavuk (Liman AVM)","","Mercimek Çorbası","Pilav ve Çorba","","",14,likely,"fastfood | soup | turkish | homestyle | vegetarian",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Mevsim Salata","Salata","","",14,likely,"fastfood | vegetarian",bilgi_yok
+"Tavada Tavuk (Liman AVM)","","Ayran","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Tavada Tavuk (Liman AVM)","","Kutu İçecek","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Terra Pizza (Liman AVM)","","Margarita (Orta)","Pizzalar","","gluten | milk",12,likely,"fastfood | vegetarian",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Sucuklu (Orta)","Pizzalar","","gluten | milk",12,no,"meat | fastfood",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Efsane 5'li (Orta)","Pizzalar","","gluten | milk",12,unknown,"fastfood",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Partiterra (Orta)","Pizzalar","","gluten | milk",12,unknown,"fastfood",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Vejetaryen (Orta)","Pizzalar","","gluten | milk",12,likely,"fastfood | vegetarian",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Bol Bol (Orta)","Pizzalar","","gluten | milk",12,unknown,"fastfood",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Süper Sucuklu (Orta)","Pizzalar","","gluten | milk",12,no,"meat | fastfood",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Çıtır Tavuklu (Orta)","Pizzalar","","gluten | milk",12,no,"chicken | fastfood",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Combo Menü","Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Terra Pizza (Liman AVM)","","Şampiyon Menü","Menüler","","",14,unknown,"fastfood",bilgi_yok
+"Terra Pizza (Liman AVM)","","Baharatlı Patates Kızartması (Orta Boy)","Çıtır Lezzetler","","gluten",13,likely,"fastfood | vegetarian",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","Sarımsaklı Ekmek","Çıtır Lezzetler","","gluten",13,unknown,"fastfood",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","10'lu Çıtır Tavuk Topları","Çıtır Lezzetler","","gluten",13,no,"chicken | fastfood",urun_adi_cikarimi
+"Terra Pizza (Liman AVM)","","2'li Sufle","Tatlılar","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Terra Pizza (Liman AVM)","","Coca-Cola (33 cl)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Terra Pizza (Liman AVM)","","Ayran (28,5 cl)","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-espresso","Espresso","Espresso Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__espresso-bar-double-espresso","Double Espresso","Espresso Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__espresso-bar-espresso-macchiato","Espresso Macchiato","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-affogato","Affogato","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-americano","Americano","Espresso Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__espresso-bar-sutlu-americano","Sütlü Americano","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-latte","Latte","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-aromali-latte-karamel-vanilya-findik-bad","Aromalı Latte (Karamel, Vanilya, Fındık, Badem, Cookie, Zebra, White, Tiramisu)","Espresso Bar","","gluten | milk | egg | treenuts",10,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-cafe-miel","Cafe Miel","Espresso Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__espresso-bar-flat-white","Flat White","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-cappuccino","Cappuccino","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-cortado","Cortado","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-caramel-macchiato","Caramel Macchiato","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-salted-caramel","Salted Caramel","Espresso Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__espresso-bar-mocha","Mocha","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-white-mocha","White Mocha","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-zebra-mocha","Zebra Mocha","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-kavrulmus-bademli-latte","Kavrulmuş Bademli Latte","Espresso Bar","","milk | treenuts",12,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-lotus-latte","Lotus Latte","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-tiramisu-latte","Tiramisu Latte","Espresso Bar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__espresso-bar-pumpkin-spice-latte","Pumpkin Spice Latte","Espresso Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__brew-bar-v60","V60","Brew Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__brew-bar-chemex","Chemex","Brew Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__brew-bar-filtre-kahve","Filtre Kahve","Brew Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__brew-bar-sutlu-filtre-kahve","Sütlü Filtre Kahve","Brew Bar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__brew-bar-black-eye","Black Eye","Brew Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__brew-bar-red-eye","Red Eye","Brew Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__brew-bar-death-eye","Death Eye","Brew Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__brew-bar-cold-brew","Cold Brew","Brew Bar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-americano","Ice Americano","Ice Coffee","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-filtre-kahve","Ice Filtre Kahve","Ice Coffee","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-latte","Ice Latte","Ice Coffee","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__ice-coffee-aromali-ice-latte-karamel-vanilya-findik","Aromalı Ice Latte (Karamel, Vanilya, Fındık, Badem)","Ice Coffee","","milk | treenuts",12,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__ice-coffee-aromali-ice-latte-cookie-zebra-white-tir","Aromalı Ice Latte (Cookie, Zebra, White, Tiramisu)","Ice Coffee","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-mocha","Ice Mocha","Ice Coffee","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-flat-white","Ice Flat White","Ice Coffee","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-red-eye","Ice Red Eye","Ice Coffee","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-black-eye","Ice Black Eye","Ice Coffee","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-lotus-latte","Ice Lotus Latte","Ice Coffee","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-death-eye","Ice Death Eye","Ice Coffee","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__ice-coffee-ice-frappe","Ice Frappe","Ice Coffee","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__ice-coffee-aromali-ice-frappe-karamel-cikolata","Aromalı Ice Frappe (Karamel, Çikolata)","Ice Coffee","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__matcha-mate-matcha-latte","Matcha Latte","Matcha & Mate","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__matcha-mate-aromali-matcha-latte-cilek-lavanta","Aromalı Matcha Latte (Çilek, Lavanta)","Matcha & Mate","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__matcha-mate-ice-matcha-latte","Ice Matcha Latte","Matcha & Mate","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__matcha-mate-aromali-ice-matcha-latte-lavanta-mango-c","Aromalı Ice Matcha Latte (Lavanta, Mango, Çilek)","Matcha & Mate","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__matcha-mate-ice-cilekli-matcha-latte","Ice Çilekli Matcha Latte","Matcha & Mate","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__hot-drinks-cay","Çay","Hot Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__hot-drinks-fincan-cay","Fincan Çay","Hot Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__hot-drinks-sutlu-cay","Sütlü Çay","Hot Drinks","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__hot-drinks-turk-kahvesi","Türk Kahvesi","Hot Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__hot-drinks-double-turk-kahvesi","Double Türk Kahvesi","Hot Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__hot-drinks-damla-sakizli-turk-kahvesi","Damla Sakızlı Türk Kahvesi","Hot Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__hot-drinks-sutlu-menengic","Sütlü Menengiç","Hot Drinks","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__hot-drinks-sicak-cikolata","Sıcak Çikolata","Hot Drinks","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__hot-drinks-beyaz-cikolata","Beyaz Çikolata","Hot Drinks","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__hot-drinks-salep","Salep","Hot Drinks","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__hot-drinks-chai-tea-latte","Chai Tea Latte","Hot Drinks","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__hot-drinks-balli-sut","Ballı Süt","Hot Drinks","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-ihlamur","Ihlamur","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-yesil-cay","Yeşil Çay","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-yaseminli-yesil-cay","Yaseminli Yeşil Çay","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-kis-cayi","Kış Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-ada-cayi","Ada Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-hibiscus","Hibiscus","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-papatya-cayi","Papatya Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-lord-grey-no-11","Lord Grey No:11","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-blend-sonbahar-cayi-no-12","Blend Sonbahar Çayı No:12","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-blend-yesil-cayi-no-13","Blend Yeşil Çayı No:13","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-blend-kis-cayi-no-14","Blend Kış Çayı No:14","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-rooibos-no-15","Rooibos No:15","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-guara-ginseng-no-16","Guara Ginseng No:16","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-lady-grey-no-17","Lady Grey No:17","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-mango-yesil-cay-no-18","Mango Yeşil Çay No:18","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__bitki-caylar-oolong-cayi-no-19","Oolong Çayı No:19","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-cilekli-mojito","Çilekli Mojito","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-bubble-gum","Bubble Gum","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-nane-mojito","Nane Mojito","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-hermosa","Hermosa","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-aurora","Aurora","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-asian-breeze","Asian Breeze","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-island-serenity","Island Serenity","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-chili-cloud","Chili Cloud","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-sour-sorrel","Sour Sorrel","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-berry-hibiscus","Berry Hibiscus","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-cool-lime","Cool Lime","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-limonata","Limonata","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-cilekli-limonata","Çilekli Limonata","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-naneli-limonata","Naneli Limonata","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__handmade-moc-yaban-mersini-limonata","Yaban Mersini Limonata","Handmade & Moctail","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-cilek-smoothie","Çilek Smoothie","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-muz-smoothie","Muz Smoothie","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-blueberry-smoothie","Blueberry Smoothie","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-mango-smoothie","Mango Smoothie","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-mango-ananas-smoothie","Mango Ananas Smoothie","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-cilek-muz-smoothie","Çilek Muz Smoothie","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-cikolata-milkshake","Çikolata Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-visne-milkshake","Vişne Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-kavun-milkshake","Kavun Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-cilek-milkshake","Çilek Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-oreo-milkshake","Oreo Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-bal-badem-milkshake","Bal Badem Milkshake","Smoothie & Milkshake","","milk | treenuts",12,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-karamel-milkshake","Karamel Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-lotus-milkshake","Lotus Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-karadut-milkshake","Karadut Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__smoothie-mil-espresso-milkshake","Espresso Milkshake","Smoothie & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__iced-chocola-iced-chocolate","Iced Chocolate","Iced Chocolate & Frozen","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__iced-chocola-aromali-iced-chocolate-cilek-vanilya-fra","Aromalı Iced Chocolate (Çilek, Vanilya, Frambuaz, Hazelnut)","Iced Chocolate & Frozen","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__iced-chocola-iced-white-chocolate","Iced White Chocolate","Iced Chocolate & Frozen","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__iced-chocola-aromali-iced-white-chocolate-strawberry-","Aromalı Iced White Chocolate (Strawberry, Frambuaz, Hazelnut)","Iced Chocolate & Frozen","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__iced-chocola-cilek-frozen","Çilek Frozen","Iced Chocolate & Frozen","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__iced-chocola-blueberry-frozen","Blueberry Frozen","Iced Chocolate & Frozen","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__iced-chocola-mango-frozen","Mango Frozen","Iced Chocolate & Frozen","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-su","Su","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-soda","Soda","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-karpuz-cilek-soda","Karpuz Çilek Soda","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-limonlu-soda","Limonlu Soda","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-kivili-soda","Kivili Soda","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-narli-soda","Narlı Soda","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-churchill","Churchill","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-red-bull","Red Bull","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-schweppes-original","Schweppes Original","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-schweppes-bitter-lemon","Schweppes Bitter Lemon","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-coca-cola","Coca Cola","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-coca-cola-zero","Coca Cola Zero","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__soft-drinks-sprite","Sprite","Soft Drinks","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-suffle","Suffle","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-dolce-triade","Dolce Triade","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-belcika-ruyasi","Belçika Rüyası","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-lotus-cup","Lotus Cup","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-brownie","Brownie","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__tatlilar-redy","Redy","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-tiramisu","Tiramisu","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__tatlilar-callia","Callia","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-lotus-dreams","Lotus Dreams","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-san-sebastian","San Sebastian","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-mini-kruvasan-tabagi-tek-kisilik","Mini Kruvasan Tabağı (Tek Kişilik)","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__tatlilar-mini-kruvasan-tabagi-iki-kisilik","Mini Kruvasan Tabağı (İki Kişilik)","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__tatlilar-berry-dome","Berry Dome","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-cherry-dome","Cherry Dome","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-lotus-cheesecake","Lotus Cheesecake","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__tatlilar-trattoria-tiramisu","Trattoria Tiramisu","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__tatlilar-lotus-magnolia-cup","Lotus Magnolia Cup","Tatlılar","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__tatlilar-dubai-cup","Dubai Cup","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__tatlilar-bol-cikolatali-pasta","Bol Çikolatalı Pasta","Tatlılar","","gluten | milk",12,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__tatlilar-yaban-mersinli-citir-pasta","Yaban Mersinli Çıtır Pasta","Tatlılar","","gluten",13,unknown,"fastfood | cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__callia-duo-filtre-kahve-kruvasan-tek-kisilik","Filtre Kahve + Kruvasan (Tek Kişilik)","Callia Duo","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Callia Coffee","bnd-callia-coffee__callia-duo-filtre-kahve-callia","Filtre Kahve + Callia","Callia Duo","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__callia-duo-filtre-kahve-redy","Filtre Kahve + Redy","Callia Duo","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__callia-duo-filtre-kahve-lotus-dreams","Filtre Kahve + Lotus Dreams","Callia Duo","","",14,unknown,"cafe",bilgi_yok
+"Callia Coffee","bnd-callia-coffee__dondurma-dondurma-top-basi-en-az-iki-top","Dondurma (top başı, en az iki top)","Dondurma","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-turk-kahvesi","Türk Kahvesi","Türk Kahveleri","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-duble-turk-kahvesi","Duble Türk Kahvesi","Türk Kahveleri","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-damla-sakizli-turk-kahvesi","Damla Sakızlı Türk Kahvesi","Türk Kahveleri","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-vanilya-aromali-turk-kahvesi","Vanilya Aromalı Türk Kahvesi","Türk Kahveleri","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-cikolata-aromali-turk-kahvesi","Çikolata Aromalı Türk Kahvesi","Türk Kahveleri","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-dag-cilegi-aromali-turk-kahvesi","Dağ Çileği Aromalı Türk Kahvesi","Türk Kahveleri","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-dibek-kahvesi","Dibek Kahvesi","Türk Kahveleri","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-menengic-kahvesi","Menengiç Kahvesi","Türk Kahveleri","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-sutlu-kahve","Sütlü Kahve","Türk Kahveleri","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__turk-kahvele-double-aromali-turk-kahvesi","Double Aromalı Türk Kahvesi","Türk Kahveleri","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__espresso-baz-espresso","Espresso","Espresso Bazlı Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__espresso-baz-double-espresso","Double Espresso","Espresso Bazlı Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__espresso-baz-americano","Americano","Espresso Bazlı Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__espresso-baz-macchiato","Macchiato","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-aromali-macchiato","Aromalı Macchiato","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-cappuccino","Cappuccino","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-aromali-cappuccino","Aromalı Cappuccino","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-latte","Latte","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-aromali-latte","Aromalı Latte","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-latte-macchiato","Latte Macchiato","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-espresso-con-panna","Espresso Con Panna","Espresso Bazlı Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__espresso-baz-viennese","Viennese","Espresso Bazlı Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__espresso-baz-mocha","Mocha","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-white-mocha","White Mocha","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-cortado","Cortado","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-flat-white","Flat White","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-ice-latte","Ice Latte","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__espresso-baz-ice-americano","Ice Americano","Espresso Bazlı Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__espresso-baz-ice-mocha","Ice Mocha","Espresso Bazlı Kahveler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-sade-filtre-kahve","Sade Filtre Kahve","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-ethiopia","Ethiopia","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-kenya","Kenya","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-guatemala","Guatemala","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-colombia","Colombia","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-brazilian","Brazilian","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-french-vanilla","French Vanilla","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-chocolate-raspberry","Chocolate Raspberry","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-hazelnut","Hazelnut","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__filtre-kahve-irish-cream","Irish Cream","Filtre Kahveler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--cay","Çay","Sıcak & Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--oralet","Oralet","Sıcak & Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--fincan-cay","Fincan Çay","Sıcak & Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--nescafe","Nescafe","Sıcak & Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--sutlu-nescafe","Sütlü Nescafe","Sıcak & Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--sicak-sut-bal","Sıcak Süt + Bal","Sıcak & Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--salep","Salep","Sıcak & Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--damla-sakizli-salep","Damla Sakızlı Salep","Sıcak & Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--cikolatali-salep","Çikolatalı Salep","Sıcak & Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--sicak-cikolata","Sıcak Çikolata","Sıcak & Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--beyaz-sicak-cikolata","Beyaz Sıcak Çikolata","Sıcak & Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--aromali-sicak-cikolata","Aromalı Sıcak Çikolata","Sıcak & Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--cool-lime","Cool Lime","Sıcak & Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--herakles","Herakles","Sıcak & Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--berry-hibiscus","Berry Hibiscus","Sıcak & Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__sicak-soguk--kuzu-kulagi","Kuzu Kulağı","Sıcak & Soğuk İçecekler","","",14,no,"meat | cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-elma-cayi","Elma Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-kusburnu-cayi","Kuşburnu Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-kirmizi-orman-meyveli-cay","Kırmızı Orman Meyveli Çay","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-ada-cayi","Ada Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-papatya-cayi","Papatya Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-ihlamur","Ihlamur","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-nane-limon","Nane - Limon","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-yesil-cay","Yeşil Çay","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-melisa-cayi","Melisa Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__bitki-caylar-kis-cayi","Kış Çayı","Bitki Çayları","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-kavunlu-frozen","Kavunlu Frozen","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-limonlu-frozen","Limonlu Frozen","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-mangolu-frozen","Mangolu Frozen","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-bogurtlenli-frozen","Böğürtlenli Frozen","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-yesil-elmali-frozen","Yeşil Elmalı Frozen","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-seftalili-frozen","Şeftalili Frozen","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-cilekli-frozen","Çilekli Frozen","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-kirmizi-orman-meyveli-frozen","Kırmızı Orman Meyveli Frozen","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-limonata","Limonata","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-naneli-limonata","Naneli Limonata","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frozenler-li-cilekli-limonata","Çilekli Limonata","Frozenler & Limonatalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__frappe-milks-kahveli-frappe","Kahveli Frappe","Frappe & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__frappe-milks-cilekli-frappe-milkshake","Çilekli Frappe - Milkshake","Frappe & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__frappe-milks-muzlu-frappe-milkshake","Muzlu Frappe - Milkshake","Frappe & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__frappe-milks-bogurtlenli-frappe-milkshake","Böğürtlenli Frappe - Milkshake","Frappe & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__frappe-milks-kirmizi-orman-meyveli-milkshake","Kırmızı Orman Meyveli Milkshake","Frappe & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__frappe-milks-mangolu-frappe","Mangolu Frappe","Frappe & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__frappe-milks-cikolatali-frappe-milkshake","Çikolatalı Frappe - Milkshake","Frappe & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__frappe-milks-vanilyali-frappe-milkshake","Vanilyalı Frappe - Milkshake","Frappe & Milkshake","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__taze-sikma-m-sikma-portakal-suyu","Sıkma Portakal Suyu","Taze Sıkma Meyve Suları (Mevsimlik)","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__taze-sikma-m-sikma-elma-suyu","Sıkma Elma Suyu","Taze Sıkma Meyve Suları (Mevsimlik)","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__taze-sikma-m-sikma-nar-suyu","Sıkma Nar Suyu","Taze Sıkma Meyve Suları (Mevsimlik)","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__taze-sikma-m-sikma-havuc-suyu","Sıkma Havuç Suyu","Taze Sıkma Meyve Suları (Mevsimlik)","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__taze-sikma-m-karisik-duble-sikma","Karışık Duble Sıkma","Taze Sıkma Meyve Suları (Mevsimlik)","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-su","Su","Su & Meşrubatlar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-soda","Soda","Su & Meşrubatlar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-meyveli-soda","Meyveli Soda","Su & Meşrubatlar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-churchill","Churchill","Su & Meşrubatlar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-cola","Cola","Su & Meşrubatlar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-meyve-suyu","Meyve Suyu","Su & Meşrubatlar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-ice-tea","Ice Tea","Su & Meşrubatlar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-gazoz","Gazoz","Su & Meşrubatlar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__su-mesrubatl-ayran","Ayran","Su & Meşrubatlar","","milk",13,unknown,"cafe | turkish",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-pogaca","Poğaça","Yiyecek & Atıştırmalıklar","","gluten | milk | egg",11,likely,"cafe | turkish | vegetarian",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-simit-tabagi","Simit Tabağı","Yiyecek & Atıştırmalıklar","","gluten | sesame",12,likely,"cafe | turkish | vegetarian",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-karisik-pizza","Karışık Pizza","Yiyecek & Atıştırmalıklar","","gluten | milk",12,unknown,"fastfood | cafe | world",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-kalem-sigara-boregi","Kalem (Sigara) Böreği","Yiyecek & Atıştırmalıklar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-patates-kizartmasi","Patates Kızartması","Yiyecek & Atıştırmalıklar","","",14,likely,"fastfood | cafe | vegetarian",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-karisik-kizartma-tabagi","Karışık Kızartma Tabağı","Yiyecek & Atıştırmalıklar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-citir-tavuk","Çıtır Tavuk","Yiyecek & Atıştırmalıklar","","gluten",13,no,"chicken | fastfood | cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-ispanakli-borek","Ispanaklı Börek","Yiyecek & Atıştırmalıklar","","gluten | milk | egg",11,likely,"cafe | turkish | vegetarian",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-peynirli-borek","Peynirli Börek","Yiyecek & Atıştırmalıklar","","gluten | milk | egg",11,likely,"cafe | turkish | vegetarian",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-tereyagli-kruvasan","Tereyağlı Kruvasan","Yiyecek & Atıştırmalıklar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-tost-tabagi","Tost Tabağı","Yiyecek & Atıştırmalıklar","","gluten",13,likely,"fastfood | cafe | vegetarian",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-sucuklu-yumurta","Sucuklu Yumurta","Yiyecek & Atıştırmalıklar","","egg",13,no,"meat | cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-yagda-yumurta","Yağda Yumurta","Yiyecek & Atıştırmalıklar","","egg",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-menemen","Menemen","Yiyecek & Atıştırmalıklar","","egg",13,likely,"cafe | turkish | vegetarian",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__yiyecek-atis-omlet","Omlet","Yiyecek & Atıştırmalıklar","","egg",13,likely,"cafe | vegetarian",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__pastalar-cikolatali-pasta","Çikolatalı Pasta","Pastalar","","gluten | milk",12,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__pastalar-mozaik-pasta","Mozaik Pasta","Pastalar","","gluten",13,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__pastalar-tiramisu","Tiramisu","Pastalar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__pastalar-cheesecake","Cheesecake","Pastalar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__pastalar-browni","Browni","Pastalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__pastalar-magnolya","Magnolya","Pastalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__pastalar-sufle","Sufle","Pastalar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__pastalar-dilim-kek","Dilim Kek","Pastalar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Palas Kahve","bnd-palas-kahve__kahvaltilar-kahvalti-tabagi-sinirsiz-cay-turk-kahves","Kahvaltı Tabağı + Sınırsız Çay + Türk Kahvesi","Kahvaltılar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__kahvaltilar-ekspres-kahvalti","Ekspres Kahvaltı","Kahvaltılar","","",14,unknown,"cafe",bilgi_yok
+"Palas Kahve","bnd-palas-kahve__kahvaltilar-serpme-kahvalti-iki-kisilik","Serpme Kahvaltı (İki Kişilik)","Kahvaltılar","","",14,unknown,"cafe",bilgi_yok
+"Arby's (Liman AVM)","","Beef'n Cheddar Menü","Menüler","","milk",13,no,"meat | fastfood",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Roast Beef Deluxe Menü","Menüler","","",14,no,"meat | fastfood",bilgi_yok
+"Arby's (Liman AVM)","","Kids Roast Chicken Menü","Menüler","","",14,no,"chicken | fastfood",bilgi_yok
+"Arby's (Liman AVM)","","Beef'n Cheddar","Sandviç ve Burgerler","","gluten | milk | egg | sesame | mustard",9,no,"meat | fastfood",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Beef'n Cheddar XL","Sandviç ve Burgerler","","gluten | milk | egg | sesame | mustard",9,no,"meat | fastfood",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Roast Beef Deluxe","Sandviç ve Burgerler","","gluten | egg | sesame | mustard",10,no,"meat | fastfood",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Roast Chicken Deluxe","Sandviç ve Burgerler","","gluten | egg | sesame | mustard",10,no,"chicken | fastfood",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Biftek Klasik","Sandviç ve Burgerler","","gluten | egg | sesame | mustard",10,unknown,"fastfood",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Tavukburger","Sandviç ve Burgerler","","gluten | egg | sesame | mustard",10,no,"chicken | fastfood",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Curly Fries (Orta)","Yan Ürünler ve Salatalar","","",14,unknown,"fastfood",bilgi_yok
+"Arby's (Liman AVM)","","Tırtıklı Patates (Orta)","Yan Ürünler ve Salatalar","","",14,likely,"fastfood | vegetarian",bilgi_yok
+"Arby's (Liman AVM)","","Cheese Sticks (4'lü)","Yan Ürünler ve Salatalar","","",14,unknown,"fastfood",bilgi_yok
+"Arby's (Liman AVM)","","Akdeniz Salata","Yan Ürünler ve Salatalar","","",14,likely,"fastfood | vegetarian",bilgi_yok
+"Arby's (Liman AVM)","","Roast Beef Salata","Yan Ürünler ve Salatalar","","",14,no,"meat | fastfood",bilgi_yok
+"Arby's (Liman AVM)","","Çikolatalı Sufle","Tatlılar","","milk",13,unknown,"fastfood | cafe",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Ayran (Büyük)","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Arby's (Liman AVM)","","Coca-Cola (33 cl)","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Green Cafe Bandırma","","Kaşarlı Tost","Tost ve Sandviçler","","gluten | milk",12,likely,"fastfood | cafe | vegetarian",urun_adi_cikarimi
+"Green Cafe Bandırma","","Karışık Tost","Tost ve Sandviçler","","gluten",13,likely,"fastfood | cafe | vegetarian",urun_adi_cikarimi
+"Green Cafe Bandırma","","Sucuklu Tost","Tost ve Sandviçler","","gluten",13,no,"meat | fastfood | cafe",urun_adi_cikarimi
+"Green Cafe Bandırma","","Tavuklu Sandviç","Tost ve Sandviçler","","gluten",13,no,"chicken | fastfood | cafe",urun_adi_cikarimi
+"Green Cafe Bandırma","","Ton Balıklı Sandviç","Tost ve Sandviçler","","gluten | fish",12,no,"fastfood | cafe",urun_adi_cikarimi
+"Green Cafe Bandırma","","Avokadolu Sandviç","Tost ve Sandviçler","","gluten",13,unknown,"fastfood | cafe",urun_adi_cikarimi
+"Green Cafe Bandırma","","Sezar Salata","Salatalar","","egg | fish",12,likely,"cafe | vegetarian",urun_adi_cikarimi
+"Green Cafe Bandırma","","Çay","Sıcak İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Green Cafe Bandırma","","Türk Kahvesi","Sıcak İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Green Cafe Bandırma","","Filtre Kahve","Sıcak İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Green Cafe Bandırma","","Latte","Sıcak İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Green Cafe Bandırma","","Ice Latte","Soğuk İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Green Cafe Bandırma","","Limonata","Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Green Cafe Bandırma","","Brownie","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Green Cafe Bandırma","","Cheesecake","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Klasik Kumpir","Kumpirler","","milk",13,unknown,"fastfood | turkish",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Bol Malzemeli Kumpir","Kumpirler","","milk",13,unknown,"fastfood | turkish",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Tavuklu Kumpir","Kumpirler","","milk",13,no,"chicken | fastfood | turkish",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Sucuklu Kumpir","Kumpirler","","milk",13,no,"meat | fastfood | turkish",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Vejetaryen Kumpir","Kumpirler","","milk",13,likely,"fastfood | turkish | vegetarian",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Mini Kumpir","Kumpirler","","milk",13,unknown,"fastfood | turkish",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Meyveli Waffle","Waffle","","gluten | milk | egg",11,unknown,"fastfood | cafe",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Çikolatalı Waffle","Waffle","","gluten | milk | egg",11,unknown,"fastfood | cafe",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Limonata","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Kumpir Box (Liman AVM)","","Ayran","İçecekler","","milk",13,unknown,"fastfood | cafe | turkish",urun_adi_cikarimi
+"Kumpir Box (Liman AVM)","","Kutu İçecek","İçecekler","","",14,unknown,"fastfood | cafe",bilgi_yok
+"Mantı Keyfi (Liman AVM)","","Kayseri Mantısı (porsiyon)","Mantılar","","gluten | milk",12,unknown,"turkish | homestyle",urun_adi_cikarimi
+"Mantı Keyfi (Liman AVM)","","Kayseri Mantısı (1,5 porsiyon)","Mantılar","","gluten | milk",12,unknown,"turkish | homestyle",urun_adi_cikarimi
+"Mantı Keyfi (Liman AVM)","","Kızarmış Mantı","Mantılar","","gluten | milk",12,unknown,"turkish | homestyle",urun_adi_cikarimi
+"Mantı Keyfi (Liman AVM)","","Tereyağlı Mantı","Mantılar","","gluten | milk",12,unknown,"turkish | homestyle",urun_adi_cikarimi
+"Mantı Keyfi (Liman AVM)","","Su Böreği","Börek ve Gözleme","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Mantı Keyfi (Liman AVM)","","Peynirli Gözleme","Börek ve Gözleme","","gluten | milk | egg",11,likely,"turkish | vegetarian",urun_adi_cikarimi
+"Mantı Keyfi (Liman AVM)","","Patatesli Gözleme","Börek ve Gözleme","","gluten | milk | egg",11,likely,"turkish | vegetarian",urun_adi_cikarimi
+"Mantı Keyfi (Liman AVM)","","Mercimek Çorbası","Çorbalar","","",14,likely,"soup | turkish | homestyle | vegetarian",bilgi_yok
+"Mantı Keyfi (Liman AVM)","","Yayla Çorbası","Çorbalar","","",14,likely,"soup | turkish | vegetarian",bilgi_yok
+"Mantı Keyfi (Liman AVM)","","Ayran","İçecekler","","milk",13,unknown,"cafe | turkish",urun_adi_cikarimi
+"Mantı Keyfi (Liman AVM)","","Türk Kahvesi","İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Mantı Keyfi (Liman AVM)","","Çay","İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Mantı Keyfi (Liman AVM)","","Sütlaç","Tatlılar","","milk",13,unknown,"cafe | turkish",urun_adi_cikarimi
+"Albatros (Albo) Cafe","","Serpme Kahvaltı (kişi başı)","Kahvaltı","","",14,unknown,"cafe",bilgi_yok
+"Albatros (Albo) Cafe","","Kahvaltı Tabağı","Kahvaltı","","",14,unknown,"cafe",bilgi_yok
+"Albatros (Albo) Cafe","","Menemen","Kahvaltı","","egg",13,likely,"cafe | turkish | vegetarian",urun_adi_cikarimi
+"Albatros (Albo) Cafe","","Sucuklu Yumurta","Kahvaltı","","egg",13,no,"meat | cafe",urun_adi_cikarimi
+"Albatros (Albo) Cafe","","Omlet","Kahvaltı","","egg",13,likely,"cafe | vegetarian",urun_adi_cikarimi
+"Albatros (Albo) Cafe","","Kaşarlı Tost","Tostlar","","gluten | milk",12,likely,"fastfood | cafe | vegetarian",urun_adi_cikarimi
+"Albatros (Albo) Cafe","","Avokadolu Tost","Tostlar","","gluten",13,likely,"fastfood | cafe | vegetarian",urun_adi_cikarimi
+"Albatros (Albo) Cafe","","Çay","Sıcak İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Albatros (Albo) Cafe","","Türk Kahvesi","Sıcak İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Albatros (Albo) Cafe","","Latte","Sıcak İçecekler","","milk",13,unknown,"cafe",urun_adi_cikarimi
+"Albatros (Albo) Cafe","","Americano","Sıcak İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Albatros (Albo) Cafe","","Limonata","Soğuk İçecekler","","",14,unknown,"cafe",bilgi_yok
+"Albatros (Albo) Cafe","","Waffle","Tatlılar","","gluten | milk | egg",11,unknown,"cafe",urun_adi_cikarimi
+"Albatros (Albo) Cafe","","San Sebastian","Tatlılar","","",14,unknown,"cafe",bilgi_yok
+"Mado (Liman AVM)","","Hızlı Kahvaltı","Kahvaltı","","",14,unknown,"cafe",bilgi_yok
+"Mado (Liman AVM)","","Menemen","Kahvaltı","","egg",13,likely,"cafe | turkish | vegetarian",urun_adi_cikarimi
+"Mado (Liman AVM)","","Ballı Sabah","Kahvaltı","","",14,unknown,"cafe",bilgi_yok
+"Mado (Liman AVM)","","Patatesli Gözleme","Börek ve Gözleme","","gluten | milk | egg",11,likely,"cafe | turkish | vegetarian",urun_adi_cikarimi
+"Mado (Liman AVM)","","Kıymalı Gözleme","Börek ve Gözleme","","gluten | milk | egg",11,no,"meat | cafe | turkish",urun_adi_cikarimi
+"Mado (Liman AVM)","","Maraş Peynirli Su Böreği (Porsiyon)","Börek ve Gözleme","","gluten | milk | egg",11,likely,"cafe",urun_adi_cikarimi
+"Mado (Liman AVM)","","Köy Tavuklu Pilav","Ana Yemekler","","",14,no,"chicken | cafe | turkish | homestyle",bilgi_yok
+"Mado (Liman AVM)","","Tavuk Şiş","Ana Yemekler","","",14,no,"chicken | cafe",bilgi_yok
+"Mado (Liman AVM)","","Izgara Kasap Köfte","Ana Yemekler","","gluten",13,no,"meat | cafe | turkish",urun_adi_cikarimi
+"Mado (Liman AVM)","","Mado Mantı","Makarna ve Mantı","","gluten | milk",12,unknown,"cafe | turkish | homestyle",urun_adi_cikarimi
+"Mado (Liman AVM)","","Dört Peynirli Ravioli","Makarna ve Mantı","","gluten | milk",12,likely,"cafe | world | vegetarian",urun_adi_cikarimi
+"Mado (Liman AVM)","","Mado Cevizli Ev Baklavası","Tatlı ve Dondurma","","gluten | milk | treenuts",11,unknown,"cafe | turkish",urun_adi_cikarimi
+"Mado (Liman AVM)","","Mado Fıstıklı Dövme Dondurma (120 g)","Tatlı ve Dondurma","","milk | treenuts",12,unknown,"cafe",urun_adi_cikarimi
+"Mado (Liman AVM)","","Ayran (30 cl)","İçecekler","","milk",13,unknown,"cafe | turkish",urun_adi_cikarimi
+"Mado (Liman AVM)","","Coca-Cola (33 cl)","İçecekler","","",14,unknown,"cafe",bilgi_yok

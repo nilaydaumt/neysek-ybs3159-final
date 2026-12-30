@@ -1,0 +1,256 @@
+/* ════════════════════════════════════════════════════════════════════════════
+ * M31 — Yemek Asistanı maskotu ve sohbet düzeni
+ * Yalnız .mascot ve .assistant içindeki öğelere uygulanır.
+ * Animasyonlar: yalnız transform/opacity; ekran dışında (.is-paused) ve "hareketi azalt" tercihinde durur.
+ * ════════════════════════════════════════════════════════════════════════════ */
+.mascot {
+  flex: none;
+  display: block;
+  line-height: 0;
+  filter: drop-shadow(0 10px 14px rgba(2, 30, 20, .35));
+  transition: width .28s cubic-bezier(.2, .7, .2, 1), height .28s cubic-bezier(.2, .7, .2, 1);
+}
+.mascot svg {
+  overflow: visible;
+}
+.mascot .mc-all,
+.mascot .mc-hat,
+.mascot .mc-arm,
+.mascot .mc-eye,
+.mascot .mc-brow,
+.mascot .mc-clip,
+.mascot .mc-leaf,
+.mascot .mc-fx {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+}
+/* Kol, omuz noktası (viewBox 158,156) çevresinde döner: -100° ≈ el çenede; yukarı kaldırma öteleme ile */
+.mascot .mc-arm {
+  transform-box: view-box;
+  transform-origin: 158px 156px;
+}
+.mascot .mc-all {
+  transform-origin: 50% 100%;
+}
+.mascot .mc-brow,
+.mascot .mc-arm,
+.mascot .mc-hat,
+.mascot .mc-mouth,
+.mascot .mc-eyes-smile,
+.mascot .mc-eye,
+.mascot .mc-fx,
+.mascot .mc-thumb {
+  transition: transform .28s cubic-bezier(.2, .7, .2, 1), opacity .2s;
+}
+/* Varsayılan görünürlük */
+.mascot .mc-mouth,
+.mascot .mc-eyes-smile,
+.mascot .mc-fx,
+.mascot .mc-thumb {
+  opacity: 0;
+}
+.mascot .mc-mouth--smile {
+  opacity: 1;
+}
+
+/* ── Durumlar ── */
+.mascot[data-state="wave"] .mc-mouth--smile,
+.mascot[data-state="idle"] .mc-mouth--smile {
+  opacity: 1;
+}
+.mascot[data-state="wave"] .mc-mouth--smile { opacity: 0; }
+.mascot[data-state="wave"] .mc-mouth--open { opacity: 1; }
+.mascot[data-state="wave"] .mc-arm { transform: translate(6px, -22px); }
+
+.mascot[data-state="curious"] .mc-mouth--smile { opacity: 0; }
+.mascot[data-state="curious"] .mc-mouth--o { opacity: 1; }
+.mascot[data-state="curious"] .mc-brow--l { transform: translateY(-5px) rotate(-6deg); }
+.mascot[data-state="curious"] .mc-brow--r { transform: translateY(-7px) rotate(8deg); }
+.mascot[data-state="curious"] .mc-eye { transform: scale(1.08); }
+.mascot[data-state="curious"] .mc-all { transform: rotate(3deg); }
+
+.mascot[data-state="think"] .mc-mouth--smile { opacity: 0; }
+.mascot[data-state="think"] .mc-mouth--side { opacity: 1; }
+.mascot[data-state="think"] .mc-brow--l { transform: translateY(-4px); }
+.mascot[data-state="think"] .mc-brow--r { transform: translateY(2px) rotate(-8deg); }
+.mascot[data-state="think"] .mc-eye { transform: translate(3px, -4px); }
+.mascot[data-state="think"] .mc-arm { transform: rotate(-100deg); }
+.mascot[data-state="think"] .mc-fx--dots { opacity: 1; }
+
+.mascot[data-state="happy"] .mc-eye,
+.mascot[data-state="confirm"] .mc-eye { opacity: 0; }
+.mascot[data-state="happy"] .mc-eyes-smile,
+.mascot[data-state="confirm"] .mc-eyes-smile { opacity: 1; }
+.mascot[data-state="happy"] .mc-mouth--smile,
+.mascot[data-state="confirm"] .mc-mouth--smile { opacity: 0; }
+.mascot[data-state="happy"] .mc-mouth--open,
+.mascot[data-state="confirm"] .mc-mouth--open { opacity: 1; }
+.mascot[data-state="happy"] .mc-fx--spark { opacity: 1; }
+.mascot[data-state="happy"] .mc-arm { transform: translate(8px, -26px); }
+
+.mascot[data-state="confirm"] .mc-arm { transform: translate(8px, -24px); }
+.mascot[data-state="confirm"] .mc-thumb { opacity: 1; }
+.mascot[data-state="confirm"] .mc-fx--check { opacity: 1; }
+
+.mascot[data-state="thoughtful"] .mc-mouth--smile { opacity: 0; }
+.mascot[data-state="thoughtful"] .mc-mouth--flat { opacity: 1; }
+.mascot[data-state="thoughtful"] .mc-brow--l { transform: rotate(10deg) translateY(-2px); }
+.mascot[data-state="thoughtful"] .mc-brow--r { transform: rotate(-10deg) translateY(-2px); }
+.mascot[data-state="thoughtful"] .mc-eye { transform: translateY(3px) scaleY(.9); }
+.mascot[data-state="thoughtful"] .mc-arm { transform: rotate(-100deg); }
+
+.mascot[data-state="careful"] .mc-mouth--smile { opacity: 0; }
+.mascot[data-state="careful"] .mc-mouth--flat { opacity: 1; }
+.mascot[data-state="careful"] .mc-brow--l { transform: translateY(-4px) rotate(-4deg); }
+.mascot[data-state="careful"] .mc-brow--r { transform: translateY(-4px) rotate(4deg); }
+.mascot[data-state="careful"] .mc-arm { transform: translate(6px, -20px); }
+.mascot[data-state="careful"] .mc-fx--warn { opacity: 1; }
+
+.mascot[data-state="error"] .mc-mouth--smile { opacity: 0; }
+.mascot[data-state="error"] .mc-mouth--flat { opacity: 1; }
+.mascot[data-state="error"] .mc-brow--l { transform: rotate(8deg); }
+.mascot[data-state="error"] .mc-brow--r { transform: rotate(-8deg); }
+.mascot[data-state="error"] .mc-eye { transform: scaleY(.82); }
+.mascot[data-state="error"] .mc-fx--offline { opacity: 1; }
+.mascot[data-state="error"] .mc-hat { transform: rotate(-5deg); }
+
+/* ── Hareket ── */
+@keyframes mcBlink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(.08); }
+}
+@keyframes mcSway {
+  0%, 100% { transform: rotate(-1.2deg); }
+  50% { transform: rotate(1.2deg); }
+}
+@keyframes mcWave {
+  0%, 100% { transform: translate(6px, -22px) rotate(-8deg); }
+  50% { transform: translate(6px, -22px) rotate(14deg); }
+}
+@keyframes mcBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes mcDot {
+  0%, 100% { opacity: .25; transform: scale(.8); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+@keyframes mcPop {
+  0% { transform: scale(.4); opacity: 0; }
+  70% { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes mcHop {
+  0%, 100% { transform: translateY(0); }
+  35% { transform: translateY(-9px); }
+  60% { transform: translateY(0); }
+  80% { transform: translateY(-3px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mascot[data-state="idle"] .mc-eye,
+  .mascot[data-state="wave"] .mc-eye,
+  .mascot[data-state="careful"] .mc-eye {
+    animation: mcBlink 4.6s ease-in-out infinite;
+  }
+  .mascot[data-state="idle"] .mc-all,
+  .mascot[data-state="curious"] .mc-all {
+    animation: mcSway 5s ease-in-out infinite;
+  }
+  .mascot[data-state="wave"] .mc-arm {
+    animation: mcWave .7s ease-in-out 3;
+  }
+  .mascot[data-state="think"] .mc-all {
+    animation: mcBob 1.8s ease-in-out infinite;
+  }
+  .mascot[data-state="think"] .mc-dot {
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+    animation: mcDot 1.2s ease-in-out infinite;
+  }
+  .mascot[data-state="think"] .mc-dot--2 { animation-delay: .2s; }
+  .mascot[data-state="think"] .mc-dot--3 { animation-delay: .4s; }
+  .mascot[data-state="happy"] .mc-all,
+  .mascot[data-state="confirm"] .mc-all {
+    animation: mcHop .7s cubic-bezier(.2, .7, .2, 1) 1;
+  }
+  .mascot[data-state="confirm"] .mc-fx--check,
+  .mascot[data-state="careful"] .mc-fx--warn,
+  .mascot[data-state="happy"] .mc-fx--spark {
+    animation: mcPop .36s cubic-bezier(.2, .7, .2, 1) both;
+  }
+  .mascot.is-paused *,
+  .mascot.is-paused {
+    animation-play-state: paused !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mascot *,
+  .mascot {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ── Karşılama kartı: maskot + konuşma ── */
+.assistant .as-intro--mascot {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px 14px 12px;
+  overflow: hidden;
+  transition: padding .28s cubic-bezier(.2, .7, .2, 1), gap .28s;
+}
+.assistant .as-intro--mascot .as-intro__say {
+  min-width: 0;
+  flex: 1;
+}
+.assistant .as-intro--mascot h2 {
+  position: relative;
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 9px 14px;
+  border-radius: 16px 16px 16px 4px;
+  background: #FBF4E4;
+  color: #0B4236;
+  font-size: clamp(16px, 4.6vw, 19px);
+  line-height: 1.2;
+  font-style: italic;
+  box-shadow: 0 6px 14px -8px rgba(2, 30, 20, .6);
+}
+.assistant .as-intro--mascot p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+/* Sohbet başlayınca: tek satırlık küçük şerit */
+.assistant .as-intro--mini {
+  gap: 10px;
+  padding: 6px 14px 6px 8px;
+  border-radius: 18px;
+}
+.assistant .as-intro--mini p {
+  display: none;
+}
+.assistant .as-intro--mini h2 {
+  margin: 0;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  color: #F4F1E8;
+  font-size: 15px;
+  font-style: normal;
+}
+@media (max-width: 350px) {
+  .assistant .as-intro--mascot:not(.as-intro--mini) .mascot {
+    width: 86px !important;
+    height: 96px !important;
+  }
+}
+/* Kullanıcı ve asistan mesajları net ayrışsın */
+.assistant .bubble--user {
+  margin-left: auto;
+  border-bottom-right-radius: 6px;
+}
+.assistant .bubble--bot {
+  border-top-left-radius: 6px;
+}

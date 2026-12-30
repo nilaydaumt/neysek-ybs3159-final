@@ -1,0 +1,433 @@
+/* ════════════════════════════════════════════════════════════════════════════
+ * NEYSEK — Premium krem tema (Ana Sayfa · Keşfet · Planım · Yemek Asistanı · Profil)
+ *
+ * theme.css'ten sonra, onboarding.css'ten önce yüklenir. Kapsam:
+ *   .krem-bg            → App'in beş ana ekranda içeriğin arkasına koyduğu süs katmanı
+ *   .krem-bg ~ * …      → yalnız o beş ekranın içeriği (kart, düğme ve yüzey dokunuşları)
+ *   .hm-hero            → ana sayfa afişi
+ *   .bottom-nav         → alt gezinme (ölçüleri değişmez; yalnız yüzey)
+ * Koyu yeşil açılış/kayıt/onboarding ekranları (.wl, .ob) bu dosyadan ETKİLENMEZ.
+ * Veri, hesap, arama/filtre, asistan kuralları ve gezinme aynıdır; yalnız görünüm değişir.
+ * ════════════════════════════════════════════════════════════════════════════ */
+
+/* ───────── Süs katmanı ───────── */
+.krem-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(70% 22% at 100% 0%, rgba(246, 205, 150, .30), rgba(246, 205, 150, 0) 70%),
+    radial-gradient(80% 26% at 0% 100%, rgba(246, 205, 150, .24), rgba(246, 205, 150, 0) 72%),
+    linear-gradient(180deg, #FCF7EC 0%, #F7F4EC 34%, #F6EEDD 100%);
+}
+.app-main:has(> .krem-bg) {
+  position: relative;
+}
+.krem-bg ~ * {
+  position: relative;
+  z-index: 1;
+}
+.krem-waves {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 200px;
+}
+.krem-waves--top {
+  top: 0;
+}
+.krem-waves--bottom {
+  bottom: 0;
+  height: 170px;
+  transform: rotate(180deg);
+  opacity: .9;
+}
+.krem-leaf,
+.krem-tomato {
+  position: absolute;
+  display: block;
+  filter: drop-shadow(0 8px 10px rgba(110, 78, 28, .22));
+}
+/* Varsayılan yerleşim (ekran türüne göre aşağıda uyarlanır): üst sağ + alt sol */
+.krem-leaf--a {
+  top: calc(var(--safe-t) + 6px);
+  right: 22%;
+  width: 46px;
+  height: 46px;
+  transform: rotate(-28deg);
+}
+.krem-leaf--b {
+  left: -12px;
+  bottom: 118px;
+  width: 52px;
+  height: 52px;
+  transform: rotate(-140deg);
+}
+.krem-leaf--c {
+  right: -10px;
+  top: 46%;
+  width: 44px;
+  height: 44px;
+  transform: rotate(34deg);
+}
+.krem-tomato--a {
+  right: 8px;
+  bottom: 150px;
+  width: 54px;
+  height: 54px;
+}
+.krem-tomato--b {
+  right: 44px;
+  bottom: 112px;
+  width: 44px;
+  height: 44px;
+  transform: rotate(-14deg);
+}
+/* Ana Sayfa: selamlamanın sağında zarif yaprak */
+.krem-bg--home .krem-leaf--a {
+  top: calc(var(--safe-t) + 96px);
+  right: 6px;
+  width: 50px;
+  height: 50px;
+  transform: rotate(-8deg);
+}
+/* Keşfet: üstte yaprak, sayfa sonunda domates + fesleğen */
+.krem-bg--discover .krem-leaf--a {
+  right: 34%;
+  top: calc(var(--safe-t) - 8px);
+}
+.krem-bg--discover .krem-leaf--b {
+  left: auto;
+  right: 76px;
+  bottom: 138px;
+  transform: rotate(160deg);
+}
+/* Planım: sade — yalnız iki küçük yaprak */
+.krem-bg--plan .krem-leaf--a {
+  right: 20%;
+  top: calc(var(--safe-t) + 2px);
+  width: 40px;
+  height: 40px;
+}
+.krem-bg--plan .krem-leaf--b {
+  width: 42px;
+  height: 42px;
+  opacity: .85;
+}
+/* Yemek Asistanı: sohbetin boş alanında domates + yaprak kompozisyonu */
+.krem-bg--assistant .krem-leaf--a {
+  right: 76px;
+  top: calc(var(--safe-t) + 26px);
+}
+.krem-bg--assistant .krem-leaf--b {
+  left: auto;
+  right: 92px;
+  bottom: 232px;
+  transform: rotate(150deg);
+}
+.krem-bg--assistant .krem-tomato--a {
+  bottom: 236px;
+  right: 6px;
+  width: 60px;
+  height: 60px;
+}
+.krem-bg--assistant .krem-tomato--b {
+  bottom: 196px;
+  right: 46px;
+}
+.krem-bg--assistant .krem-waves--bottom {
+  bottom: 150px;
+  opacity: .7;
+}
+/* Profil */
+.krem-bg--profile .krem-leaf--a {
+  right: 16%;
+  top: calc(var(--safe-t) + 4px);
+}
+
+/* ───────── Krem içerik kartları, zarif kenarlık, doğal gölge ───────── */
+.krem-bg ~ * .card,
+.krem-bg ~ * .list-card,
+.krem-bg ~ * .settings,
+.krem-bg ~ * .rcard,
+.krem-bg ~ * .rcard-compact,
+.krem-bg ~ * .dcard,
+.krem-bg ~ * .pl-meal,
+.krem-bg ~ * .pl-empty-note,
+.krem-bg ~ * .hm-next__card,
+.krem-bg ~ * .hm-venue,
+.krem-bg ~ * .hm-assist,
+.krem-bg ~ * .hm-info,
+.krem-bg ~ * .sugg {
+  background-color: #FFFCF6;
+  box-shadow: inset 0 0 0 1px rgba(176, 138, 78, .16), 0 14px 26px -16px rgba(120, 84, 30, .34), 0 2px 4px rgba(120, 84, 30, .05);
+}
+.krem-bg ~ * .hm-search,
+.krem-bg ~ * .search,
+.krem-bg ~ * .composer__bar {
+  background-color: #FFFDF8;
+  box-shadow: inset 0 0 0 1px rgba(176, 138, 78, .18), 0 10px 22px -14px rgba(120, 84, 30, .32);
+}
+.krem-bg ~ * .hm-kind:not(.is-on),
+.krem-bg ~ * .dx-chip:not([aria-pressed="true"]):not(.is-on),
+.krem-bg ~ * .prompt-chip,
+.krem-bg ~ * .hm-loc {
+  background-color: #FFFCF6;
+  box-shadow: inset 0 0 0 1px rgba(176, 138, 78, .18), 0 8px 16px -10px rgba(120, 84, 30, .30);
+}
+.krem-bg ~ * .dx-tabs,
+.krem-bg ~ * .segmented {
+  background-color: #F3E9D6;
+  box-shadow: inset 0 0 0 1px rgba(176, 138, 78, .14);
+}
+.krem-bg ~ * .bubble:not(.bubble--user):not(.user):not(.me) {
+  background-color: #FFFCF6;
+  box-shadow: inset 0 0 0 1px rgba(176, 138, 78, .16), 0 12px 22px -16px rgba(120, 84, 30, .32);
+}
+/* Koyu yeşil geçişli özet kartları: derinlik + ince ışık çizgisi */
+.krem-bg ~ * .hm-budget,
+.krem-bg ~ * .pl-budget,
+.krem-bg ~ * .as-intro,
+.krem-bg ~ * .profile-head--v2 {
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(126, 215, 169, .18), rgba(126, 215, 169, 0) 55%),
+    linear-gradient(160deg, #24685A 0%, #17584A 40%, #0B4236 100%);
+  box-shadow: inset 0 0 0 1px rgba(190, 236, 214, .16), inset 0 1px 0 rgba(255, 255, 255, .14), 0 18px 30px -16px rgba(11, 66, 54, .55);
+}
+/* Premium turuncu eylem düğmeleri */
+.krem-bg ~ * .btn-orange,
+.krem-bg ~ * .hm-btn--orange,
+.krem-bg ~ * .pl-addmeal {
+  background: linear-gradient(180deg, #F8B659 0%, #EE9A3A 50%, #E38A29 100%);
+  color: #2B1702;
+  box-shadow: inset 0 1.5px 0 rgba(255, 240, 205, .6), inset 0 0 0 1px rgba(255, 214, 150, .4), 0 12px 22px -10px rgba(233, 140, 40, .6);
+}
+.krem-bg ~ * .btn,
+.krem-bg ~ * .hm-btn,
+.krem-bg ~ * .pl-addmeal,
+.krem-bg ~ * .hm-kind,
+.krem-bg ~ * .dx-chip,
+.krem-bg ~ * .rcard,
+.krem-bg ~ * .dcard {
+  transition: transform .14s cubic-bezier(.2, .7, .2, 1), box-shadow .2s, background-color .2s, color .2s;
+}
+.krem-bg ~ * .btn:active,
+.krem-bg ~ * .hm-btn:active,
+.krem-bg ~ * .pl-addmeal:active {
+  transform: scale(.975);
+}
+.krem-bg ~ * .rcard:active,
+.krem-bg ~ * .dcard:active {
+  transform: scale(.988);
+}
+
+/* ───────── Ana sayfa afişi: "Bugün ne yesek?" ─────────
+ * Aynı kompozisyon ve aynı (orijinal) görsel; daha yüksek, katmanlı ve derin: sıcak ışık halesi,
+ * yaprak vurguları, daha büyük başlık. Afişin işlevi değişmedi (tıklanabilir bir öğe eklenmedi). */
+.hm-hero {
+  aspect-ratio: 698 / 372;
+  filter: drop-shadow(0 18px 26px rgba(11, 66, 54, .34));
+}
+.hm-hero__bg {
+  background:
+    radial-gradient(60% 90% at 78% 58%, rgba(245, 154, 35, .30), rgba(245, 154, 35, 0) 62%),
+    radial-gradient(95% 130% at 3% 20%, #1F7257 0%, #0F5B40 26%, #05482F 56%, #033B27 100%);
+}
+.hm-hero__glow {
+  position: absolute;
+  left: 44%;
+  top: 8%;
+  width: 62%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 214, 140, .28), rgba(255, 214, 140, 0));
+}
+.hm-hero__img {
+  left: 47%;
+  top: 3%;
+  width: 55.5%;
+  filter: drop-shadow(0 2.4cqw 3cqw rgba(2, 30, 20, .45));
+}
+.hm-hero__leaf {
+  position: absolute;
+  display: block;
+  filter: drop-shadow(0 1.2cqw 1.6cqw rgba(2, 30, 20, .4));
+}
+.hm-hero__leaf--a {
+  left: 40%;
+  top: 5%;
+  width: 8cqw;
+  height: 9cqw;
+  transform: rotate(-24deg);
+}
+.hm-hero__leaf--b {
+  left: 2.5%;
+  bottom: 5%;
+  width: 8cqw;
+  height: 8cqw;
+  transform: rotate(-150deg);
+  opacity: .9;
+}
+.hm-hero__title {
+  top: 30%;
+}
+.hm-hero__today {
+  font-size: clamp(23px, 7.2vw, 32px);
+  font-size: 8cqw;
+}
+.hm-hero__word {
+  font-size: clamp(32px, 9.8vw, 44px);
+  font-size: 10.9cqw;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hm-hero__leaf--a,
+  .krem-bg--assistant .krem-tomato--a {
+    animation: kremFloat 6s ease-in-out infinite;
+  }
+}
+@keyframes kremFloat {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -3px; }
+}
+
+/* ───────── Alt gezinme (ölçü ve konum aynı; yalnız yüzey) ───────── */
+.bottom-nav {
+  background: linear-gradient(180deg, rgba(255, 253, 248, .97), rgba(252, 246, 234, .98));
+  border-top: 1px solid rgba(176, 138, 78, .18);
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -10px 26px -12px rgba(120, 84, 30, .30);
+}
+.bottom-nav__item.is-active .bottom-nav__icon {
+  background: #DDEDE4;
+  box-shadow: inset 0 0 0 1px rgba(36, 104, 90, .14);
+}
+.bottom-nav__item.is-active .bottom-nav__label {
+  font-weight: 700;
+}
+.bottom-nav__item:nth-child(4).is-active .bottom-nav__icon {
+  background: #FBE8CE;
+  box-shadow: inset 0 0 0 1px rgba(233, 154, 69, .28);
+}
+
+/* Dar ekran: süsler küçülür */
+@media (max-width: 350px) {
+  .krem-leaf--a {
+    width: 38px;
+    height: 38px;
+  }
+  .krem-bg--home .krem-leaf--a {
+    width: 40px;
+    height: 40px;
+    top: calc(var(--safe-t) + 92px);
+  }
+  .krem-tomato--a {
+    width: 44px;
+    height: 44px;
+  }
+  .krem-tomato--b {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* Asistan: ekran kökü artık konumlu olduğundan, sohbet kutusundaki mutlak konumlu yardımcı öğeler (ör. .sr-only)
+   kaydırma kutusunun İÇİNDE kalsın; aksi hâlde sayfada ikinci bir kaydırma oluşur (assistant.spec "çift kaydırma"). */
+.krem-bg ~ .assistant .assistant__scroll {
+  position: relative;
+}
+
+/* ───────── Afiş ince ayarı (15.12.2026 · 2): yazı ile görsel ayrışsın ─────────
+ * Kart yatayda 16px genişledi (iki yana 8'er px), yazı bloğu biraz sola, kâse biraz sağa alındı;
+ * başlık hâlâ ilk hâlinden büyük (9.9 → 10.3cqw). Alt çizgi başlığa bağlı olduğundan onunla birlikte hizalanır. */
+.hm-hero {
+  margin-left: -8px;
+  margin-right: -8px;
+}
+.hm-hero__title {
+  left: 4.6%;
+}
+.hm-hero__today {
+  font-size: clamp(22px, 6.9vw, 31px);
+  font-size: 7.6cqw;
+}
+.hm-hero__word {
+  font-size: clamp(30px, 9.3vw, 42px);
+  font-size: 10.3cqw;
+}
+.hm-hero__img {
+  left: 51.5%;
+  top: 4%;
+  width: 53%;
+}
+.hm-hero__glow {
+  left: 48%;
+}
+.hm-hero__leaf--a {
+  left: 44%;
+}
+
+/* M31: asistanda üst sağdaki yaprak "Yeni sohbet" düğmesinin arkasına denk geliyordu; okunurluk için kaldırıldı */
+.krem-bg--assistant .krem-leaf--a {
+  display: none;
+}
+
+/* ───────── Afiş son revizyonu (15.12.2026 · 3) ─────────
+ * 1) Görselin alt kenarı kartın içinde yarım kalıyordu (kart, görselden daha yüksekti). Kart oranı görsele göre
+ *    ayarlandı ve görsel alttan kartın dışına hafifçe taşacak biçimde yerleştirildi: alt kenarı artık kartın
+ *    kendi kavisli kenarı keser, örtü ve kâse "oturmuş" görünür.
+ * 2) Başlık büyütüldü ("ne yesek?" 10.3 → 11cqw, "Bugün" 7.6 → 8.3cqw); alt çizgi başlığa bağlı olduğundan onunla birlikte ölçeklenir. */
+.hm-hero {
+  aspect-ratio: 698 / 322;
+}
+.hm-hero__img {
+  left: 51.5%;
+  top: 1.5%;
+  width: 54.5%;
+}
+.hm-hero__glow {
+  left: 50%;
+  top: 4%;
+  width: 58%;
+}
+.hm-hero__title {
+  left: 4.4%;
+  top: 26%;
+}
+.hm-hero__today {
+  font-size: clamp(23px, 7.4vw, 33px);
+  font-size: 8.3cqw;
+}
+.hm-hero__word {
+  margin-top: .4cqw;
+  font-size: clamp(32px, 10vw, 45px);
+  font-size: 11cqw;
+  letter-spacing: -.04em;
+}
+.hm-hero__leaf--a {
+  left: 45%;
+  top: 4%;
+  width: 7cqw;
+  height: 7cqw;
+}
+
+/* Afiş başlığı hafif küçültüldü (15.12.2026 · 4): yazı, kâse ve kart kenarları arasındaki boşluklar dengeli */
+.hm-hero__title {
+  left: 5%;
+  top: 28%;
+}
+.hm-hero__today {
+  font-size: clamp(22px, 6.9vw, 31px);
+  font-size: 7.7cqw;
+}
+.hm-hero__word {
+  font-size: clamp(30px, 9.4vw, 42px);
+  font-size: 10.3cqw;
+  letter-spacing: -.035em;
+}
+
+/* Afiş başlığı bir tık aşağı (15.12.2026 · 5): yazı bloğu kâseyle aynı hizada, kartın dikey ortasında */
+.hm-hero__title {
+  top: 33%;
+}

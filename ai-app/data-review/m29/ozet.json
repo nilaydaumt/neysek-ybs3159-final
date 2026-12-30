@@ -1,0 +1,100 @@
+{
+  "tarih": "2026-12-15",
+  "isletme": 20,
+  "analizEdilen": 530,
+  "dogrulanmisIcerik": 0,
+  "olasiAlerjen": 277,
+  "bilgiYok": 253,
+  "alerjenBasina": {
+    "gluten": 149,
+    "milk": 194,
+    "sulphites": 1,
+    "egg": 70,
+    "sesame": 25,
+    "mustard": 24,
+    "treenuts": 12,
+    "fish": 2
+  },
+  "isletmeBasina": {
+    "Baydöner (Liman AVM)": {
+      "n": 13,
+      "possible": 6
+    },
+    "Burger King (Liman AVM)": {
+      "n": 20,
+      "possible": 14
+    },
+    "Bursa Kebap Evi (Liman AVM)": {
+      "n": 14,
+      "possible": 9
+    },
+    "Komagene (Haydar Çavuş)": {
+      "n": 8,
+      "possible": 6
+    },
+    "Kurtuluş Pide & Lahmacun & Kebap": {
+      "n": 15,
+      "possible": 9
+    },
+    "Neya Street Food": {
+      "n": 14,
+      "possible": 13
+    },
+    "Pasaport Pizza (Liman AVM)": {
+      "n": 19,
+      "possible": 12
+    },
+    "Popeyes (Liman AVM)": {
+      "n": 14,
+      "possible": 7
+    },
+    "Snack & Rice Food's": {
+      "n": 14,
+      "possible": 10
+    },
+    "Tatlıses Çiğ Köfte (Liman AVM)": {
+      "n": 11,
+      "possible": 8
+    },
+    "Tavada Tavuk (Liman AVM)": {
+      "n": 12,
+      "possible": 3
+    },
+    "Terra Pizza (Liman AVM)": {
+      "n": 16,
+      "possible": 12
+    },
+    "Callia Coffee": {
+      "n": 151,
+      "possible": 64
+    },
+    "Palas Kahve": {
+      "n": 124,
+      "possible": 49
+    },
+    "Arby's (Liman AVM)": {
+      "n": 17,
+      "possible": 9
+    },
+    "Green Cafe Bandırma": {
+      "n": 15,
+      "possible": 11
+    },
+    "Kumpir Box (Liman AVM)": {
+      "n": 11,
+      "possible": 9
+    },
+    "Mantı Keyfi (Liman AVM)": {
+      "n": 13,
+      "possible": 9
+    },
+    "Albatros (Albo) Cafe": {
+      "n": 14,
+      "possible": 7
+    },
+    "Mado (Liman AVM)": {
+      "n": 15,
+      "possible": 10
+    }
+  }
+}

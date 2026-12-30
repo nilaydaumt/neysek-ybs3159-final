@@ -1,0 +1,1205 @@
+{
+ "guncellenen": [
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Whopper® Menü",
+   "eski": 445,
+   "yeni": 465,
+   "tur": "delivery",
+   "kaynaktakiAd": "Whopper® Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Big King® Menü",
+   "eski": 435,
+   "yeni": 460,
+   "tur": "delivery",
+   "kaynaktakiAd": "Big King® Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Double Whopper® Menü",
+   "eski": 625,
+   "yeni": 655,
+   "tur": "delivery",
+   "kaynaktakiAd": "Double Whopper® Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "King Beef Burger Menü",
+   "eski": 600,
+   "yeni": 625,
+   "tur": "delivery",
+   "kaynaktakiAd": "King Beef Burger Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Chicken Royale® Menü",
+   "eski": 335,
+   "yeni": 345,
+   "tur": "delivery",
+   "kaynaktakiAd": "Chicken Royale® Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "King Chicken® Menü",
+   "eski": 330,
+   "yeni": 360,
+   "tur": "delivery",
+   "kaynaktakiAd": "King Chicken® Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Chicken Big King® Menü",
+   "eski": 345,
+   "yeni": 360,
+   "tur": "delivery",
+   "kaynaktakiAd": "Chicken Big King® Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Kids Hamburger Menü",
+   "eski": 320,
+   "yeni": 330,
+   "tur": "delivery",
+   "kaynaktakiAd": "Kids Hamburger Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Whopper®",
+   "eski": 405,
+   "yeni": 425,
+   "tur": "delivery",
+   "kaynaktakiAd": "Whopper®",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Big King®",
+   "eski": 395,
+   "yeni": 420,
+   "tur": "delivery",
+   "kaynaktakiAd": "Big King®",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Köfteburger®",
+   "eski": 290,
+   "yeni": 300,
+   "tur": "delivery",
+   "kaynaktakiAd": "Köfteburger®",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "King Chicken®",
+   "eski": 285,
+   "yeni": 320,
+   "tur": "delivery",
+   "kaynaktakiAd": "King Chicken®",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "BK King Nuggets® 6'lı",
+   "eski": 125,
+   "yeni": 140,
+   "tur": "delivery",
+   "kaynaktakiAd": "BK King Nuggets® 6'lı",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "BK King Nuggets® 9'lu",
+   "eski": 140,
+   "yeni": 160,
+   "tur": "delivery",
+   "kaynaktakiAd": "BK King Nuggets® 9'lu",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Çıtır Peynir 6'lı",
+   "eski": 120,
+   "yeni": 120,
+   "tur": "delivery",
+   "kaynaktakiAd": "Çıtır Peynir 6'lı",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Patates Kızartması (Orta)",
+   "eski": 140,
+   "yeni": 80,
+   "tur": "delivery",
+   "kaynaktakiAd": "Patates Kızartması (Orta)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Su 50 cl",
+   "eski": 30,
+   "yeni": 30,
+   "tur": "delivery",
+   "kaynaktakiAd": "Su 50 cl",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Coca-Cola 1 L",
+   "eski": 75,
+   "yeni": 80,
+   "tur": "delivery",
+   "kaynaktakiAd": "Coca-Cola 1 L",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Cool Lime",
+   "eski": 60,
+   "yeni": 60,
+   "tur": "delivery",
+   "kaynaktakiAd": "Cool Lime",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-burger-king",
+   "urun": "Milkshake (Orta)",
+   "eski": 80,
+   "yeni": 80,
+   "tur": "delivery",
+   "kaynaktakiAd": "Milkshake (Orta)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Beef'n Cheddar Menü",
+   "eski": 350,
+   "yeni": 480,
+   "tur": "delivery",
+   "kaynaktakiAd": "Beef'n Cheddar Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Roast Beef Deluxe Menü",
+   "eski": 340,
+   "yeni": 470,
+   "tur": "delivery",
+   "kaynaktakiAd": "Roast Beef Deluxe Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Kids Roast Chicken Menü",
+   "eski": 260,
+   "yeni": 295,
+   "tur": "delivery",
+   "kaynaktakiAd": "Kids Roast Chicken Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Beef'n Cheddar",
+   "eski": 280,
+   "yeni": 440,
+   "tur": "delivery",
+   "kaynaktakiAd": "Beef'n Cheddar",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Beef'n Cheddar XL",
+   "eski": 380,
+   "yeni": 560,
+   "tur": "delivery",
+   "kaynaktakiAd": "Beef'n Cheddar XL",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Roast Beef Deluxe",
+   "eski": 270,
+   "yeni": 430,
+   "tur": "delivery",
+   "kaynaktakiAd": "Roast Beef Deluxe",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Roast Chicken Deluxe",
+   "eski": 270,
+   "yeni": 355,
+   "tur": "delivery",
+   "kaynaktakiAd": "Roast Chicken Deluxe",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Biftek Klasik",
+   "eski": 320,
+   "yeni": 510,
+   "tur": "delivery",
+   "kaynaktakiAd": "Biftek Klasik Sandviç",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Tavukburger",
+   "eski": 195,
+   "yeni": 270,
+   "tur": "delivery",
+   "kaynaktakiAd": "Tavukburger",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Curly Fries (Orta)",
+   "eski": 90,
+   "yeni": 100,
+   "tur": "delivery",
+   "kaynaktakiAd": "Curly Fries (Orta)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Tırtıklı Patates (Orta)",
+   "eski": 60,
+   "yeni": 70,
+   "tur": "delivery",
+   "kaynaktakiAd": "Tırtıklı Patates (Orta)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Cheese Sticks (4'lü)",
+   "eski": 90,
+   "yeni": 110,
+   "tur": "delivery",
+   "kaynaktakiAd": "Cheese Sticks (4'lü)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Roast Beef Salata",
+   "eski": 125,
+   "yeni": 195,
+   "tur": "delivery",
+   "kaynaktakiAd": "Roast Beef Salata",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Çikolatalı Sufle",
+   "eski": 95,
+   "yeni": 80,
+   "tur": "delivery",
+   "kaynaktakiAd": "Çikolatalı Sufle",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Ayran (Büyük)",
+   "eski": 60,
+   "yeni": 50,
+   "tur": "delivery",
+   "kaynaktakiAd": "Ayran (30 cl)",
+   "eslesme": "incelendi-kabul"
+  },
+  {
+   "isletme": "bnd-liman-avm-arbys",
+   "urun": "Coca-Cola (33 cl)",
+   "eski": 65,
+   "yeni": 65,
+   "tur": "delivery",
+   "kaynaktakiAd": "Coca-Cola (33 cl)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "Popchicken Menü",
+   "eski": 300,
+   "yeni": 360,
+   "tur": "delivery",
+   "kaynaktakiAd": "Popchicken Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "Maxi Ekonomix Menü",
+   "eski": 345,
+   "yeni": 380,
+   "tur": "delivery",
+   "kaynaktakiAd": "Maxi Ekonomix Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "3 Parça Tavuk Menü",
+   "eski": 360,
+   "yeni": 445,
+   "tur": "delivery",
+   "kaynaktakiAd": "3 Parça Tavuk Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "4 Parça Acılı Kanat Menü",
+   "eski": 300,
+   "yeni": 405,
+   "tur": "delivery",
+   "kaynaktakiAd": "4 Parça Acılı Kanat Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "7 Parça Acılı Kanat Menü",
+   "eski": 390,
+   "yeni": 515,
+   "tur": "delivery",
+   "kaynaktakiAd": "7 Parça Acılı Kanat Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "3'lü Tenders Menü",
+   "eski": 290,
+   "yeni": 370,
+   "tur": "delivery",
+   "kaynaktakiAd": "3'lü Tenders Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "10'lu Nuggets Menü",
+   "eski": 260,
+   "yeni": 340,
+   "tur": "delivery",
+   "kaynaktakiAd": "10'lu Nuggets Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "15'li Nuggets Menü",
+   "eski": 300,
+   "yeni": 385,
+   "tur": "delivery",
+   "kaynaktakiAd": "15'li Nuggets Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "Popchicken",
+   "eski": 220,
+   "yeni": 320,
+   "tur": "delivery",
+   "kaynaktakiAd": "Popchicken",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "Soğan Halkası (12'li)",
+   "eski": 90,
+   "yeni": 75,
+   "tur": "delivery",
+   "kaynaktakiAd": "Soğan Halkası (12'li)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-popeyes",
+   "urun": "Patates Kızartması (Orta)",
+   "eski": 90,
+   "yeni": 80,
+   "tur": "delivery",
+   "kaynaktakiAd": "Patates Kızartması (Orta)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Hızlı Kahvaltı",
+   "eski": 585,
+   "yeni": 650,
+   "tur": "delivery",
+   "kaynaktakiAd": "Hızlı Kahvaltı",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Menemen",
+   "eski": 415,
+   "yeni": 495,
+   "tur": "delivery",
+   "kaynaktakiAd": "Menemen",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Ballı Sabah",
+   "eski": 490,
+   "yeni": 640,
+   "tur": "delivery",
+   "kaynaktakiAd": "Ballı Sabah",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Patatesli Gözleme",
+   "eski": 470,
+   "yeni": 495,
+   "tur": "delivery",
+   "kaynaktakiAd": "Patatesli Gözleme",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Kıymalı Gözleme",
+   "eski": 485,
+   "yeni": 550,
+   "tur": "delivery",
+   "kaynaktakiAd": "Kıymalı Gözleme",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Tavuk Şiş",
+   "eski": 845,
+   "yeni": 890,
+   "tur": "delivery",
+   "kaynaktakiAd": "Tavuk Şiş",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Izgara Kasap Köfte",
+   "eski": 940,
+   "yeni": 1060,
+   "tur": "delivery",
+   "kaynaktakiAd": "Kasap Köfte",
+   "eslesme": "incelendi-kabul"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Dört Peynirli Ravioli",
+   "eski": 715,
+   "yeni": 770,
+   "tur": "delivery",
+   "kaynaktakiAd": "Dört Peynirli Ravioli",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Mado Cevizli Ev Baklavası",
+   "eski": 280,
+   "yeni": 470,
+   "tur": "delivery",
+   "kaynaktakiAd": "Mado Cevizli Ev Baklavası",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Mado Fıstıklı Dövme Dondurma (120 g)",
+   "eski": 220,
+   "yeni": 252,
+   "tur": "delivery",
+   "kaynaktakiAd": "120 Gr Fıstık Dondurma",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Ayran (30 cl)",
+   "eski": 130,
+   "yeni": 130,
+   "tur": "delivery",
+   "kaynaktakiAd": "Ayran",
+   "eslesme": "incelendi-kabul"
+  },
+  {
+   "isletme": "bnd-liman-avm-mado",
+   "urun": "Coca-Cola (33 cl)",
+   "eski": 145,
+   "yeni": 145,
+   "tur": "delivery",
+   "kaynaktakiAd": "Coca-cola (33 Cl.)",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-komagene-haydar-cavus",
+   "urun": "Çiğ Köfte Dürüm",
+   "eski": 120,
+   "yeni": 120,
+   "tur": "delivery",
+   "kaynaktakiAd": "Çiğ Köfte Dürüm",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-komagene-haydar-cavus",
+   "urun": "Mega Dürüm Menü",
+   "eski": 250,
+   "yeni": 170,
+   "tur": "delivery",
+   "kaynaktakiAd": "Mega Dürüm Menü",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-albatros-cafe",
+   "urun": "Menemen",
+   "eski": 180,
+   "yeni": 120,
+   "tur": "dine_in",
+   "kaynaktakiAd": "Menemen",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-albatros-cafe",
+   "urun": "Omlet",
+   "eski": 170,
+   "yeni": 100,
+   "tur": "dine_in",
+   "kaynaktakiAd": "Omlet",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-albatros-cafe",
+   "urun": "Çay",
+   "eski": 35,
+   "yeni": 50,
+   "tur": "dine_in",
+   "kaynaktakiAd": "Çay",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-albatros-cafe",
+   "urun": "Türk Kahvesi",
+   "eski": 90,
+   "yeni": 120,
+   "tur": "dine_in",
+   "kaynaktakiAd": "Türk Kahvesi",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-albatros-cafe",
+   "urun": "Latte",
+   "eski": 140,
+   "yeni": 140,
+   "tur": "dine_in",
+   "kaynaktakiAd": "Latte",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-albatros-cafe",
+   "urun": "Americano",
+   "eski": 120,
+   "yeni": 130,
+   "tur": "dine_in",
+   "kaynaktakiAd": "Americano",
+   "eslesme": "kesin"
+  },
+  {
+   "isletme": "bnd-albatros-cafe",
+   "urun": "Limonata",
+   "eski": 110,
+   "yeni": 100,
+   "tur": "dine_in",
+   "kaynaktakiAd": "Limonata",
+   "eslesme": "kesin"
+  }
+ ],
+ "tahminIyilesen": [
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "Tek İskender",
+   "eski": 580,
+   "yeni": 620,
+   "kaynaktakiAd": "Tek İskender (80 Gr.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "1,5 İskender",
+   "eski": 750,
+   "yeni": 790,
+   "kaynaktakiAd": "Bir Buçuk İskender (100 Gr.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "Acılı Atom Tek İskender",
+   "eski": 580,
+   "yeni": 620,
+   "kaynaktakiAd": "Acılı Atom Tek İskender (80 Gr.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "2'li Dolu Dolu Menü",
+   "eski": 1260,
+   "yeni": 1300,
+   "kaynaktakiAd": "2'li Dolu Dolu Menü"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "2'li Coss Buçuk Menü",
+   "eski": 1280,
+   "yeni": 1300,
+   "kaynaktakiAd": "2'li Coss Buçuk Menü"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "Yoğurt (150 g)",
+   "eski": 70,
+   "yeni": 90,
+   "kaynaktakiAd": "Yoğurt (150 Gr.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "Tırnak Pide",
+   "eski": 15,
+   "yeni": 30,
+   "kaynaktakiAd": "Tırnak Pide Tek (120 Gr.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "Sufle",
+   "eski": 180,
+   "yeni": 195,
+   "kaynaktakiAd": "Sufle (95 Gr.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "2'li Sufle",
+   "eski": 280,
+   "yeni": 295,
+   "kaynaktakiAd": "2'li Sufle"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "Coca-Cola (45 cl)",
+   "eski": 100,
+   "yeni": 110,
+   "kaynaktakiAd": "Coca-cola (450 Ml.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-baydoner",
+   "urun": "Coca-Cola (1 L)",
+   "eski": 115,
+   "yeni": 125,
+   "kaynaktakiAd": "Coca-cola (1 L.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Combo Menü",
+   "eski": 620,
+   "yeni": 620,
+   "kaynaktakiAd": "Combo Menü (1 Kişilik)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Cheeseburger Menü",
+   "eski": 770,
+   "yeni": 720,
+   "kaynaktakiAd": "Cheeseburger Menü (1 Kişilik)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Fenomen Menü",
+   "eski": 930,
+   "yeni": 800,
+   "kaynaktakiAd": "Fenomen Menü (2 Kişilik)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Çocuk Menü",
+   "eski": 670,
+   "yeni": 670,
+   "kaynaktakiAd": "Çocuk Menü (1 Kişilik)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Margarita (Büyük)",
+   "eski": 810,
+   "yeni": 480,
+   "kaynaktakiAd": "Margarita (Büyük)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Ege (Büyük)",
+   "eski": 880,
+   "yeni": 480,
+   "kaynaktakiAd": "Ege (Büyük)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Füme Kaburga (Küçük)",
+   "eski": 730,
+   "yeni": 440,
+   "kaynaktakiAd": "Füme Kaburga (Küçük)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Füme Kaburga (Orta)",
+   "eski": 830,
+   "yeni": 580,
+   "kaynaktakiAd": "Füme Kaburga (Orta)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Nugget 6'lı",
+   "eski": 190,
+   "yeni": 210,
+   "kaynaktakiAd": "Nugget (6 Adet)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Çıtır Tavuk 6'lı",
+   "eski": 300,
+   "yeni": 320,
+   "kaynaktakiAd": "Çıtır Tavuk (6 Adet)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Soğan Halkası 6'lı",
+   "eski": 170,
+   "yeni": 190,
+   "kaynaktakiAd": "Soğan Halkası (6 Adet)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Parmak Çıtır Patates",
+   "eski": 150,
+   "yeni": 170,
+   "kaynaktakiAd": "Parmak Çıtır Patates Kızartması"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Sufle",
+   "eski": 170,
+   "yeni": 260,
+   "kaynaktakiAd": "Sufle"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Coca-Cola 33 cl",
+   "eski": 120,
+   "yeni": 135,
+   "kaynaktakiAd": "Coca-cola (33 Cl.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-pasaport-pizza",
+   "urun": "Su 50 cl",
+   "eski": 40,
+   "yeni": 40,
+   "kaynaktakiAd": "Su (0,5 L.)"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Margarita (Orta)",
+   "eski": 270,
+   "yeni": 475,
+   "kaynaktakiAd": "Margarita"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Sucuklu (Orta)",
+   "eski": 270,
+   "yeni": 475,
+   "kaynaktakiAd": "Sucuklu"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Efsane 5'li (Orta)",
+   "eski": 290,
+   "yeni": 495,
+   "kaynaktakiAd": "Efsane 5'li"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Partiterra (Orta)",
+   "eski": 290,
+   "yeni": 495,
+   "kaynaktakiAd": "Partiterra"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Vejetaryen (Orta)",
+   "eski": 290,
+   "yeni": 495,
+   "kaynaktakiAd": "Vejetaryen"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Bol Bol (Orta)",
+   "eski": 300,
+   "yeni": 515,
+   "kaynaktakiAd": "Bol Bol"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Çıtır Tavuklu (Orta)",
+   "eski": 300,
+   "yeni": 515,
+   "kaynaktakiAd": "Çıtır Tavuklu"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Combo Menü",
+   "eski": 180,
+   "yeni": 305,
+   "kaynaktakiAd": "Combo Menü"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Şampiyon Menü",
+   "eski": 285,
+   "yeni": 500,
+   "kaynaktakiAd": "Şampiyon Menü"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Baharatlı Patates Kızartması (Orta Boy)",
+   "eski": 50,
+   "yeni": 95,
+   "kaynaktakiAd": "Baharatlı Patates Kızartması (Orta Boy)"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Sarımsaklı Ekmek",
+   "eski": 65,
+   "yeni": 110,
+   "kaynaktakiAd": "Sarımsaklı Ekmek"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "10'lu Çıtır Tavuk Topları",
+   "eski": 50,
+   "yeni": 95,
+   "kaynaktakiAd": "10'lu Çıtır Tavuk Topları"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Coca-Cola (33 cl)",
+   "eski": 70,
+   "yeni": 110,
+   "kaynaktakiAd": "Kutu İçecek (33 cl)"
+  },
+  {
+   "isletme": "bnd-liman-avm-terra-pizza",
+   "urun": "Ayran (28,5 cl)",
+   "eski": 40,
+   "yeni": 75,
+   "kaynaktakiAd": "İçim Ayran (285 ml)"
+  }
+ ],
+ "yeni": [
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Neya Burger",
+   "fiyat": 770,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Trüf Burger",
+   "fiyat": 770,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Neya Soslu Chicken Burger",
+   "fiyat": 645,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Smoked Antrikot Burger",
+   "fiyat": 860,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Mushroom Burger",
+   "fiyat": 860,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Trüflü Mushroom Burger",
+   "fiyat": 870,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Tenders + Patates + Ayran Menü",
+   "fiyat": 670,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Neya Soslu Chicken Burger + Tenders + Ayran Menü",
+   "fiyat": 870,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Tenders (210 g)",
+   "fiyat": 480,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "6'lı Soğan Halkası",
+   "fiyat": 260,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Kajunlu Patates (250 g)",
+   "fiyat": 300,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Ayran (175 ml)",
+   "fiyat": 50,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Büyük Ayran",
+   "fiyat": 80,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Coca-Cola (200 ml)",
+   "fiyat": 95,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Kremalı Mantarlı Tavuklu Makarna",
+   "fiyat": 435,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Kajun Baharatlı Kremalı Mantarlı Tavuklu Makarna",
+   "fiyat": 435,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Napolitan Soslu Tavuklu Makarna",
+   "fiyat": 435,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Sweet Chili Soslu Tavuklu Makarna",
+   "fiyat": 435,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Kremalı Mantarlı Tavuklu Makarna (Mega Boy)",
+   "fiyat": 535,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Kajun Baharatlı Kremalı Mantarlı Tavuklu Makarna (Mega Boy)",
+   "fiyat": 535,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Napolitan Soslu Tavuklu Makarna (Mega Boy)",
+   "fiyat": 535,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Sweet Chili Soslu Tavuklu Makarna (Mega Boy)",
+   "fiyat": 535,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Ayran (20 cl)",
+   "fiyat": 50,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Ayran (27 cl)",
+   "fiyat": 65,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Su (50 cl)",
+   "fiyat": 40,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Soda (20 cl)",
+   "fiyat": 60,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Coca-Cola (33 cl)",
+   "fiyat": 125,
+   "tur": "delivery"
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Lipton Ice Tea Şeftali (33 cl)",
+   "fiyat": 125,
+   "tur": "delivery"
+  }
+ ],
+ "degistirilen": [
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Klasik Burger",
+   "eskiTahmin": 260
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Cheeseburger",
+   "eskiTahmin": 280
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Double Burger",
+   "eskiTahmin": 360
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Tavuk Burger",
+   "eskiTahmin": 220
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Çıtır Tavuk Burger",
+   "eskiTahmin": 240
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Burger Menü",
+   "eskiTahmin": 340
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Tavuk Dürüm",
+   "eskiTahmin": 190
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Patates Kızartması",
+   "eskiTahmin": 100
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Soğan Halkası",
+   "eskiTahmin": 110
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Çıtır Tavuk (6'lı)",
+   "eskiTahmin": 170
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Milkshake",
+   "eskiTahmin": 140
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Kutu İçecek",
+   "eskiTahmin": 70
+  },
+  {
+   "isletme": "bnd-neya-street-food",
+   "urun": "Ayran",
+   "eskiTahmin": 45
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Tavuklu Pilav",
+   "eskiTahmin": 160
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Nohutlu Pilav",
+   "eskiTahmin": 120
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Tavuk Sote Pilav",
+   "eskiTahmin": 210
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Köri Soslu Tavuklu Pilav",
+   "eskiTahmin": 230
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Kremalı Tavuklu Makarna",
+   "eskiTahmin": 220
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Bolonez Soslu Makarna",
+   "eskiTahmin": 230
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Domates Soslu Penne",
+   "eskiTahmin": 180
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Fettuccine Alfredo",
+   "eskiTahmin": 240
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Sebzeli Noodle",
+   "eskiTahmin": 200
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Tavuklu Noodle",
+   "eskiTahmin": 230
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Mevsim Salata",
+   "eskiTahmin": 110
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Ayran",
+   "eskiTahmin": 45
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Kutu İçecek",
+   "eskiTahmin": 70
+  },
+  {
+   "isletme": "bnd-snack-rice-foods",
+   "urun": "Sütlaç",
+   "eskiTahmin": 100
+  }
+ ]
+}

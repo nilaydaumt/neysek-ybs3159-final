@@ -1,0 +1,164 @@
+{
+  "ozet": {
+    "tarih": "2026-12-26",
+    "agDenetimi": false,
+    "platform": 5,
+    "eslesme": 18,
+    "dogrudan": 10,
+    "platformdaAra": 6,
+    "dogrudanBaglantiliRestoran": 10,
+    "calisiyor": 0,
+    "bozuk": 0,
+    "dogrulanamadi": 0,
+    "alanDisiYonlendirme": 0,
+    "veriHatasi": 0,
+    "veriUyarisi": 0
+  },
+  "sorunlar": [],
+  "satirlar": [
+    {
+      "restaurantId": "bnd-komagene-haydar-cavus",
+      "platformId": "migros-yemek",
+      "url": "https://www.migros.com.tr/yemek/komagene-etsiz-cig-kofte-bandirma-haydar-cavus-mah-st-22c86",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-neya-street-food",
+      "platformId": "migros-yemek",
+      "url": "https://www.migros.com.tr/yemek/neya-street-food-bandirma-haci-yusuf-mah-st-32a77",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-snack-rice-foods",
+      "platformId": "migros-yemek",
+      "url": "https://www.migros.com.tr/yemek/snack-rice-foods-bandirma-pasakonak-mah-st-2198d",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-baydoner",
+      "platformId": "migros-yemek",
+      "url": "https://www.migros.com.tr/yemek/baydoner-iskender-bandirma-17-eylul-mah-st-1e41e",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-baydoner",
+      "platformId": "yemeksepeti",
+      "url": null,
+      "sunum": "platformda-ara",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-pasaport-pizza",
+      "platformId": "migros-yemek",
+      "url": "https://www.migros.com.tr/yemek/pasaport-pizza-bandirma-17-eylul-mah-st-1c91c",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-mado",
+      "platformId": "migros-yemek",
+      "url": "https://www.migros.com.tr/yemek/mado-bandirma-17-eylul-mah-st-337c4",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-burger-king",
+      "platformId": "tikla-gelsin",
+      "url": "https://www.tiklagelsin.com/restoran/burger-king/bandirma-liman-avm-s-1cf7a6e9",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-burger-king",
+      "platformId": "getir-yemek",
+      "url": "https://getir.com/yemek/restoran/burger-king-bandirma-onyedi-eylul-mah-bandirma-balikesir/",
+      "sunum": "gizli",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-burger-king",
+      "platformId": "yemeksepeti",
+      "url": "https://www.yemeksepeti.com/restaurant/hofg/burger-king-hofg",
+      "sunum": "platformda-ara",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-arbys",
+      "platformId": "tikla-gelsin",
+      "url": "https://www.tiklagelsin.com/restoran/arbys/bandirma-liman-avm-s-75802c8a",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-popeyes",
+      "platformId": "migros-yemek",
+      "url": "https://www.migros.com.tr/yemek/popeyes-bandirma-17-eylul-mah-st-1ca03",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-popeyes",
+      "platformId": "tikla-gelsin",
+      "url": "https://www.tiklagelsin.com/restoran/popeyes/liman-avm-s-37bcd8d9",
+      "sunum": "platformda-ara",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-kurtulus-pide",
+      "platformId": "getir-yemek",
+      "url": "https://getir.com/yemek/restoran/kurtulus-pide-lahmacun-kebap-bandirma-pasamescit-mah-bandirma-balikesir/",
+      "sunum": "gizli",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-kurtulus-pide",
+      "platformId": "yemeksepeti",
+      "url": null,
+      "sunum": "platformda-ara",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-green-cafe",
+      "platformId": "yemeksepeti",
+      "url": "https://www.yemeksepeti.com/restaurant/j8bb/green-cafe-bandirma",
+      "sunum": "dogrudan",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-bursa-kebap-evi",
+      "platformId": "yemeksepeti",
+      "url": null,
+      "sunum": "platformda-ara",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-tavada-tavuk",
+      "platformId": "yemeksepeti",
+      "url": null,
+      "sunum": "platformda-ara",
+      "ag": "denenmedi",
+      "ayrinti": "ağ denetimi kapalı (--ag ile açılır)"
+    }
+  ]
+}

@@ -1,0 +1,2479 @@
+{
+  "meta": {
+    "kind": "sunum-menu-zenginlestirme",
+    "stage": "7.0.1",
+    "generatedAt": "2026-11-28",
+    "note": "YALNIZ SUNUM MODU. 'brand' = markanın genel menüsünden ürünler (Bandırma şubesinde mevcudiyet ve fiyat DOĞRULANMADI; fiyatlar üçüncü taraf/çevrimiçi örneklerden yuvarlanmış TAHMİNDİR). 'sample' = gerçek menü bulunamadı; işletmenin mutfak türüne uygun ÖRNEK menü, fiyatlar TAHMİNİ. Gerçek katalog (server/data/verified-bandirma.json) ve canlı veritabanı DEĞİŞMEZ.",
+    "priceRule": "TL, 5/10 TL'ye yuvarlanmış. Benzer ürünlerin doğrulanmış Bandırma fiyatları (Palas Kahve, Callia Coffee) ve markaların çevrimiçi fiyat örnekleri esas alındı.",
+    "m262": {
+      "appliedAt": "2026-12-15",
+      "note": "M26.2: sunum menüleri normal modun güncel katmanıyla (server/data/estimated-menus.json, M26.1) eşitlendi. Ürün bazında priceKind (dine_in = restoran içi, delivery = paket servis) taşıyanlar şubesi doğrulanan kaynaktaki gerçek fiyattır; diğerleri tahminidir. Sunumda daha önce farklı örnek ürünleri olan menülerin eski ürünleri replacedInSunum alanında durur (silinmedi)."
+    }
+  },
+  "menus": {
+    "bnd-liman-avm-burger-king": {
+      "kind": "brand",
+      "sources": [
+        {
+          "title": "karekod.org — Burger King menü fiyatları (6 Eylül 2026, çevrimiçi sipariş örnekleri)",
+          "url": "https://www.karekod.org/blog/burger-king-menu-fiyatlari/",
+          "kind": "third_party",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Migros Yemek — Burger King (başka şube) ürün listesi",
+          "url": "https://www.migros.com.tr/yemek/burger-king-merkez-1-murat-mah-st-1b66d",
+          "kind": "third_party",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "items": [
+        {
+          "name": "Whopper® Menü",
+          "category": "Menüler",
+          "price": 465,
+          "description": "Whopper® + orta patates + kutu içecek",
+          "prevEstimate": 445,
+          "sourceName": "Whopper® Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Big King® Menü",
+          "category": "Menüler",
+          "price": 460,
+          "prevEstimate": 435,
+          "sourceName": "Big King® Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Double Whopper® Menü",
+          "category": "Menüler",
+          "price": 655,
+          "prevEstimate": 625,
+          "sourceName": "Double Whopper® Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "King Beef Burger Menü",
+          "category": "Menüler",
+          "price": 625,
+          "prevEstimate": 600,
+          "sourceName": "King Beef Burger Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Chicken Royale® Menü",
+          "category": "Menüler",
+          "price": 345,
+          "prevEstimate": 335,
+          "sourceName": "Chicken Royale® Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "King Chicken® Menü",
+          "category": "Menüler",
+          "price": 360,
+          "prevEstimate": 330,
+          "sourceName": "King Chicken® Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Chicken Big King® Menü",
+          "category": "Menüler",
+          "price": 360,
+          "prevEstimate": 345,
+          "sourceName": "Chicken Big King® Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Kids Hamburger Menü",
+          "category": "Menüler",
+          "price": 330,
+          "prevEstimate": 320,
+          "sourceName": "Kids Hamburger Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Whopper®",
+          "category": "Burgerler",
+          "price": 425,
+          "prevEstimate": 405,
+          "sourceName": "Whopper®",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Big King®",
+          "category": "Burgerler",
+          "price": 420,
+          "prevEstimate": 395,
+          "sourceName": "Big King®",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Köfteburger®",
+          "category": "Burgerler",
+          "price": 300,
+          "prevEstimate": 290,
+          "sourceName": "Köfteburger®",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "King Chicken®",
+          "category": "Burgerler",
+          "price": 320,
+          "prevEstimate": 285,
+          "sourceName": "King Chicken®",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "BK King Nuggets® 6'lı",
+          "category": "Yan Ürünler",
+          "price": 140,
+          "prevEstimate": 125,
+          "sourceName": "BK King Nuggets® 6'lı",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "BK King Nuggets® 9'lu",
+          "category": "Yan Ürünler",
+          "price": 160,
+          "prevEstimate": 140,
+          "sourceName": "BK King Nuggets® 9'lu",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Çıtır Peynir 6'lı",
+          "category": "Yan Ürünler",
+          "price": 120,
+          "prevEstimate": 120,
+          "sourceName": "Çıtır Peynir 6'lı",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Patates Kızartması (Orta)",
+          "category": "Yan Ürünler",
+          "price": 80,
+          "prevEstimate": 140,
+          "sourceName": "Patates Kızartması (Orta)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Su 50 cl",
+          "category": "İçecekler",
+          "price": 30,
+          "prevEstimate": 30,
+          "sourceName": "Su 50 cl",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Coca-Cola 1 L",
+          "category": "İçecekler",
+          "price": 80,
+          "prevEstimate": 75,
+          "sourceName": "Coca-Cola 1 L",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Cool Lime",
+          "category": "İçecekler",
+          "price": 60,
+          "prevEstimate": 60,
+          "sourceName": "Cool Lime",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Milkshake (Orta)",
+          "category": "İçecekler",
+          "price": 80,
+          "prevEstimate": 80,
+          "sourceName": "Milkshake (Orta)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "realSource": {
+        "title": "Tıkla Gelsin — Burger King Bandırma Liman AVM (şubenin çevrim içi sipariş menüsü)",
+        "url": "https://www.tiklagelsin.com/restoran/burger-king/bandirma-liman-avm-s-1cf7a6e9",
+        "kind": "brand_platform",
+        "accessedAt": "2026-12-14"
+      },
+      "branchCheck": "Markanın kendi sipariş platformunda şube adı \"Bandırma Liman AVM\"."
+    },
+    "bnd-liman-avm-popeyes": {
+      "kind": "brand",
+      "sources": [
+        {
+          "title": "karekod.org — Popeyes menü fiyatları (8 Eylül 2026, Tıkla Gelsin fiyat örnekleri)",
+          "url": "https://www.karekod.org/blog/popeyes-menu-fiyatlari-2022/",
+          "kind": "third_party",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "karekod.org — Popeyes menü listesi (kemikli/kemiksiz tavuk, sandviçler)",
+          "url": "https://www.karekod.org/blog/popeyes-menu-fiyatlari/",
+          "kind": "third_party",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "items": [
+        {
+          "name": "Popchicken Menü",
+          "category": "Menüler",
+          "price": 360,
+          "description": "Popchicken + patates + kutu içecek",
+          "prevEstimate": 300,
+          "sourceName": "Popchicken Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Maxi Ekonomix Menü",
+          "category": "Menüler",
+          "price": 380,
+          "description": "Tavukburger, 3'lü nuggets, 4'lü soğan halkası, küçük patates, içecek",
+          "prevEstimate": 345,
+          "sourceName": "Maxi Ekonomix Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Smoky XL Sandviç Menü",
+          "category": "Menüler",
+          "price": 415
+        },
+        {
+          "name": "3 Kalp Mini Burger Menü",
+          "category": "Menüler",
+          "price": 380
+        },
+        {
+          "name": "3 Parça Tavuk Menü",
+          "category": "Kemikli Tavuk",
+          "price": 445,
+          "prevEstimate": 360,
+          "sourceName": "3 Parça Tavuk Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "4 Parça Tavuk Menü",
+          "category": "Kemikli Tavuk",
+          "price": 420
+        },
+        {
+          "name": "4 Parça Acılı Kanat Menü",
+          "category": "Kemikli Tavuk",
+          "price": 405,
+          "prevEstimate": 300,
+          "sourceName": "4 Parça Acılı Kanat Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "7 Parça Acılı Kanat Menü",
+          "category": "Kemikli Tavuk",
+          "price": 515,
+          "prevEstimate": 390,
+          "sourceName": "7 Parça Acılı Kanat Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "3'lü Tenders Menü",
+          "category": "Kemiksiz Tavuk",
+          "price": 370,
+          "prevEstimate": 290,
+          "sourceName": "3'lü Tenders Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "10'lu Nuggets Menü",
+          "category": "Kemiksiz Tavuk",
+          "price": 340,
+          "prevEstimate": 260,
+          "sourceName": "10'lu Nuggets Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "15'li Nuggets Menü",
+          "category": "Kemiksiz Tavuk",
+          "price": 385,
+          "prevEstimate": 300,
+          "sourceName": "15'li Nuggets Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Popchicken",
+          "category": "Sandviçler",
+          "price": 320,
+          "prevEstimate": 220,
+          "sourceName": "Popchicken",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Soğan Halkası (12'li)",
+          "category": "Yan Ürünler",
+          "price": 75,
+          "prevEstimate": 90,
+          "sourceName": "Soğan Halkası (12'li)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Patates Kızartması (Orta)",
+          "category": "Yan Ürünler",
+          "price": 80,
+          "prevEstimate": 90,
+          "sourceName": "Patates Kızartması (Orta)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "realSource": {
+        "title": "Tıkla Gelsin — Popeyes Liman AVM (şubenin çevrim içi sipariş menüsü)",
+        "url": "https://www.tiklagelsin.com/restoran/popeyes/liman-avm-s-37bcd8d9",
+        "kind": "brand_platform",
+        "accessedAt": "2026-12-14"
+      },
+      "branchCheck": "Markanın kendi sipariş platformunda şube adı \"Liman AVM\" (Balıkesir/Bandırma listesi)."
+    },
+    "bnd-liman-avm-arbys": {
+      "kind": "brand",
+      "sources": [
+        {
+          "title": "karekod.org — Arby's menü fiyatları (13 Mart 2026 güncellemesi; fiyatlar 2025 etiketli)",
+          "url": "https://www.karekod.org/blog/arbys-menu-fiyatlari/",
+          "kind": "third_party",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "items": [
+        {
+          "name": "Beef'n Cheddar Menü",
+          "category": "Menüler",
+          "price": 480,
+          "prevEstimate": 350,
+          "sourceName": "Beef'n Cheddar Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Roast Beef Deluxe Menü",
+          "category": "Menüler",
+          "price": 470,
+          "prevEstimate": 340,
+          "sourceName": "Roast Beef Deluxe Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Fırsat Menü",
+          "category": "Menüler",
+          "price": 320
+        },
+        {
+          "name": "Kids Roast Chicken Menü",
+          "category": "Menüler",
+          "price": 295,
+          "prevEstimate": 260,
+          "sourceName": "Kids Roast Chicken Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Beef'n Cheddar",
+          "category": "Sandviç ve Burgerler",
+          "price": 440,
+          "prevEstimate": 280,
+          "sourceName": "Beef'n Cheddar",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Beef'n Cheddar XL",
+          "category": "Sandviç ve Burgerler",
+          "price": 560,
+          "prevEstimate": 380,
+          "sourceName": "Beef'n Cheddar XL",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Roast Beef Deluxe",
+          "category": "Sandviç ve Burgerler",
+          "price": 430,
+          "prevEstimate": 270,
+          "sourceName": "Roast Beef Deluxe",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Roast Chicken Deluxe",
+          "category": "Sandviç ve Burgerler",
+          "price": 355,
+          "prevEstimate": 270,
+          "sourceName": "Roast Chicken Deluxe",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Biftek Klasik",
+          "category": "Sandviç ve Burgerler",
+          "price": 510,
+          "prevEstimate": 320,
+          "sourceName": "Biftek Klasik Sandviç",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Tavukburger",
+          "category": "Sandviç ve Burgerler",
+          "price": 270,
+          "prevEstimate": 195,
+          "sourceName": "Tavukburger",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Curly Fries (Orta)",
+          "category": "Yan Ürünler ve Salatalar",
+          "price": 100,
+          "prevEstimate": 90,
+          "sourceName": "Curly Fries (Orta)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Tırtıklı Patates (Orta)",
+          "category": "Yan Ürünler ve Salatalar",
+          "price": 70,
+          "prevEstimate": 60,
+          "sourceName": "Tırtıklı Patates (Orta)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Cheese Sticks (4'lü)",
+          "category": "Yan Ürünler ve Salatalar",
+          "price": 110,
+          "prevEstimate": 90,
+          "sourceName": "Cheese Sticks (4'lü)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Akdeniz Salata",
+          "category": "Yan Ürünler ve Salatalar",
+          "price": 100
+        },
+        {
+          "name": "Roast Beef Salata",
+          "category": "Yan Ürünler ve Salatalar",
+          "price": 195,
+          "prevEstimate": 125,
+          "sourceName": "Roast Beef Salata",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Çikolatalı Sufle",
+          "category": "Tatlılar",
+          "price": 80,
+          "prevEstimate": 95,
+          "sourceName": "Çikolatalı Sufle",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Ayran (Büyük)",
+          "category": "İçecekler",
+          "price": 50,
+          "prevEstimate": 60,
+          "sourceName": "Ayran (30 cl)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Coca-Cola (33 cl)",
+          "category": "İçecekler",
+          "price": 65,
+          "prevEstimate": 65,
+          "sourceName": "Coca-Cola (33 cl)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "realSource": {
+        "title": "Tıkla Gelsin — Arby's Bandırma Liman AVM (şubenin çevrim içi sipariş menüsü)",
+        "url": "https://www.tiklagelsin.com/restoran/arbys/bandirma-liman-avm-s-75802c8a",
+        "kind": "brand_platform",
+        "accessedAt": "2026-12-14"
+      },
+      "branchCheck": "Markanın kendi sipariş platformunda şube adı \"Bandırma Liman AVM\"."
+    },
+    "bnd-liman-avm-baydoner": {
+      "kind": "brand",
+      "sources": [
+        {
+          "title": "Migros Yemek — Baydöner, Bandırma (17 Eylül Mah.)",
+          "url": "https://www.migros.com.tr/yemek/baydoner-iskender-bandirma-17-eylul-mah-st-1e41e",
+          "kind": "third_party",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "title": "karekod.org — Baydöner menü fiyatları (2 Eylül 2026)",
+          "url": "https://www.karekod.org/blog/baydoner-menu-fiyatlari",
+          "kind": "third_party",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "karekod.org — Baydöner menü fiyatları (Mart 2026)",
+          "url": "https://www.karekod.org/blog/?p=12587",
+          "kind": "third_party",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "items": [
+        {
+          "name": "Tek İskender",
+          "category": "İskenderler",
+          "price": 620,
+          "prevEstimate": 580,
+          "sourceName": "Tek İskender (80 Gr.)"
+        },
+        {
+          "name": "1,5 İskender",
+          "category": "İskenderler",
+          "price": 790,
+          "prevEstimate": 750,
+          "sourceName": "Bir Buçuk İskender (100 Gr.)"
+        },
+        {
+          "name": "Acılı Atom Tek İskender",
+          "category": "İskenderler",
+          "price": 620,
+          "prevEstimate": 580,
+          "sourceName": "Acılı Atom Tek İskender (80 Gr.)"
+        },
+        {
+          "name": "Tek İskender & Turşu Menü",
+          "category": "İskenderler",
+          "price": 585
+        },
+        {
+          "name": "2'li Dolu Dolu Menü",
+          "category": "Kampanyalı Menüler",
+          "price": 1300,
+          "prevEstimate": 1260,
+          "sourceName": "2'li Dolu Dolu Menü"
+        },
+        {
+          "name": "2'li Coss Buçuk Menü",
+          "category": "Kampanyalı Menüler",
+          "price": 1300,
+          "prevEstimate": 1280,
+          "sourceName": "2'li Coss Buçuk Menü"
+        },
+        {
+          "name": "Yoğurt (150 g)",
+          "category": "Ekstra Lezzetler",
+          "price": 90,
+          "prevEstimate": 70,
+          "sourceName": "Yoğurt (150 Gr.)"
+        },
+        {
+          "name": "Tırnak Pide",
+          "category": "Ekstra Lezzetler",
+          "price": 30,
+          "prevEstimate": 15,
+          "sourceName": "Tırnak Pide Tek (120 Gr.)"
+        },
+        {
+          "name": "Sufle",
+          "category": "Tatlılar",
+          "price": 195,
+          "prevEstimate": 180,
+          "sourceName": "Sufle (95 Gr.)"
+        },
+        {
+          "name": "2'li Sufle",
+          "category": "Tatlılar",
+          "price": 295,
+          "prevEstimate": 280,
+          "sourceName": "2'li Sufle"
+        },
+        {
+          "name": "Coca-Cola (45 cl)",
+          "category": "İçecekler",
+          "price": 110,
+          "prevEstimate": 100,
+          "sourceName": "Coca-cola (450 Ml.)"
+        },
+        {
+          "name": "Coca-Cola (1 L)",
+          "category": "İçecekler",
+          "price": 125,
+          "prevEstimate": 115,
+          "sourceName": "Coca-cola (1 L.)"
+        },
+        {
+          "name": "Sprite (1 L)",
+          "category": "İçecekler",
+          "price": 95
+        }
+      ],
+      "note": "13 üründen 11'inin tahmini, Migros Yemek \"Baydöner, Bandırma (17 Eylül Mah.)\" sayfasında 14.12.2026 günü okunan paket servis fiyatına (5 TL'ye yuvarlanarak) dayanır; diğerleri önceki tahminiyle durur. Belirsizlikler: sayfa Liman AVM adını yazmıyor ve markanın şube listesi okunamadı (şube resmen teyitsiz); paket servis fiyatı restoran içi fiyattan farklı olabilir; kaynak fiyat tarihi vermiyor."
+    },
+    "bnd-liman-avm-pasaport-pizza": {
+      "kind": "brand",
+      "sources": [
+        {
+          "title": "Migros Yemek — Pasaport Pizza, Bandırma (17 Eylül Mah.)",
+          "url": "https://www.migros.com.tr/yemek/pasaport-pizza-bandirma-17-eylul-mah-st-1c91c",
+          "kind": "third_party",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "title": "karekod.org — Pasaport Pizza menü fiyatları (9 Eylül 2026, çevrimiçi en yüksek fiyatlar)",
+          "url": "https://www.karekod.org/blog/pasaport-pizza-menu-fiyatlari/",
+          "kind": "third_party",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "items": [
+        {
+          "name": "Combo Menü",
+          "category": "Menüler",
+          "price": 620,
+          "prevEstimate": 620,
+          "sourceName": "Combo Menü (1 Kişilik)"
+        },
+        {
+          "name": "Cheeseburger Menü",
+          "category": "Menüler",
+          "price": 720,
+          "prevEstimate": 770,
+          "sourceName": "Cheeseburger Menü (1 Kişilik)"
+        },
+        {
+          "name": "Fenomen Menü",
+          "category": "Menüler",
+          "price": 800,
+          "prevEstimate": 930,
+          "sourceName": "Fenomen Menü (2 Kişilik)"
+        },
+        {
+          "name": "Çocuk Menü",
+          "category": "Menüler",
+          "price": 670,
+          "prevEstimate": 670,
+          "sourceName": "Çocuk Menü (1 Kişilik)"
+        },
+        {
+          "name": "Margarita (Büyük)",
+          "category": "Pizzalar",
+          "price": 480,
+          "prevEstimate": 810,
+          "sourceName": "Margarita (Büyük)"
+        },
+        {
+          "name": "Ege (Büyük)",
+          "category": "Pizzalar",
+          "price": 480,
+          "prevEstimate": 880,
+          "sourceName": "Ege (Büyük)"
+        },
+        {
+          "name": "Füme Kaburga (Küçük)",
+          "category": "Pizzalar",
+          "price": 440,
+          "prevEstimate": 730,
+          "sourceName": "Füme Kaburga (Küçük)"
+        },
+        {
+          "name": "Füme Kaburga (Orta)",
+          "category": "Pizzalar",
+          "price": 580,
+          "prevEstimate": 830,
+          "sourceName": "Füme Kaburga (Orta)"
+        },
+        {
+          "name": "Parça Pizza",
+          "category": "Pizzalar",
+          "price": 180
+        },
+        {
+          "name": "Nugget 6'lı",
+          "category": "Atıştırmalıklar",
+          "price": 210,
+          "prevEstimate": 190,
+          "sourceName": "Nugget (6 Adet)"
+        },
+        {
+          "name": "Çıtır Tavuk 6'lı",
+          "category": "Atıştırmalıklar",
+          "price": 320,
+          "prevEstimate": 300,
+          "sourceName": "Çıtır Tavuk (6 Adet)"
+        },
+        {
+          "name": "Soğan Halkası 6'lı",
+          "category": "Atıştırmalıklar",
+          "price": 190,
+          "prevEstimate": 170,
+          "sourceName": "Soğan Halkası (6 Adet)"
+        },
+        {
+          "name": "Parmak Çıtır Patates",
+          "category": "Atıştırmalıklar",
+          "price": 170,
+          "prevEstimate": 150,
+          "sourceName": "Parmak Çıtır Patates Kızartması"
+        },
+        {
+          "name": "Sufle",
+          "category": "Tatlılar",
+          "price": 260,
+          "prevEstimate": 170,
+          "sourceName": "Sufle"
+        },
+        {
+          "name": "Künefe",
+          "category": "Tatlılar",
+          "price": 170
+        },
+        {
+          "name": "Mevsim Salata",
+          "category": "Salatalar",
+          "price": 360
+        },
+        {
+          "name": "Coca-Cola 33 cl",
+          "category": "İçecekler",
+          "price": 135,
+          "prevEstimate": 120,
+          "sourceName": "Coca-cola (33 Cl.)"
+        },
+        {
+          "name": "Ayran 30 cl",
+          "category": "İçecekler",
+          "price": 105
+        },
+        {
+          "name": "Su 50 cl",
+          "category": "İçecekler",
+          "price": 40,
+          "prevEstimate": 40,
+          "sourceName": "Su (0,5 L.)"
+        }
+      ],
+      "note": "19 üründen 15'inin tahmini, Migros Yemek \"Pasaport Pizza, Bandırma (17 Eylül Mah.)\" sayfasında 14.12.2026 günü okunan paket servis fiyatına (5 TL'ye yuvarlanarak) dayanır; diğerleri önceki tahminiyle durur. Belirsizlikler: sayfa Liman AVM adını yazmıyor ve markanın sitesi açılmadı (şube resmen teyitsiz); paket servis fiyatı restoran içi fiyattan farklı olabilir; kaynak fiyat tarihi vermiyor."
+    },
+    "bnd-komagene-haydar-cavus": {
+      "kind": "brand",
+      "sources": [
+        {
+          "title": "Komagene resmî sitesi — menü (ürün adları; fiyat yayımlanmıyor)",
+          "url": "https://www.komagene.com.tr/menu",
+          "kind": "official_site",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "items": [
+        {
+          "name": "Çiğ Köfte Dürüm",
+          "category": "Dürümler",
+          "price": 120,
+          "prevEstimate": 120,
+          "sourceName": "Çiğ Köfte Dürüm",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Mega Dürüm Menü",
+          "category": "Dürümler",
+          "price": 170,
+          "description": "Kampanya dönemlerinde değişebilir",
+          "prevEstimate": 250,
+          "sourceName": "Mega Dürüm Menü",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Yeşil Joker Porsiyon",
+          "category": "Porsiyon Menüler",
+          "price": 220
+        },
+        {
+          "name": "Kırmızı Joker Porsiyon",
+          "category": "Porsiyon Menüler",
+          "price": 220
+        },
+        {
+          "name": "Çiğ Köfte Şişi",
+          "category": "Porsiyon Menüler",
+          "price": 90
+        },
+        {
+          "name": "Parti Boy Çiğ Köfte (500 g)",
+          "category": "Çiğ Köfte Porsiyonlar",
+          "price": 300
+        },
+        {
+          "name": "Parti Boy Çiğ Köfte (1000 g)",
+          "category": "Çiğ Köfte Porsiyonlar",
+          "price": 560
+        },
+        {
+          "name": "Doritoslu Tako Menü (2'li)",
+          "category": "Çiğ Köfte Tako",
+          "price": 280
+        },
+        {
+          "name": "Bi' Çift Tatlı Menü",
+          "category": "Tatlılar",
+          "price": 150
+        }
+      ],
+      "realSource": {
+        "title": "Migros Yemek — Komagene, Bandırma (Haydar Çavuş Mah.)",
+        "url": "https://www.migros.com.tr/yemek/komagene-etsiz-cig-kofte-bandirma-haydar-cavus-mah-st-22c86",
+        "kind": "third_party_platform",
+        "accessedAt": "2026-12-14"
+      },
+      "branchCheck": "komagene.com.tr şube listesi: Haydar Çavuş Mah.'de tek şube (\"Bandırma Çarşı\", İsmet İnönü Cad. 27)."
+    },
+    "bnd-liman-avm-terra-pizza": {
+      "kind": "brand",
+      "sources": [
+        {
+          "title": "Terra Pizza resmî sitesi — şubesiz marka fiyatları",
+          "url": "https://www.terrapizza.com.tr/tum-urunler",
+          "kind": "brand_site",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "title": "karekod.org — Terra Pizza fiyatları (son güncelleme 13 Mart 2026)",
+          "url": "https://www.karekod.org/blog/terra-pizza-fiyatlari-yeni/",
+          "kind": "third_party",
+          "accessedAt": "2026-12-08",
+          "publishedAt": "2026-03-13"
+        }
+      ],
+      "items": [
+        {
+          "name": "Margarita (Orta)",
+          "category": "Pizzalar",
+          "price": 475,
+          "prevEstimate": 270,
+          "sourceName": "Margarita"
+        },
+        {
+          "name": "Sucuklu (Orta)",
+          "category": "Pizzalar",
+          "price": 475,
+          "prevEstimate": 270,
+          "sourceName": "Sucuklu"
+        },
+        {
+          "name": "Efsane 5'li (Orta)",
+          "category": "Pizzalar",
+          "price": 495,
+          "prevEstimate": 290,
+          "sourceName": "Efsane 5'li"
+        },
+        {
+          "name": "Partiterra (Orta)",
+          "category": "Pizzalar",
+          "price": 495,
+          "prevEstimate": 290,
+          "sourceName": "Partiterra"
+        },
+        {
+          "name": "Vejetaryen (Orta)",
+          "category": "Pizzalar",
+          "price": 495,
+          "prevEstimate": 290,
+          "sourceName": "Vejetaryen"
+        },
+        {
+          "name": "Bol Bol (Orta)",
+          "category": "Pizzalar",
+          "price": 515,
+          "prevEstimate": 300,
+          "sourceName": "Bol Bol"
+        },
+        {
+          "name": "Süper Sucuklu (Orta)",
+          "category": "Pizzalar",
+          "price": 300
+        },
+        {
+          "name": "Çıtır Tavuklu (Orta)",
+          "category": "Pizzalar",
+          "price": 515,
+          "prevEstimate": 300,
+          "sourceName": "Çıtır Tavuklu"
+        },
+        {
+          "name": "Combo Menü",
+          "category": "Menüler",
+          "price": 305,
+          "prevEstimate": 180,
+          "sourceName": "Combo Menü"
+        },
+        {
+          "name": "Şampiyon Menü",
+          "category": "Menüler",
+          "price": 500,
+          "prevEstimate": 285,
+          "sourceName": "Şampiyon Menü"
+        },
+        {
+          "name": "Baharatlı Patates Kızartması (Orta Boy)",
+          "category": "Çıtır Lezzetler",
+          "price": 95,
+          "prevEstimate": 50,
+          "sourceName": "Baharatlı Patates Kızartması (Orta Boy)"
+        },
+        {
+          "name": "Sarımsaklı Ekmek",
+          "category": "Çıtır Lezzetler",
+          "price": 110,
+          "prevEstimate": 65,
+          "sourceName": "Sarımsaklı Ekmek"
+        },
+        {
+          "name": "10'lu Çıtır Tavuk Topları",
+          "category": "Çıtır Lezzetler",
+          "price": 95,
+          "prevEstimate": 50,
+          "sourceName": "10'lu Çıtır Tavuk Topları"
+        },
+        {
+          "name": "2'li Sufle",
+          "category": "Tatlılar",
+          "price": 150
+        },
+        {
+          "name": "Coca-Cola (33 cl)",
+          "category": "İçecekler",
+          "price": 110,
+          "prevEstimate": 70,
+          "sourceName": "Kutu İçecek (33 cl)"
+        },
+        {
+          "name": "Ayran (28,5 cl)",
+          "category": "İçecekler",
+          "price": 75,
+          "prevEstimate": 40,
+          "sourceName": "İçim Ayran (285 ml)"
+        }
+      ],
+      "note": "16 üründen 14'ünün tahmini, markanın resmî sitesinde 14.12.2026 günü okunan ŞUBESİZ genel çevrim içi fiyata dayanır; diğerleri önceki tahminiyle durur. Belirsizlikler: site fiyatların lokasyona göre değişebileceğini yazıyor ve restoran listesinde Bandırma bulunamadı; Bandırma şubesinin fiyatı ve ürünlerin şubede bulunup bulunmadığı doğrulanmadı.",
+      "replacedInSunum": {
+        "since": "2026-12-15",
+        "reason": "M26.2: sunumdaki eski örnek ürünler normal moddaki güncel menüyle değiştirildi (kalıcı silinmedi).",
+        "previousKind": "sample",
+        "items": [
+          {
+            "name": "Margarita Pizza (Orta)",
+            "category": "Pizzalar",
+            "price": 380
+          },
+          {
+            "name": "Karışık Pizza (Orta)",
+            "category": "Pizzalar",
+            "price": 450
+          },
+          {
+            "name": "Sucuklu Pizza (Orta)",
+            "category": "Pizzalar",
+            "price": 420
+          },
+          {
+            "name": "Tavuklu Barbekü Pizza (Orta)",
+            "category": "Pizzalar",
+            "price": 460
+          },
+          {
+            "name": "Vejetaryen Pizza (Orta)",
+            "category": "Pizzalar",
+            "price": 400
+          },
+          {
+            "name": "Karışık Pan Pizza (Küçük)",
+            "category": "Pan Pizzalar",
+            "price": 310
+          },
+          {
+            "name": "Kişilik Pizza Menü",
+            "category": "Menüler",
+            "price": 330,
+            "description": "Küçük pizza + içecek"
+          },
+          {
+            "name": "2'li Orta Pizza Menü",
+            "category": "Menüler",
+            "price": 820
+          },
+          {
+            "name": "Çıtır Tavuk (6'lı)",
+            "category": "Çıtır Lezzetler",
+            "price": 190
+          },
+          {
+            "name": "Patates Kızartması",
+            "category": "Çıtır Lezzetler",
+            "price": 120
+          },
+          {
+            "name": "Soğan Halkası",
+            "category": "Çıtır Lezzetler",
+            "price": 110
+          },
+          {
+            "name": "Kutu İçecek",
+            "category": "İçecekler",
+            "price": 70
+          },
+          {
+            "name": "Ayran",
+            "category": "İçecekler",
+            "price": 50
+          }
+        ]
+      }
+    },
+    "bnd-liman-avm-tatlises-cigkofte": {
+      "kind": "sample",
+      "sources": [],
+      "items": [
+        {
+          "name": "Çiğ Köfte Dürüm",
+          "category": "Dürümler",
+          "price": 110
+        },
+        {
+          "name": "Acılı Çiğ Köfte Dürüm",
+          "category": "Dürümler",
+          "price": 115
+        },
+        {
+          "name": "Dürüm Menü",
+          "category": "Dürümler",
+          "price": 250,
+          "description": "2 dürüm + ayran"
+        },
+        {
+          "name": "Çiğ Köfte Porsiyon (250 g)",
+          "category": "Porsiyonlar",
+          "price": 160
+        },
+        {
+          "name": "Çiğ Köfte Porsiyon (500 g)",
+          "category": "Porsiyonlar",
+          "price": 290
+        },
+        {
+          "name": "Çiğ Köfte Tabağı",
+          "category": "Porsiyonlar",
+          "price": 190,
+          "description": "Yeşillik ve nar ekşisiyle"
+        },
+        {
+          "name": "Ayran",
+          "category": "İçecekler",
+          "price": 40
+        },
+        {
+          "name": "Şalgam",
+          "category": "İçecekler",
+          "price": 45
+        },
+        {
+          "name": "Limonata",
+          "category": "İçecekler",
+          "price": 70
+        },
+        {
+          "name": "Sütlaç",
+          "category": "Tatlılar",
+          "price": 90
+        },
+        {
+          "name": "Sufle",
+          "category": "Tatlılar",
+          "price": 110
+        }
+      ]
+    },
+    "bnd-liman-avm-mado": {
+      "kind": "brand",
+      "sources": [
+        {
+          "title": "karekod.org — Mado fiyat listesi (son güncelleme 4 Eylül 2026)",
+          "url": "https://www.karekod.org/blog/?p=12505",
+          "kind": "third_party",
+          "accessedAt": "2026-12-08",
+          "publishedAt": "2026-09-04"
+        }
+      ],
+      "items": [
+        {
+          "name": "Hızlı Kahvaltı",
+          "category": "Kahvaltı",
+          "price": 650,
+          "prevEstimate": 585,
+          "sourceName": "Hızlı Kahvaltı",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Menemen",
+          "category": "Kahvaltı",
+          "price": 495,
+          "prevEstimate": 415,
+          "sourceName": "Menemen",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Ballı Sabah",
+          "category": "Kahvaltı",
+          "price": 640,
+          "prevEstimate": 490,
+          "sourceName": "Ballı Sabah",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Patatesli Gözleme",
+          "category": "Börek ve Gözleme",
+          "price": 495,
+          "prevEstimate": 470,
+          "sourceName": "Patatesli Gözleme",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Kıymalı Gözleme",
+          "category": "Börek ve Gözleme",
+          "price": 550,
+          "prevEstimate": 485,
+          "sourceName": "Kıymalı Gözleme",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Maraş Peynirli Su Böreği (Porsiyon)",
+          "category": "Börek ve Gözleme",
+          "price": 385
+        },
+        {
+          "name": "Köy Tavuklu Pilav",
+          "category": "Ana Yemekler",
+          "price": 480
+        },
+        {
+          "name": "Tavuk Şiş",
+          "category": "Ana Yemekler",
+          "price": 890,
+          "prevEstimate": 845,
+          "sourceName": "Tavuk Şiş",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Izgara Kasap Köfte",
+          "category": "Ana Yemekler",
+          "price": 1060,
+          "prevEstimate": 940,
+          "sourceName": "Kasap Köfte",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Mado Mantı",
+          "category": "Makarna ve Mantı",
+          "price": 770
+        },
+        {
+          "name": "Dört Peynirli Ravioli",
+          "category": "Makarna ve Mantı",
+          "price": 770,
+          "prevEstimate": 715,
+          "sourceName": "Dört Peynirli Ravioli",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Mado Cevizli Ev Baklavası",
+          "category": "Tatlı ve Dondurma",
+          "price": 470,
+          "prevEstimate": 280,
+          "sourceName": "Mado Cevizli Ev Baklavası",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Mado Fıstıklı Dövme Dondurma (120 g)",
+          "category": "Tatlı ve Dondurma",
+          "price": 252,
+          "prevEstimate": 220,
+          "sourceName": "120 Gr Fıstık Dondurma",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Ayran (30 cl)",
+          "category": "İçecekler",
+          "price": 130,
+          "prevEstimate": 130,
+          "sourceName": "Ayran",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Coca-Cola (33 cl)",
+          "category": "İçecekler",
+          "price": 145,
+          "prevEstimate": 145,
+          "sourceName": "Coca-cola (33 Cl.)",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "realSource": {
+        "title": "Migros Yemek — Mado, Bandırma (17 Eylül Mah.)",
+        "url": "https://www.migros.com.tr/yemek/mado-bandirma-17-eylul-mah-st-337c4",
+        "kind": "third_party_platform",
+        "accessedAt": "2026-12-14"
+      },
+      "branchCheck": "mado.com.tr şube listesi: Bandırma'da 2 şube (Liman AVM · 17 Eylül Mah. Gönen Cad. No:2/1; Paşakent Mah.). 17 Eylül Mah.'deki tek şube Liman AVM.",
+      "replacedInSunum": {
+        "since": "2026-12-15",
+        "reason": "M26.2: sunumdaki eski örnek ürünler normal moddaki güncel menüyle değiştirildi (kalıcı silinmedi).",
+        "previousKind": "sample",
+        "items": [
+          {
+            "name": "Maraş Dondurması (2 top)",
+            "category": "Dondurmalar",
+            "price": 160
+          },
+          {
+            "name": "Maraş Dondurması (3 top)",
+            "category": "Dondurmalar",
+            "price": 220
+          },
+          {
+            "name": "Dondurmalı İrmik Helvası",
+            "category": "Dondurmalar",
+            "price": 230
+          },
+          {
+            "name": "Künefe",
+            "category": "Tatlılar",
+            "price": 260
+          },
+          {
+            "name": "Fıstıklı Baklava (porsiyon)",
+            "category": "Tatlılar",
+            "price": 320
+          },
+          {
+            "name": "Sütlaç",
+            "category": "Tatlılar",
+            "price": 150
+          },
+          {
+            "name": "Kazandibi",
+            "category": "Tatlılar",
+            "price": 160
+          },
+          {
+            "name": "Profiterol",
+            "category": "Tatlılar",
+            "price": 190
+          },
+          {
+            "name": "Kaşarlı Tost",
+            "category": "Kahvaltı ve Atıştırmalık",
+            "price": 220
+          },
+          {
+            "name": "Kahvaltı Tabağı",
+            "category": "Kahvaltı ve Atıştırmalık",
+            "price": 420
+          },
+          {
+            "name": "Türk Kahvesi",
+            "category": "İçecekler",
+            "price": 110
+          },
+          {
+            "name": "Çay",
+            "category": "İçecekler",
+            "price": 50
+          },
+          {
+            "name": "Sahlep",
+            "category": "İçecekler",
+            "price": 140
+          },
+          {
+            "name": "Limonata",
+            "category": "İçecekler",
+            "price": 110
+          }
+        ]
+      }
+    },
+    "bnd-liman-avm-bursa-kebap-evi": {
+      "kind": "sample",
+      "sources": [],
+      "items": [
+        {
+          "name": "İskender (1 porsiyon)",
+          "category": "İskender ve Döner",
+          "price": 520
+        },
+        {
+          "name": "İskender (1,5 porsiyon)",
+          "category": "İskender ve Döner",
+          "price": 690
+        },
+        {
+          "name": "Pilav Üstü Döner",
+          "category": "İskender ve Döner",
+          "price": 380
+        },
+        {
+          "name": "Et Döner Dürüm",
+          "category": "İskender ve Döner",
+          "price": 300
+        },
+        {
+          "name": "Tavuk Döner Dürüm",
+          "category": "İskender ve Döner",
+          "price": 200
+        },
+        {
+          "name": "Köfte Porsiyon",
+          "category": "Izgaralar",
+          "price": 400
+        },
+        {
+          "name": "Adana Kebap",
+          "category": "Izgaralar",
+          "price": 450
+        },
+        {
+          "name": "Mercimek Çorbası",
+          "category": "Çorba ve Yanlar",
+          "price": 110
+        },
+        {
+          "name": "Pirinç Pilavı",
+          "category": "Çorba ve Yanlar",
+          "price": 90
+        },
+        {
+          "name": "Çoban Salata",
+          "category": "Çorba ve Yanlar",
+          "price": 110
+        },
+        {
+          "name": "Ayran",
+          "category": "İçecekler",
+          "price": 50
+        },
+        {
+          "name": "Şalgam",
+          "category": "İçecekler",
+          "price": 55
+        },
+        {
+          "name": "Künefe",
+          "category": "Tatlılar",
+          "price": 220
+        },
+        {
+          "name": "Sütlaç",
+          "category": "Tatlılar",
+          "price": 120
+        }
+      ]
+    },
+    "bnd-liman-avm-tavada-tavuk": {
+      "kind": "sample",
+      "sources": [],
+      "items": [
+        {
+          "name": "Tavada Tavuk (Porsiyon)",
+          "category": "Tavuk Yemekleri",
+          "price": 260
+        },
+        {
+          "name": "Kaşarlı Tavada Tavuk",
+          "category": "Tavuk Yemekleri",
+          "price": 300
+        },
+        {
+          "name": "Acılı Tavada Tavuk",
+          "category": "Tavuk Yemekleri",
+          "price": 270
+        },
+        {
+          "name": "Tavuk Sote",
+          "category": "Tavuk Yemekleri",
+          "price": 260
+        },
+        {
+          "name": "Tavuk Şiş Porsiyon",
+          "category": "Tavuk Yemekleri",
+          "price": 320
+        },
+        {
+          "name": "Tavada Tavuk Menü",
+          "category": "Menüler",
+          "price": 320,
+          "description": "Tavada tavuk + pilav + ayran"
+        },
+        {
+          "name": "Tavuklu Pilav",
+          "category": "Pilav ve Çorba",
+          "price": 160
+        },
+        {
+          "name": "Bulgur Pilavı",
+          "category": "Pilav ve Çorba",
+          "price": 80
+        },
+        {
+          "name": "Mercimek Çorbası",
+          "category": "Pilav ve Çorba",
+          "price": 100
+        },
+        {
+          "name": "Mevsim Salata",
+          "category": "Salata",
+          "price": 120
+        },
+        {
+          "name": "Ayran",
+          "category": "İçecekler",
+          "price": 45
+        },
+        {
+          "name": "Kutu İçecek",
+          "category": "İçecekler",
+          "price": 70
+        }
+      ]
+    },
+    "bnd-liman-avm-manti-keyfi": {
+      "kind": "sample",
+      "sources": [],
+      "items": [
+        {
+          "name": "Kayseri Mantısı (porsiyon)",
+          "category": "Mantılar",
+          "price": 290
+        },
+        {
+          "name": "Kayseri Mantısı (1,5 porsiyon)",
+          "category": "Mantılar",
+          "price": 380
+        },
+        {
+          "name": "Kızarmış Mantı",
+          "category": "Mantılar",
+          "price": 300
+        },
+        {
+          "name": "Tereyağlı Mantı",
+          "category": "Mantılar",
+          "price": 310
+        },
+        {
+          "name": "Su Böreği",
+          "category": "Börek ve Gözleme",
+          "price": 180
+        },
+        {
+          "name": "Peynirli Gözleme",
+          "category": "Börek ve Gözleme",
+          "price": 160
+        },
+        {
+          "name": "Patatesli Gözleme",
+          "category": "Börek ve Gözleme",
+          "price": 150
+        },
+        {
+          "name": "Mercimek Çorbası",
+          "category": "Çorbalar",
+          "price": 100
+        },
+        {
+          "name": "Yayla Çorbası",
+          "category": "Çorbalar",
+          "price": 100
+        },
+        {
+          "name": "Ayran",
+          "category": "İçecekler",
+          "price": 45
+        },
+        {
+          "name": "Türk Kahvesi",
+          "category": "İçecekler",
+          "price": 90
+        },
+        {
+          "name": "Çay",
+          "category": "İçecekler",
+          "price": 35
+        },
+        {
+          "name": "Sütlaç",
+          "category": "Tatlılar",
+          "price": 110
+        }
+      ]
+    },
+    "bnd-liman-avm-kumpir-box": {
+      "kind": "sample",
+      "sources": [],
+      "items": [
+        {
+          "name": "Klasik Kumpir",
+          "category": "Kumpirler",
+          "price": 260
+        },
+        {
+          "name": "Bol Malzemeli Kumpir",
+          "category": "Kumpirler",
+          "price": 320
+        },
+        {
+          "name": "Tavuklu Kumpir",
+          "category": "Kumpirler",
+          "price": 330
+        },
+        {
+          "name": "Sucuklu Kumpir",
+          "category": "Kumpirler",
+          "price": 320
+        },
+        {
+          "name": "Vejetaryen Kumpir",
+          "category": "Kumpirler",
+          "price": 270
+        },
+        {
+          "name": "Mini Kumpir",
+          "category": "Kumpirler",
+          "price": 180
+        },
+        {
+          "name": "Meyveli Waffle",
+          "category": "Waffle",
+          "price": 240
+        },
+        {
+          "name": "Çikolatalı Waffle",
+          "category": "Waffle",
+          "price": 220
+        },
+        {
+          "name": "Limonata",
+          "category": "İçecekler",
+          "price": 90
+        },
+        {
+          "name": "Ayran",
+          "category": "İçecekler",
+          "price": 45
+        },
+        {
+          "name": "Kutu İçecek",
+          "category": "İçecekler",
+          "price": 70
+        }
+      ]
+    },
+    "bnd-kurtulus-pide": {
+      "kind": "sample",
+      "sources": [],
+      "items": [
+        {
+          "name": "Lahmacun",
+          "category": "Pide ve Lahmacun",
+          "price": 90
+        },
+        {
+          "name": "Kıymalı Pide",
+          "category": "Pide ve Lahmacun",
+          "price": 230
+        },
+        {
+          "name": "Kaşarlı Pide",
+          "category": "Pide ve Lahmacun",
+          "price": 220
+        },
+        {
+          "name": "Kuşbaşılı Pide",
+          "category": "Pide ve Lahmacun",
+          "price": 300
+        },
+        {
+          "name": "Karışık Pide",
+          "category": "Pide ve Lahmacun",
+          "price": 280
+        },
+        {
+          "name": "Yumurtalı Kaşarlı Pide",
+          "category": "Pide ve Lahmacun",
+          "price": 230
+        },
+        {
+          "name": "Adana Kebap",
+          "category": "Kebaplar",
+          "price": 380
+        },
+        {
+          "name": "Urfa Kebap",
+          "category": "Kebaplar",
+          "price": 380
+        },
+        {
+          "name": "Tavuk Şiş",
+          "category": "Kebaplar",
+          "price": 300
+        },
+        {
+          "name": "Mercimek Çorbası",
+          "category": "Çorba ve Salata",
+          "price": 90
+        },
+        {
+          "name": "Çoban Salata",
+          "category": "Çorba ve Salata",
+          "price": 90
+        },
+        {
+          "name": "Ayran",
+          "category": "İçecekler",
+          "price": 40
+        },
+        {
+          "name": "Şalgam",
+          "category": "İçecekler",
+          "price": 50
+        },
+        {
+          "name": "Künefe",
+          "category": "Tatlılar",
+          "price": 200
+        },
+        {
+          "name": "Sütlaç",
+          "category": "Tatlılar",
+          "price": 100
+        }
+      ]
+    },
+    "bnd-neya-street-food": {
+      "kind": "branch",
+      "sources": [],
+      "items": [
+        {
+          "name": "Neya Burger",
+          "category": "Burgerler",
+          "price": 770,
+          "description": "150 g burger köftesi, şefin sosu, çıtır soğan, cheddar; kajunlu patates kızartması ile",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Neya Burger"
+        },
+        {
+          "name": "Trüf Burger",
+          "category": "Burgerler",
+          "price": 770,
+          "description": "150 g burger köftesi, cheddar, kıtır soğan, trüf sos; kajunlu patates ile",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Trüf Burger"
+        },
+        {
+          "name": "Neya Soslu Chicken Burger",
+          "category": "Burgerler",
+          "price": 645,
+          "description": "220 g tavuk, coleslaw, cheddar, kıtır soğan, Neya sos; kajun patates ile",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Neya Soslu Chicken Burger",
+          "imageKey": "liman-burger__tavuk-burger"
+        },
+        {
+          "name": "Smoked Antrikot Burger",
+          "category": "Burgerler",
+          "price": 860,
+          "description": "150 g burger köftesi, füme antrikot, smoky mayonez, cheddar, soğan halkası; kajun patates ile",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Smoked Antrikot Burger"
+        },
+        {
+          "name": "Mushroom Burger",
+          "category": "Burgerler",
+          "price": 860,
+          "description": "150 g burger köftesi, kaşarlı kremalı mantar sos, cheddar, kıtır soğan; kajunlu patates ile",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Mushroom Burger"
+        },
+        {
+          "name": "Trüflü Mushroom Burger",
+          "category": "Burgerler",
+          "price": 870,
+          "description": "150 g burger köftesi, trüf sos, kaşarlı kremalı mantar sos, cheddar; kajunlu patates ile",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Trüflü Mushroom Burger"
+        },
+        {
+          "name": "Tenders + Patates + Ayran Menü",
+          "category": "Menüler",
+          "price": 670,
+          "description": "210 g tenders, 250 g kajunlu patates, 175 ml ayran",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Tenders + Patates + Ayran Menü"
+        },
+        {
+          "name": "Neya Soslu Chicken Burger + Tenders + Ayran Menü",
+          "category": "Menüler",
+          "price": 870,
+          "description": "Neya soslu chicken burger (kajunlu patates dâhil), 210 g tenders, 175 ml ayran",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Neya Soslu Chicken Burger+ Tenders + Ayran Menü",
+          "imageKey": "liman-burger__menu"
+        },
+        {
+          "name": "Tenders (210 g)",
+          "category": "Atıştırmalıklar",
+          "price": 480,
+          "description": "Çıtır tavuk parçaları, sos ile",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Tenders (210 Gr)"
+        },
+        {
+          "name": "6'lı Soğan Halkası",
+          "category": "Atıştırmalıklar",
+          "price": 260,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "6'lı Soğan Halkası"
+        },
+        {
+          "name": "Kajunlu Patates (250 g)",
+          "category": "Atıştırmalıklar",
+          "price": 300,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Kajunlu Patates (250 Gr)"
+        },
+        {
+          "name": "Ayran (175 ml)",
+          "category": "İçecekler",
+          "price": 50,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Ayran (175 Ml)"
+        },
+        {
+          "name": "Büyük Ayran",
+          "category": "İçecekler",
+          "price": 80,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Büyük Ayran"
+        },
+        {
+          "name": "Coca-Cola (200 ml)",
+          "category": "İçecekler",
+          "price": 95,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Coca Cola (200 Ml)"
+        }
+      ],
+      "replaced": {
+        "since": "2026-12-14",
+        "reason": "M26.1: örnek ürünler işletmenin gerçek menüsüyle uyuşmuyordu; gerçek kaynaklı ürünlerle değiştirildi. Kalıcı silinmedi; geri almak için bu listeyi items alanına taşımak yeterlidir.",
+        "previousKind": "sample",
+        "items": [
+          {
+            "name": "Klasik Burger",
+            "category": "Burgerler",
+            "price": 260
+          },
+          {
+            "name": "Cheeseburger",
+            "category": "Burgerler",
+            "price": 280
+          },
+          {
+            "name": "Double Burger",
+            "category": "Burgerler",
+            "price": 360
+          },
+          {
+            "name": "Tavuk Burger",
+            "category": "Burgerler",
+            "price": 220
+          },
+          {
+            "name": "Çıtır Tavuk Burger",
+            "category": "Burgerler",
+            "price": 240
+          },
+          {
+            "name": "Burger Menü",
+            "category": "Menüler",
+            "price": 340,
+            "description": "Klasik burger + patates + içecek"
+          },
+          {
+            "name": "Tavuk Dürüm",
+            "category": "Dürüm ve Atıştırmalık",
+            "price": 190
+          },
+          {
+            "name": "Patates Kızartması",
+            "category": "Dürüm ve Atıştırmalık",
+            "price": 100
+          },
+          {
+            "name": "Soğan Halkası",
+            "category": "Dürüm ve Atıştırmalık",
+            "price": 110
+          },
+          {
+            "name": "Çıtır Tavuk (6'lı)",
+            "category": "Dürüm ve Atıştırmalık",
+            "price": 170
+          },
+          {
+            "name": "Milkshake",
+            "category": "İçecekler",
+            "price": 140
+          },
+          {
+            "name": "Kutu İçecek",
+            "category": "İçecekler",
+            "price": 70
+          },
+          {
+            "name": "Ayran",
+            "category": "İçecekler",
+            "price": 45
+          }
+        ]
+      },
+      "realSource": {
+        "title": "Migros Yemek — Neya Street Food, Bandırma (Hacı Yusuf Mah.)",
+        "url": "https://www.migros.com.tr/yemek/neya-street-food-bandirma-haci-yusuf-mah-st-32a77",
+        "kind": "third_party_platform",
+        "accessedAt": "2026-12-14"
+      },
+      "branchCheck": "Platformdaki şube adı ve mahalle (Hacı Yusuf Mah.) NEYSEK kaydıyla aynı; işletmenin tek şubesi.",
+      "replacedInSunum": {
+        "since": "2026-12-15",
+        "reason": "M26.2: sunumdaki eski örnek ürünler normal moddaki güncel menüyle değiştirildi (kalıcı silinmedi).",
+        "previousKind": "sample",
+        "items": [
+          {
+            "name": "Klasik Burger",
+            "category": "Burgerler",
+            "price": 260
+          },
+          {
+            "name": "Cheeseburger",
+            "category": "Burgerler",
+            "price": 280
+          },
+          {
+            "name": "Double Burger",
+            "category": "Burgerler",
+            "price": 360
+          },
+          {
+            "name": "Tavuk Burger",
+            "category": "Burgerler",
+            "price": 220
+          },
+          {
+            "name": "Çıtır Tavuk Burger",
+            "category": "Burgerler",
+            "price": 240
+          },
+          {
+            "name": "Burger Menü",
+            "category": "Menüler",
+            "price": 340,
+            "description": "Klasik burger + patates + içecek"
+          },
+          {
+            "name": "Tavuk Dürüm",
+            "category": "Dürüm ve Atıştırmalık",
+            "price": 190
+          },
+          {
+            "name": "Patates Kızartması",
+            "category": "Dürüm ve Atıştırmalık",
+            "price": 100
+          },
+          {
+            "name": "Soğan Halkası",
+            "category": "Dürüm ve Atıştırmalık",
+            "price": 110
+          },
+          {
+            "name": "Çıtır Tavuk (6'lı)",
+            "category": "Dürüm ve Atıştırmalık",
+            "price": 170
+          },
+          {
+            "name": "Milkshake",
+            "category": "İçecekler",
+            "price": 140
+          },
+          {
+            "name": "Kutu İçecek",
+            "category": "İçecekler",
+            "price": 70
+          },
+          {
+            "name": "Ayran",
+            "category": "İçecekler",
+            "price": 45
+          }
+        ]
+      }
+    },
+    "bnd-snack-rice-foods": {
+      "kind": "branch",
+      "sources": [],
+      "items": [
+        {
+          "name": "Kremalı Mantarlı Tavuklu Makarna",
+          "category": "Makarnalar",
+          "price": 435,
+          "description": "120 g tavuk, krema, mantar",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Kremalı Mantarlı Tavuklu Makarna",
+          "imageKey": "makarna-atolyesi__tavuklu-kremali"
+        },
+        {
+          "name": "Kajun Baharatlı Kremalı Mantarlı Tavuklu Makarna",
+          "category": "Makarnalar",
+          "price": 435,
+          "description": "120 g tavuk, kajun baharatı, krema, mantar",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Kajun Baharatlı Kremalı Mantarlı Tavuklu Makarna",
+          "imageKey": "makarna-atolyesi__tavuklu-kremali"
+        },
+        {
+          "name": "Napolitan Soslu Tavuklu Makarna",
+          "category": "Makarnalar",
+          "price": 435,
+          "description": "120 g tavuk, napolitan sos",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Napolitan Soslu Tavuklu Makarna",
+          "imageKey": "makarna-atolyesi__domatesli"
+        },
+        {
+          "name": "Sweet Chili Soslu Tavuklu Makarna",
+          "category": "Makarnalar",
+          "price": 435,
+          "description": "120 g tavuk, sweet chili sos, kapya biber",
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Sweet Chili Soslu Tavuklu Makarna",
+          "imageKey": "makarna-atolyesi__arrabbiata"
+        },
+        {
+          "name": "Kremalı Mantarlı Tavuklu Makarna (Mega Boy)",
+          "category": "Mega Boy Makarnalar",
+          "price": 535,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Kremalı Mantarlı Tavuklu Makarna (Mega Boy)",
+          "imageKey": "makarna-atolyesi__tavuklu-kremali"
+        },
+        {
+          "name": "Kajun Baharatlı Kremalı Mantarlı Tavuklu Makarna (Mega Boy)",
+          "category": "Mega Boy Makarnalar",
+          "price": 535,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Kajun Baharatlı Kremalı Mantarlı Tavuklu Makarna (Mega Boy)",
+          "imageKey": "makarna-atolyesi__tavuklu-kremali"
+        },
+        {
+          "name": "Napolitan Soslu Tavuklu Makarna (Mega Boy)",
+          "category": "Mega Boy Makarnalar",
+          "price": 535,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Napolitan Soslu Tavuklu Makarna (Mega Boy)",
+          "imageKey": "makarna-atolyesi__domatesli"
+        },
+        {
+          "name": "Sweet Chili Soslu Tavuklu Makarna (Mega Boy)",
+          "category": "Mega Boy Makarnalar",
+          "price": 535,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Sweet Chili Soslu Tavuklu Makarna (Mega Boy)",
+          "imageKey": "makarna-atolyesi__arrabbiata"
+        },
+        {
+          "name": "Ayran (20 cl)",
+          "category": "İçecekler",
+          "price": 50,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Ayran (20 Cl.)"
+        },
+        {
+          "name": "Ayran (27 cl)",
+          "category": "İçecekler",
+          "price": 65,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Ayran (27 Cl.)"
+        },
+        {
+          "name": "Su (50 cl)",
+          "category": "İçecekler",
+          "price": 40,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Su (50 Cl.)",
+          "imageKey": "temsili__su"
+        },
+        {
+          "name": "Soda (20 cl)",
+          "category": "İçecekler",
+          "price": 60,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Soda (20 Cl.)"
+        },
+        {
+          "name": "Coca-Cola (33 cl)",
+          "category": "İçecekler",
+          "price": 125,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Coca-Cola (33 Cl.)"
+        },
+        {
+          "name": "Lipton Ice Tea Şeftali (33 cl)",
+          "category": "İçecekler",
+          "price": 125,
+          "priceKind": "delivery",
+          "checkedAt": "2026-12-14",
+          "sourceName": "Lipton Ice Tea Şeftali (33 Cl.)"
+        }
+      ],
+      "replaced": {
+        "since": "2026-12-14",
+        "reason": "M26.1: örnek ürünler işletmenin gerçek menüsüyle uyuşmuyordu; gerçek kaynaklı ürünlerle değiştirildi. Kalıcı silinmedi; geri almak için bu listeyi items alanına taşımak yeterlidir.",
+        "previousKind": "sample",
+        "items": [
+          {
+            "name": "Tavuklu Pilav",
+            "category": "Pilavlar",
+            "price": 160
+          },
+          {
+            "name": "Nohutlu Pilav",
+            "category": "Pilavlar",
+            "price": 120
+          },
+          {
+            "name": "Tavuk Sote Pilav",
+            "category": "Pilavlar",
+            "price": 210
+          },
+          {
+            "name": "Köri Soslu Tavuklu Pilav",
+            "category": "Pilavlar",
+            "price": 230
+          },
+          {
+            "name": "Kremalı Tavuklu Makarna",
+            "category": "Makarnalar",
+            "price": 220
+          },
+          {
+            "name": "Bolonez Soslu Makarna",
+            "category": "Makarnalar",
+            "price": 230
+          },
+          {
+            "name": "Domates Soslu Penne",
+            "category": "Makarnalar",
+            "price": 180
+          },
+          {
+            "name": "Fettuccine Alfredo",
+            "category": "Makarnalar",
+            "price": 240
+          },
+          {
+            "name": "Sebzeli Noodle",
+            "category": "Noodle",
+            "price": 200
+          },
+          {
+            "name": "Tavuklu Noodle",
+            "category": "Noodle",
+            "price": 230
+          },
+          {
+            "name": "Mevsim Salata",
+            "category": "Salata",
+            "price": 110
+          },
+          {
+            "name": "Ayran",
+            "category": "İçecek ve Tatlı",
+            "price": 45
+          },
+          {
+            "name": "Kutu İçecek",
+            "category": "İçecek ve Tatlı",
+            "price": 70
+          },
+          {
+            "name": "Sütlaç",
+            "category": "İçecek ve Tatlı",
+            "price": 100
+          }
+        ]
+      },
+      "realSource": {
+        "title": "Migros Yemek — Snack & Rice Food's, Bandırma (Paşakonak Mah.)",
+        "url": "https://www.migros.com.tr/yemek/snack-rice-foods-bandirma-pasakonak-mah-st-2198d",
+        "kind": "third_party_platform",
+        "accessedAt": "2026-12-14"
+      },
+      "branchCheck": "Platformdaki şube adı ve mahalle (Paşakonak Mah.) NEYSEK kaydıyla aynı; işletmenin tek şubesi.",
+      "replacedInSunum": {
+        "since": "2026-12-15",
+        "reason": "M26.2: sunumdaki eski örnek ürünler normal moddaki güncel menüyle değiştirildi (kalıcı silinmedi).",
+        "previousKind": "sample",
+        "items": [
+          {
+            "name": "Tavuklu Pilav",
+            "category": "Pilavlar",
+            "price": 160
+          },
+          {
+            "name": "Nohutlu Pilav",
+            "category": "Pilavlar",
+            "price": 120
+          },
+          {
+            "name": "Tavuk Sote Pilav",
+            "category": "Pilavlar",
+            "price": 210
+          },
+          {
+            "name": "Köri Soslu Tavuklu Pilav",
+            "category": "Pilavlar",
+            "price": 230
+          },
+          {
+            "name": "Kremalı Tavuklu Makarna",
+            "category": "Makarnalar",
+            "price": 220
+          },
+          {
+            "name": "Bolonez Soslu Makarna",
+            "category": "Makarnalar",
+            "price": 230
+          },
+          {
+            "name": "Domates Soslu Penne",
+            "category": "Makarnalar",
+            "price": 180
+          },
+          {
+            "name": "Fettuccine Alfredo",
+            "category": "Makarnalar",
+            "price": 240
+          },
+          {
+            "name": "Sebzeli Noodle",
+            "category": "Noodle",
+            "price": 200
+          },
+          {
+            "name": "Tavuklu Noodle",
+            "category": "Noodle",
+            "price": 230
+          },
+          {
+            "name": "Mevsim Salata",
+            "category": "Salata",
+            "price": 110
+          },
+          {
+            "name": "Ayran",
+            "category": "İçecek ve Tatlı",
+            "price": 45
+          },
+          {
+            "name": "Kutu İçecek",
+            "category": "İçecek ve Tatlı",
+            "price": 70
+          },
+          {
+            "name": "Sütlaç",
+            "category": "İçecek ve Tatlı",
+            "price": 100
+          }
+        ]
+      }
+    },
+    "bnd-green-cafe": {
+      "kind": "sample",
+      "sources": [],
+      "items": [
+        {
+          "name": "Kaşarlı Tost",
+          "category": "Tost ve Sandviçler",
+          "price": 140
+        },
+        {
+          "name": "Karışık Tost",
+          "category": "Tost ve Sandviçler",
+          "price": 170
+        },
+        {
+          "name": "Sucuklu Tost",
+          "category": "Tost ve Sandviçler",
+          "price": 170
+        },
+        {
+          "name": "Tavuklu Sandviç",
+          "category": "Tost ve Sandviçler",
+          "price": 210
+        },
+        {
+          "name": "Ton Balıklı Sandviç",
+          "category": "Tost ve Sandviçler",
+          "price": 220
+        },
+        {
+          "name": "Avokadolu Sandviç",
+          "category": "Tost ve Sandviçler",
+          "price": 240
+        },
+        {
+          "name": "Sezar Salata",
+          "category": "Salatalar",
+          "price": 230
+        },
+        {
+          "name": "Çay",
+          "category": "Sıcak İçecekler",
+          "price": 35
+        },
+        {
+          "name": "Türk Kahvesi",
+          "category": "Sıcak İçecekler",
+          "price": 80
+        },
+        {
+          "name": "Filtre Kahve",
+          "category": "Sıcak İçecekler",
+          "price": 110
+        },
+        {
+          "name": "Latte",
+          "category": "Sıcak İçecekler",
+          "price": 130
+        },
+        {
+          "name": "Ice Latte",
+          "category": "Soğuk İçecekler",
+          "price": 140
+        },
+        {
+          "name": "Limonata",
+          "category": "Soğuk İçecekler",
+          "price": 100
+        },
+        {
+          "name": "Brownie",
+          "category": "Tatlılar",
+          "price": 130
+        },
+        {
+          "name": "Cheesecake",
+          "category": "Tatlılar",
+          "price": 170
+        }
+      ]
+    },
+    "bnd-albatros-cafe": {
+      "kind": "sample",
+      "sources": [],
+      "items": [
+        {
+          "name": "Serpme Kahvaltı (kişi başı)",
+          "category": "Kahvaltı",
+          "price": 450
+        },
+        {
+          "name": "Kahvaltı Tabağı",
+          "category": "Kahvaltı",
+          "price": 320
+        },
+        {
+          "name": "Menemen",
+          "category": "Kahvaltı",
+          "price": 120,
+          "prevEstimate": 180,
+          "sourceName": "Menemen",
+          "priceKind": "dine_in",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Sucuklu Yumurta",
+          "category": "Kahvaltı",
+          "price": 200
+        },
+        {
+          "name": "Omlet",
+          "category": "Kahvaltı",
+          "price": 100,
+          "prevEstimate": 170,
+          "sourceName": "Omlet",
+          "priceKind": "dine_in",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Kaşarlı Tost",
+          "category": "Tostlar",
+          "price": 150
+        },
+        {
+          "name": "Avokadolu Tost",
+          "category": "Tostlar",
+          "price": 210
+        },
+        {
+          "name": "Çay",
+          "category": "Sıcak İçecekler",
+          "price": 50,
+          "prevEstimate": 35,
+          "sourceName": "Çay",
+          "priceKind": "dine_in",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Türk Kahvesi",
+          "category": "Sıcak İçecekler",
+          "price": 120,
+          "prevEstimate": 90,
+          "sourceName": "Türk Kahvesi",
+          "priceKind": "dine_in",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Latte",
+          "category": "Sıcak İçecekler",
+          "price": 140,
+          "prevEstimate": 140,
+          "sourceName": "Latte",
+          "priceKind": "dine_in",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Americano",
+          "category": "Sıcak İçecekler",
+          "price": 130,
+          "prevEstimate": 120,
+          "sourceName": "Americano",
+          "priceKind": "dine_in",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Limonata",
+          "category": "Soğuk İçecekler",
+          "price": 100,
+          "prevEstimate": 110,
+          "sourceName": "Limonata",
+          "priceKind": "dine_in",
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "name": "Waffle",
+          "category": "Tatlılar",
+          "price": 230
+        },
+        {
+          "name": "San Sebastian",
+          "category": "Tatlılar",
+          "price": 220
+        }
+      ],
+      "note": "İşletmenin sitesi (albocafe.com) 28.11.2026'da açılamadı; menü doğrulanamadı.",
+      "realSource": {
+        "title": "Albatros (Albo) Cafe resmî sitesi (menü)",
+        "url": "https://albocafe.com/",
+        "kind": "official_site",
+        "accessedAt": "2026-12-14"
+      },
+      "branchCheck": "İşletmenin kendi sitesi; adres Haydar Çavuş, Atatürk Cd. No:9 (tek şube)."
+    }
+  }
+}

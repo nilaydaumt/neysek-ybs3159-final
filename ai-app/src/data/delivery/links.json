@@ -1,0 +1,203 @@
+{
+  "_aciklama": "M49 · Restoran ↔ platform eşleştirmeleri. restaurantId = katalogdaki benzersiz işletme kimliği. Yalnız branchVerified=true ve verificationStatus='verified' olan kayıtlar doğrudan şube bağlantısı olarak sunulur; 'listed' kayıtlar 'Platformda ara' olarak görünür. Ayrıntı: docs/M49_TESLIMAT_YONETIMI.md",
+  "links": [
+    {
+      "restaurantId": "bnd-komagene-haydar-cavus",
+      "platformId": "migros-yemek",
+      "restaurantUrl": "https://www.migros.com.tr/yemek/komagene-etsiz-cig-kofte-bandirma-haydar-cavus-mah-st-22c86",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Balıkesir / Bandırma / Haydar Çavuş Mah."
+    },
+    {
+      "restaurantId": "bnd-neya-street-food",
+      "platformId": "migros-yemek",
+      "restaurantUrl": "https://www.migros.com.tr/yemek/neya-street-food-bandirma-haci-yusuf-mah-st-32a77",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Bandırma / Hacı Yusuf Mah."
+    },
+    {
+      "restaurantId": "bnd-snack-rice-foods",
+      "platformId": "migros-yemek",
+      "restaurantUrl": "https://www.migros.com.tr/yemek/snack-rice-foods-bandirma-pasakonak-mah-st-2198d",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Bandırma / Paşakonak Mah."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-baydoner",
+      "platformId": "migros-yemek",
+      "restaurantUrl": "https://www.migros.com.tr/yemek/baydoner-iskender-bandirma-17-eylul-mah-st-1e41e",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Bandırma / 17 Eylül Mah. (Liman AVM'nin mahallesi)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-baydoner",
+      "platformId": "yemeksepeti",
+      "restaurantUrl": null,
+      "deepLink": null,
+      "branchVerified": false,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "listed",
+      "note": "Yemeksepeti Bandırma bölge sayfasında 'Liman AVM Baydöner' adresiyle listeleniyor; doğrudan şube adresi bulunamadı."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-pasaport-pizza",
+      "platformId": "migros-yemek",
+      "restaurantUrl": "https://www.migros.com.tr/yemek/pasaport-pizza-bandirma-17-eylul-mah-st-1c91c",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Bandırma / 17 Eylül Mah."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-mado",
+      "platformId": "migros-yemek",
+      "restaurantUrl": "https://www.migros.com.tr/yemek/mado-bandirma-17-eylul-mah-st-337c4",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Bandırma / 17 Eylül Mah."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-burger-king",
+      "platformId": "tikla-gelsin",
+      "restaurantUrl": "https://www.tiklagelsin.com/restoran/burger-king/bandirma-liman-avm-s-1cf7a6e9",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Burger King (Bandırma Liman AVM)"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-burger-king",
+      "platformId": "getir-yemek",
+      "restaurantUrl": "https://getir.com/yemek/restoran/burger-king-bandirma-onyedi-eylul-mah-bandirma-balikesir/",
+      "deepLink": null,
+      "branchVerified": false,
+      "isActive": false,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "broken",
+      "note": "26.12.2026: adres tarayıcıda açıldı, Uber Eats Trendyol Go'nun genel restoran listesine (tgoyemek.com/restoranlar?ref=getir) yönlendi. Restoran sayfası artık yok."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-burger-king",
+      "platformId": "yemeksepeti",
+      "restaurantUrl": "https://www.yemeksepeti.com/restaurant/hofg/burger-king-hofg",
+      "deepLink": null,
+      "branchVerified": false,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "needs_review",
+      "note": "Eski 'burger-king-bandirma-onyedi-eylul-mah-balikesir' adresi bu sayfaya yönleniyor; sayfa içeriği açılamadı (erişim engeli; aşılmadı). Şube sayfada görülene kadar doğrudan sunulmaz."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-arbys",
+      "platformId": "tikla-gelsin",
+      "restaurantUrl": "https://www.tiklagelsin.com/restoran/arbys/bandirma-liman-avm-s-75802c8a",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Arby's · Bandırma Liman AVM"
+    },
+    {
+      "restaurantId": "bnd-liman-avm-popeyes",
+      "platformId": "migros-yemek",
+      "restaurantUrl": "https://www.migros.com.tr/yemek/popeyes-bandirma-17-eylul-mah-st-1ca03",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "Sayfa açıldı: Popeyes · Bandırma / 17 Eylül Mah."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-popeyes",
+      "platformId": "tikla-gelsin",
+      "restaurantUrl": "https://www.tiklagelsin.com/restoran/popeyes/liman-avm-s-37bcd8d9",
+      "deepLink": null,
+      "branchVerified": false,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "needs_review",
+      "note": "Sayfa açıldı ama başlık yalnız 'Liman AVM' diyor; şehir/adres yazmıyor. Şube kesinleşene kadar doğrudan bağlantı olarak sunulmaz."
+    },
+    {
+      "restaurantId": "bnd-kurtulus-pide",
+      "platformId": "getir-yemek",
+      "restaurantUrl": "https://getir.com/yemek/restoran/kurtulus-pide-lahmacun-kebap-bandirma-pasamescit-mah-bandirma-balikesir/",
+      "deepLink": null,
+      "branchVerified": false,
+      "isActive": false,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "broken",
+      "note": "26.12.2026: adres tarayıcıda açıldı, Uber Eats Trendyol Go'nun genel restoran listesine (tgoyemek.com/restoranlar?ref=getir) yönlendi. Restoran sayfası artık yok."
+    },
+    {
+      "restaurantId": "bnd-kurtulus-pide",
+      "platformId": "yemeksepeti",
+      "restaurantUrl": null,
+      "deepLink": null,
+      "branchVerified": false,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "listed",
+      "note": "Bandırma bölge sayfalarında aynı adla listeleniyor; doğrudan şube adresi bulunamadı."
+    },
+    {
+      "restaurantId": "bnd-green-cafe",
+      "platformId": "yemeksepeti",
+      "restaurantUrl": "https://www.yemeksepeti.com/restaurant/j8bb/green-cafe-bandirma",
+      "deepLink": null,
+      "branchVerified": true,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "verified",
+      "note": "26.12.2026: sayfa tarayıcıda açıldı — 'Green Cafe Bandırma', Saatçiler Cd No:11, Balıkesir."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-bursa-kebap-evi",
+      "platformId": "yemeksepeti",
+      "restaurantUrl": null,
+      "deepLink": null,
+      "branchVerified": false,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "listed",
+      "note": "Yemeksepeti'nin Bandırma bölge sayfasında 'Bursa Kebap Evi' adıyla bir işletme listeleniyor; şube sayfasının adresi bulunamadı, Liman AVM şubesi olduğu görülemedi."
+    },
+    {
+      "restaurantId": "bnd-liman-avm-tavada-tavuk",
+      "platformId": "yemeksepeti",
+      "restaurantUrl": null,
+      "deepLink": null,
+      "branchVerified": false,
+      "isActive": true,
+      "lastVerifiedAt": "2026-12-26",
+      "verificationStatus": "listed",
+      "note": "Yemeksepeti'nin Bandırma bölge sayfasında 'Tavada Tavuk' adıyla bir işletme listeleniyor; şube sayfasının adresi bulunamadı, Liman AVM şubesi olduğu görülemedi."
+    }
+  ]
+}

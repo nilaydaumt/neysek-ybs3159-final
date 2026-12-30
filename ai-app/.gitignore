@@ -1,0 +1,65 @@
+# Bağımlılıklar ve derleme çıktıları (derlenmiş HTML/EXE GitHub'a yüklenmez)
+node_modules
+dist/
+dist-share/
+dist-sunum/
+dist-admin/
+release/
+out/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+
+# Gizli yapılandırma — YALNIZ boş .env.example dosyaları paylaşılır
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Gerçek kullanıcı verisi, veritabanı yedekleri, dışa aktarımlar
+backups/
+yedekler/
+exports/
+private/
+*.sql.gz
+*.dump
+*.backup
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+supabase/.temp/
+server/.cache/
+supabase/.branches/
+
+*.log
+.DS_Store
+Thumbs.db
+
+# Aşama 7: indirilen ham görseller (uygulamaya yalnız küçültülmüş WebP kopyaları girer)
+gorsel-ham/
+
+# Aşama 7.2.2.2: yerel Git — test çıktıları, inceleme paketleri ve kişisel Claude Code ayarları depoya girmez
+test-results/
+playwright-report/
+blob-report/
+e2e/.build/
+NEYSEK_INCELEME/
+NEYSEK_INCELEME.zip
+*.zip
+.claude/settings.local.json
+yedek-*/
+
+# M54 paylaşım: derleme çıktısı, günlükler, indirilen tünel istemcisi ve geçici bağlantı dosyaları
+paylasim/.derleme/
+paylasim/.gunluk/
+paylasim/arac/
+NEYSEK_QR.png
+NEYSEK_LINK.txt

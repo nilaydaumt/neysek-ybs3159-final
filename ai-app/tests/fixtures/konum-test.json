@@ -1,0 +1,10 @@
+{
+  "not": "YALNIZ TEST VERİSİ (Aşama 7.2.8). Bu noktalar gerçek bir kullanıcının konumu değildir; uygulama paketine girmez. Bandırma içindeki noktalar OpenStreetMap'te doğrulanmış genel yerlerdir (üniversite yerleşkesi, ilçe merkezi); diğerleri sınır durumlarını sınamak içindir.",
+  "noktalar": [
+    { "ad": "ilce-merkezi", "lat": 40.3554705, "lon": 27.9697603, "accuracyM": 30, "beklenen": "ok" },
+    { "ad": "universite-yerleskesi", "lat": 40.3351808, "lon": 27.9383839, "accuracyM": 80, "beklenen": "ok" },
+    { "ad": "dusuk-dogruluk", "lat": 40.3554705, "lon": 27.9697603, "accuracyM": 5000, "beklenen": "low_accuracy" },
+    { "ad": "istanbul", "lat": 41.0082, "lon": 28.9784, "accuracyM": 20, "beklenen": "outside" },
+    { "ad": "gecersiz", "lat": 123, "lon": 27.97, "accuracyM": 20, "beklenen": "invalid" }
+  ]
+}

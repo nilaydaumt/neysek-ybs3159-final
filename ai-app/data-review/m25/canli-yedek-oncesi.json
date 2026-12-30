@@ -1,0 +1,80 @@
+{
+ "aciklama": "M25 canlı pasifleştirme ÖNCESİ yedek — NEYSEK Supabase projesi. Yalnız iki hedef ürünün tam satırları ve fiyat kayıtları + genel sayılar/parmak izleri. Gizli bilgi içermez.",
+ "zaman": "2026-12-14T11:27:19.190211+00:00",
+ "sayilar": {
+  "sube": 22,
+  "urun": 279,
+  "fiyat": 279,
+  "marka": 21,
+  "urun_pasif": 0,
+  "urun_mevcut": 279,
+  "urun_yayimli_mevcut": 279
+ },
+ "hedef_urunler": [
+  {
+   "id": "8bcf2d10-f0e5-42b3-b8a6-ca32c5fe6539",
+   "name": "Matea",
+   "slug": "bnd-callia-coffee__matcha-mate-matea",
+   "status": "published",
+   "position": 47,
+   "sube_adi": "Callia Coffee",
+   "allergens": [],
+   "branch_id": "e633d6d5-f87d-4228-9b27-62cb9bc38d65",
+   "diet_tags": [],
+   "source_id": "14988c3c-d01d-49d5-a4f3-5319396634e4",
+   "sube_slug": "bnd-callia-coffee",
+   "created_at": "2026-11-26T13:04:04.83905+00:00",
+   "updated_at": "2026-11-26T13:28:47.09362+00:00",
+   "category_id": "2fa9a2ce-8655-40f7-a13b-6406c5a38c08",
+   "description": null,
+   "is_available": true,
+   "allergen_status": "unknown"
+  },
+  {
+   "id": "91554298-6471-4684-b626-9afef4af0aba",
+   "name": "Compana",
+   "slug": "bnd-palas-kahve__espresso-baz-compana",
+   "status": "published",
+   "position": 29,
+   "sube_adi": "Palas Kahve",
+   "allergens": [],
+   "branch_id": "8e069292-c410-4f49-81c4-71206d5a98f7",
+   "diet_tags": [],
+   "source_id": "b6b6fe54-8c9c-4ce2-92f1-67f85d23d40e",
+   "sube_slug": "bnd-palas-kahve",
+   "created_at": "2026-11-26T13:04:04.83905+00:00",
+   "updated_at": "2026-11-26T13:28:47.09362+00:00",
+   "category_id": "351a7839-8dd3-4a5a-98b2-dca360847091",
+   "description": null,
+   "is_available": true,
+   "allergen_status": "unknown"
+  }
+ ],
+ "fiyat_kayitlari": [
+  {
+   "id": "b2396bf9-7804-435b-9a9a-8e5d0b9b879e",
+   "dish_id": "8bcf2d10-f0e5-42b3-b8a6-ca32c5fe6539",
+   "currency": "TRY",
+   "source_id": "14988c3c-d01d-49d5-a4f3-5319396634e4",
+   "created_at": "2026-11-26T13:04:04.83905+00:00",
+   "observed_at": "2026-11-26T00:00:00+00:00",
+   "price_kurus": 20000,
+   "verified_at": "2026-11-26T00:00:00+00:00",
+   "observed_precision": "day"
+  },
+  {
+   "id": "962a12d1-512c-4d64-ae4c-f02b686b48b2",
+   "dish_id": "91554298-6471-4684-b626-9afef4af0aba",
+   "currency": "TRY",
+   "source_id": "b6b6fe54-8c9c-4ce2-92f1-67f85d23d40e",
+   "created_at": "2026-11-26T13:04:04.83905+00:00",
+   "observed_at": "2026-11-15T00:00:00+00:00",
+   "price_kurus": 21000,
+   "verified_at": "2026-11-26T00:00:00+00:00",
+   "observed_precision": "day"
+  }
+ ],
+ "fiyat_parmak_izi": "46112f6ee12480ccd32bdeeafbcbf576",
+ "diger_urun_parmak_izi": "a8028c3ca69c1c72c1ac3401dc76cec2",
+ "geri_alma": "update public.dishes set is_available = true where id in ('8bcf2d10-f0e5-42b3-b8a6-ca32c5fe6539','91554298-6471-4684-b626-9afef4af0aba') and not is_available;"
+}

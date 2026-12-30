@@ -1,0 +1,283 @@
+:root {
+  --tint: #edf6f3;
+  --action: #185f53;
+  --critical: #a13442;
+  --muted-ink: #52677c;
+  --soft-line: #dfe7ed;
+  --unit: 8px;
+}
+.lookupTrigger,
+.exportCsv,
+.crumbBack,
+.insight,
+.saveNotice,
+.profileNav,
+.lookup h3,
+.match,
+.journey span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.lookupTrigger,
+.exportCsv,
+.crumbBack,
+.insight,
+.match,
+.lookup input {
+  border-radius: var(--unit);
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 600;
+  background: white;
+  border: 1px solid var(--soft-line);
+  padding: 7px 10px;
+}
+.lookupTrigger {
+  margin-left: auto;
+  width: clamp(170px, 21vw, 320px);
+  background: #f6f8fa;
+  color: var(--muted-ink);
+}
+.lookupTrigger kbd {
+  margin-left: auto;
+  font:
+    500 10px Inter,
+    sans-serif;
+  background: white;
+  border: 1px solid var(--soft-line);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.lookupTrigger:hover,
+.exportCsv:hover,
+.match:hover,
+.crumbBack:hover,
+.insight:hover {
+  background: var(--tint);
+  border-color: #a2cdc1;
+}
+.enterprisePortal > dialog {
+  position: fixed;
+  inset: 8vh 0 auto;
+  margin: 0 auto;
+  width: min(620px, 94vw);
+  max-height: 82dvh;
+  border-radius: 16px;
+  padding: 18px;
+  overflow: auto;
+  box-shadow: 0 20px 70px #102a4240;
+}
+.enterprisePortal .lookupProfile {
+  padding: 0;
+  margin: 0;
+}
+.enterprisePortal > dialog > .dialog-heading {
+  position: static;
+  background: white;
+  padding: 0 0 12px;
+}
+.lookup input {
+  width: 100%;
+  font:
+    500 15px Inter,
+    sans-serif;
+  padding: 12px;
+}
+.lookup p,
+.lookup h3 {
+  font-size: 13px;
+  margin: 14px 0 7px;
+  color: var(--muted-ink);
+}
+.lookup h3 {
+  color: var(--action);
+}
+.match {
+  width: 100%;
+  text-align: left;
+  gap: 12px;
+  padding: 10px 8px;
+  border-color: transparent;
+}
+.match b {
+  min-width: 68px;
+}
+.match span {
+  flex: 1;
+  overflow-wrap: anywhere;
+  font-weight: 500;
+}
+.insightRow {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 9px 0;
+  align-items: center;
+}
+.main .insight {
+  border-color: #d3e6e1;
+  color: var(--action);
+  background: #f4faf8;
+  line-height: 1.4;
+  font-size: 12px;
+  text-decoration: none;
+  padding: 6px 10px;
+  text-align: left;
+}
+.main .insight.caution,
+.dirty {
+  color: #90420d;
+  background: #fff4e4;
+  border-color: #f2dabe;
+}
+.main .insight:hover {
+  border-color: currentColor;
+  background: white;
+}
+.insight svg,
+.journey svg,
+.match svg {
+  flex: none;
+}
+.main .profileNav {
+  margin: 0 0 12px;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted-ink);
+  flex-wrap: wrap;
+}
+.profileNav button:nth-last-child(1) {
+  margin-left: auto;
+}
+.main .crumbBack,
+.main .exportCsv {
+  padding: 6px 9px;
+  color: var(--action);
+}
+.journey {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+.journey span {
+  background: #edf4f8;
+  color: var(--muted-ink);
+  font-size: 11px;
+  flex: 1 1 110px;
+  flex-wrap: wrap;
+  padding: 8px;
+  border-radius: 8px;
+}
+.journey b {
+  color: var(--navy);
+  width: 100%;
+  font-size: 12px;
+}
+.main .timeline li time {
+  font-variant-numeric: tabular-nums;
+}
+.timeline li svg {
+  margin-right: 5px;
+  vertical-align: middle;
+  color: var(--action);
+}
+.main .saveNotice,
+.dirty {
+  padding: 9px 12px;
+  border-radius: var(--unit);
+  font-size: 12px;
+}
+.main .saveNotice {
+  position: sticky;
+  bottom: 4px;
+  background: #def6eb;
+  color: #135343;
+  box-shadow: 0 3px 12px #18384716;
+  z-index: 3;
+}
+.main .saveNotice[role='alert'] {
+  background: #ffebef;
+  color: var(--critical);
+}
+.main .saveNotice svg {
+  flex-shrink: 0;
+}
+.dirty {
+  display: block;
+  margin-block: 6px;
+}
+.main .list-pagination {
+  flex-wrap: wrap;
+}
+.main .table-scroll th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #eff5f6;
+}
+.main .table-scroll .numeric {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.main th.numeric button {
+  justify-content: end;
+  margin-left: auto;
+}
+.main .record-section:focus {
+  outline: 2px solid #97c9bc;
+  outline-offset: 2px;
+}
+.main .record-section {
+  scroll-margin-top: 66px;
+}
+.main .subTabs button[aria-pressed='true'],
+.main .switches button[aria-pressed='true'] {
+  color: var(--action);
+  font-weight: 700;
+}
+@media (max-width: 780px) {
+  .topbar .role {
+    display: none;
+  }
+  .lookupTrigger {
+    width: auto;
+  }
+  .lookupTrigger kbd {
+    display: none;
+  }
+  .main .insight {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+  .main .profileNav {
+    gap: 6px;
+  }
+  .main .profileNav span {
+    flex: 1;
+  }
+  .enterprisePortal > dialog {
+    inset: 4vh 0 auto;
+    max-height: 90dvh;
+    padding: 12px;
+  }
+  .main .list-pagination {
+    gap: 6px;
+  }
+}
+@media (max-width: 380px) {
+  .lookupTrigger span {
+    display: none;
+  }
+  .main .journey span {
+    flex-basis: 95px;
+  }
+}
+
+/* Preserve proportional areas and improve label contrast and keyboard targets. */
+.main .tileValue {background: #20364a; color: white; padding: 1px 3px; border-radius: 4px}
+.main .legend button {min-height: 28px; min-width: 24px}
+.main .segmentTrack {height:24px}
+.main .chart-point {width:24px; height:24px}
+.main .stage-bars a {min-height:24px;align-items:center}

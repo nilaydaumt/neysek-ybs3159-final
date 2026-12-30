@@ -1,0 +1,14 @@
+{
+  "name": "neysek-backend",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "description": "NEYSEK? sunucusu (Node.js, dış bağımlılık yok). Uygulama kitaplıklarını ../ai-app/src altından kullanır.",
+  "scripts": {
+    "start": "node src/index.ts",
+    "test": "node --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

@@ -1,0 +1,78 @@
+{
+ "aciklama": "M23 — çiğ köfte görsellerini çeşitlendirmek için ADAY fotoğraflar (Pexels Lisansı: ücretsiz, ticari kullanım ve düzenleme serbest). Adaylar yalnız başlık/açıklama metnine göre seçildi; indirildikten sonra tek tek GÖZLE incelenir (çiğ et izlenimi veren, marka/yazı içeren ya da ürünü yanlış gösteren kullanılmaz). Seçilenler data-review/gorsel-kaynaklari.json dosyasına işlenir. Dürüm, dürüm menü, şiş ve tako için Pexels aramasında uygun aday bulunamadı (docs/GORSEL_M23.md).",
+ "secildi": "2026-12-14",
+ "adaylar": [
+  {
+   "file": "cig-kofte-a.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — sos kaplarıyla çiğ köfte tabağı",
+   "pexelsId": 9181649,
+   "page": "https://www.pexels.com/photo/9181649/",
+   "download": "https://images.pexels.com/photos/9181649/pexels-photo-9181649.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "cig-kofte-b.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — marul üstünde çiğ köfte, desenli tabak",
+   "pexelsId": 6034050,
+   "page": "https://www.pexels.com/photo/6034050/",
+   "download": "https://images.pexels.com/photos/6034050/pexels-photo-6034050.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "cig-kofte-c.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — marul üstünde çiğ köfte, yanında sos",
+   "pexelsId": 32968451,
+   "page": "https://www.pexels.com/photo/32968451/",
+   "download": "https://images.pexels.com/photos/32968451/pexels-photo-32968451.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "cig-kofte-d.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — beyaz tabakta çiğ köfte, yeşillik",
+   "pexelsId": 32986453,
+   "page": "https://www.pexels.com/photo/32986453/",
+   "download": "https://images.pexels.com/photos/32986453/pexels-photo-32986453.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "cig-kofte-e.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — marul, limon ve yeşillikli çiğ köfte tabakları",
+   "pexelsId": 29838484,
+   "page": "https://www.pexels.com/photo/29838484/",
+   "download": "https://images.pexels.com/photos/29838484/pexels-photo-29838484.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "cig-kofte-f.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — koyu zeminde marul, maydanoz ve limonlu çiğ köfte",
+   "pexelsId": 29838501,
+   "page": "https://www.pexels.com/photo/29838501/",
+   "download": "https://images.pexels.com/photos/29838501/pexels-photo-29838501.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "cig-kofte-g.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — işlemeli tepside çiğ köfte",
+   "pexelsId": 37012447,
+   "page": "https://www.pexels.com/photo/37012447/",
+   "download": "https://images.pexels.com/photos/37012447/pexels-photo-37012447.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "cig-kofte-h.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — taze naneli çiğ köfte, yakın çekim",
+   "pexelsId": 38947751,
+   "page": "https://www.pexels.com/photo/38947751/",
+   "download": "https://images.pexels.com/photos/38947751/pexels-photo-38947751.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "cig-kofte-i.jpg",
+   "icin": "Çiğ köfte porsiyon / tabak / işletme kapağı — çiğ köfte, yeşillik ve ayran (menü adayı)",
+   "pexelsId": 28536526,
+   "page": "https://www.pexels.com/photo/28536526/",
+   "download": "https://images.pexels.com/photos/28536526/pexels-photo-28536526.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  }
+ ]
+}

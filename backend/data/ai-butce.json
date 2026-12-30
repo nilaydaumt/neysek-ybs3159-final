@@ -1,0 +1,9 @@
+{
+  "_aciklama": "M38 · Yapay zekâ bütçe ayarları. GİZLİ BİLGİ İÇERMEZ (API anahtarı yalnız server/.env içindedir). Kredi yenilendiğinde creditExpiresAt değerini Console > Billing sayfasındaki yeni bitiş tarihiyle güncelleyin; tarih değişince toplam sayaç sıfırlanır. Değişiklikten sonra sunucuyu yeniden başlatın.",
+  "model": "claude-haiku-5-5",
+  "creditUsd": 100,
+  "reserveUsd": 10,
+  "totalBudgetUsd": 90,
+  "perUserMonthlyUsd": 3,
+  "creditExpiresAt": "2027-01-08T00:36:00+03:00"
+}

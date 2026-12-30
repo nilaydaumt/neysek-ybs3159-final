@@ -1,0 +1,120 @@
+{
+ "toplam": 530,
+ "restoranIci": 282,
+ "paketServis": 89,
+ "tahmini": 159,
+ "isletme": {
+  "Palas Kahve": {
+   "restoranIci": 124,
+   "paketServis": 0,
+   "tahmini": 0
+  },
+  "Callia Coffee": {
+   "restoranIci": 151,
+   "paketServis": 0,
+   "tahmini": 0
+  },
+  "Burger King (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 20,
+   "tahmini": 0
+  },
+  "Popeyes (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 11,
+   "tahmini": 3
+  },
+  "Arby's (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 16,
+   "tahmini": 1
+  },
+  "Baydöner (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 13
+  },
+  "Pasaport Pizza (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 19
+  },
+  "Komagene (Haydar Çavuş)": {
+   "restoranIci": 0,
+   "paketServis": 2,
+   "tahmini": 6
+  },
+  "Terra Pizza (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 16
+  },
+  "Tatlıses Çiğ Köfte (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 11
+  },
+  "Mado (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 12,
+   "tahmini": 3
+  },
+  "Bursa Kebap Evi (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 14
+  },
+  "Tavada Tavuk (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 12
+  },
+  "Mantı Keyfi (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 13
+  },
+  "Kumpir Box (Liman AVM)": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 11
+  },
+  "Kurtuluş Pide & Lahmacun & Kebap": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 15
+  },
+  "Neya Street Food": {
+   "restoranIci": 0,
+   "paketServis": 14,
+   "tahmini": 0
+  },
+  "Snack & Rice Food's": {
+   "restoranIci": 0,
+   "paketServis": 14,
+   "tahmini": 0
+  },
+  "Green Cafe Bandırma": {
+   "restoranIci": 0,
+   "paketServis": 0,
+   "tahmini": 15
+  },
+  "Albatros (Albo) Cafe": {
+   "restoranIci": 7,
+   "paketServis": 0,
+   "tahmini": 7
+  }
+ },
+ "oran": {
+  "gercek": 70,
+  "restoranIci": 53.2,
+  "paketServis": 16.8
+ },
+ "once": {
+  "toplam": 529,
+  "restoranIci": 275,
+  "paketServis": 0,
+  "tahmini": 254,
+  "gercekOran": 52
+ }
+}

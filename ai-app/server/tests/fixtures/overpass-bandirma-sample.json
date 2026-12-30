@@ -1,0 +1,239 @@
+{
+ "_note": "GERÇEK OpenStreetMap verisinden 15 öğelik örnek (Bandırma, Overpass, OSM tabanı 2026-11-25T22:17Z). Yalnız test içindir; uygulamaya veri olarak gömülmez. © OpenStreetMap katkıda bulunanlar, ODbL 1.0 — https://www.openstreetmap.org/copyright",
+ "elements": [
+  {
+   "type": "node",
+   "id": 3000013556,
+   "lat": 40.3029059,
+   "lon": 27.8372944,
+   "tags": {
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12882929064,
+   "lat": 40.2843206,
+   "lon": 27.8233682,
+   "tags": {
+    "amenity": "cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10009947665,
+   "lat": 40.3602742,
+   "lon": 27.9765776,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "76/A",
+    "addr:neighbourhood": "Hacı Yusuf Mahallesi",
+    "addr:street": "Sahil Sokağı",
+    "amenity": "restaurant",
+    "cuisine": "fish",
+    "name": "ByBalık Lokantası",
+    "opening_hours": "Mo-Su 00:00-01:30, 11:00-00:00"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11223505262,
+   "lat": 40.3464405,
+   "lon": 27.9464808,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "8/A",
+    "addr:neighbourhood": "Paşakent Mahallesi",
+    "addr:street": "Şehit Ayhan Özay Caddesi",
+    "amenity": "cafe",
+    "name": "Mum Cafe",
+    "opening_hours": "Mo-Su 08:30-00:00"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13096916124,
+   "lat": 40.3534063,
+   "lon": 27.9696857,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "2/A",
+    "addr:neighbourhood": "Haydar Çavuş Mahallesi",
+    "addr:street": "Haydar Çavuş Sokağı",
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "opening_hours": "Mo-Su 08:30-23:30"
+   }
+  },
+  {
+   "type": "way",
+   "id": 280424547,
+   "center": {
+    "lat": 40.3548878,
+    "lon": 27.9692772
+   },
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "15",
+    "addr:neighbourhood": "Haydar Çavuş Mahallesi",
+    "addr:street": "Cumhuriyet Caddesi",
+    "amenity": "restaurant",
+    "brand": "Happy Moon's",
+    "name": "Happy Moon's Bandırma"
+   }
+  },
+  {
+   "type": "way",
+   "id": 280424548,
+   "center": {
+    "lat": 40.3545121,
+    "lon": 27.9691526
+   },
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "11",
+    "addr:neighbourhood": "Haydar Çavuş Mahallesi",
+    "addr:street": "Cumhuriyet Caddesi",
+    "amenity": "restaurant",
+    "name": "Kristal Cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11230818192,
+   "lat": 40.3535686,
+   "lon": 27.9704659,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "37/A",
+    "addr:neighbourhood": "Haydar Çavuş Mahallesi",
+    "addr:street": "İsmet İnönü Caddesi",
+    "amenity": "cafe",
+    "brand": "Gloria Jean's",
+    "cuisine": "coffee_shop",
+    "name": "Gloria Jean's"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12504380699,
+   "lat": 40.3436384,
+   "lon": 27.9515154,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "6/A",
+    "addr:neighbourhood": "Paşakent Mahallesi",
+    "addr:street": "17026 Sokak",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Lobi Coffee Roasting"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12986161452,
+   "lat": 40.2850475,
+   "lon": 28.046235,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:neighbourhood": "Doğruca Mahallesi",
+    "addr:street": "Bandırma-Balıkesir Karayolu Caddesi",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "On On Kafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9828851311,
+   "lat": 40.3557749,
+   "lon": 27.9703396,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "24/A",
+    "addr:neighbourhood": "Hacı Yusuf Mahallesi",
+    "addr:street": "Cumhuriyet Caddesi",
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "cuisine": "pizza",
+    "name": "Domino's"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11329677792,
+   "lat": 40.3474968,
+   "lon": 27.9771617,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "100/A",
+    "addr:neighbourhood": "17 Eylül Mahallesi",
+    "addr:street": "Atatürk Caddesi",
+    "amenity": "fast_food",
+    "brand": "Little Caesars",
+    "cuisine": "pizza",
+    "name": "Little Caesars"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11446682545,
+   "lat": 40.3496493,
+   "lon": 27.969046,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "33/1",
+    "addr:neighbourhood": "Dere Mahallesi",
+    "addr:street": "Ordu Caddesi",
+    "amenity": "fast_food",
+    "cuisine": "burger",
+    "name": "Karlahan Burger"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2840935688,
+   "lat": 40.3550473,
+   "lon": 27.9716117,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "16/B",
+    "addr:neighbourhood": "Hacı Yusuf Mahallesi",
+    "addr:street": "12003 Sokak",
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "name": "Fish Club"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9848685141,
+   "lat": 40.3476884,
+   "lon": 28.007066,
+   "tags": {
+    "addr:city": "Balıkesir",
+    "addr:district": "Bandırma",
+    "addr:housenumber": "13/D",
+    "addr:neighbourhood": "Kayacık Mahallesi",
+    "addr:street": "14019 Sokak",
+    "amenity": "restaurant",
+    "cuisine": "turkish",
+    "name": "Sefertası Yemek"
+   }
+  }
+ ]
+}

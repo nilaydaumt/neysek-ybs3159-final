@@ -1,0 +1,423 @@
+/* ───────── M39–M42 · Mobil arayüz revizyonları ─────────
+   M39 yapay zekâ izin kartı · M40 Keşfet sadeleştirme + yemek detayı · M41 restoran detayı · M42 canlı şifre kuralları.
+   Yeni renk ya da yazı tipi yok; mevcut değişkenler (--green, --orange, --cream, --navy, --slate) kullanılır. */
+
+/* ── M39 · izin kartı ── */
+.ai-consent__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ai-consent__head svg {
+  flex: none;
+}
+.ai-consent__head b {
+  font-size: 15.5px;
+  line-height: 1.25;
+}
+.ai-consent p {
+  margin: 8px 0 12px;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.ai-consent__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.ai-consent__row .btn {
+  width: 100%;
+  min-height: 44px;
+  padding-inline: 8px;
+  justify-content: center;
+  white-space: nowrap;
+}
+.ai-consent__more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+  min-height: 40px;
+  margin: 4px 0 -8px;
+  font-size: 13px;
+  color: var(--green-700, #1C5448);
+}
+
+/* ── M40.1 · Keşfet: fiyat işareti bilgisi ── */
+.dx-chip--info {
+  gap: 5px;
+  padding: 0 12px;
+  min-width: 44px;
+  justify-content: center;
+}
+.dx-chip--info svg {
+  color: var(--slate);
+}
+.dx-chip--info .est-mark {
+  margin: 0;
+  font-size: 13px;
+}
+.dx-chip--info.is-on .est-mark {
+  color: #fff;
+}
+.dx-legend:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 0 2px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--hm-card, #FFFDF8);
+  box-shadow: inset 0 0 0 1px rgba(32, 54, 74, .08);
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--slate);
+}
+.dx-legend p {
+  margin: 0;
+}
+.osm-attr {
+  font-size: 12px;
+  text-align: center;
+}
+
+/* ── M40.2 · yemek detayı ── */
+.dd__hero {
+  height: min(74vw, 330px);
+}
+.dd__hero::after,
+.vd .detail__hero::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 96px;
+  background: linear-gradient(180deg, rgba(16, 49, 42, 0), rgba(16, 49, 42, .28));
+  pointer-events: none;
+}
+.dd__sheet {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 20px;
+}
+.dd__venue {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  min-height: 34px;
+  padding: 0 10px 0 9px;
+  margin-bottom: 8px;
+  border-radius: 999px;
+  background: var(--green-50, #E7EFEB);
+  color: var(--green-700, #1C5448);
+  font-size: 13px;
+  font-weight: 600;
+}
+.dd__venue span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dd__venue svg {
+  flex: none;
+}
+.dd__name,
+.vd__name {
+  margin: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.15;
+}
+.dd__price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 10px;
+}
+.dd__price {
+  font-size: clamp(28px, 8.6vw, 34px);
+  line-height: 1;
+  font-weight: 700;
+  color: var(--green-700, #1C5448);
+}
+.dd__price .est-mark {
+  font-size: .7em;
+}
+.dd__price-note {
+  margin: 6px 0 0;
+  line-height: 1.4;
+}
+.dd__desc {
+  margin: 14px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--navy);
+  overflow-wrap: anywhere;
+}
+.dd__info {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: inset 0 0 0 1px rgba(32, 54, 74, .07);
+}
+.dd__info-ic {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: var(--green-50);
+  color: var(--green);
+}
+.dd__info b {
+  display: block;
+  font-size: 14px;
+  color: var(--navy);
+}
+.dd__info p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--slate);
+}
+.dd__info .dd__warn {
+  margin-top: 6px;
+  color: var(--orange-700, #A85A12);
+  font-weight: 600;
+}
+.dd__cta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+.dd__cta .btn {
+  width: 100%;
+  justify-content: center;
+  min-height: 50px;
+}
+.dd__foot {
+  margin: 12px 0 0;
+  text-align: center;
+}
+
+/* ── M41 · restoran detayı ── */
+.vd__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 8px;
+  min-width: 0;
+}
+.vd__cat {
+  font-size: 14px;
+  color: var(--slate);
+  overflow-wrap: anywhere;
+}
+.vd .vinfo {
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 10px 12px;
+}
+.vd .vinfo li {
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.vd .vinfo li > span:last-child {
+  overflow-wrap: anywhere;
+}
+.vd .vinfo__ic {
+  width: 28px;
+  height: 28px;
+}
+.vd-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+.vd-cta__main {
+  width: 100%;
+  min-height: 48px;
+  justify-content: center;
+}
+.vd-cta__row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 6px;
+}
+.vd-act {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 60px;
+  padding: 7px 2px;
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: inset 0 0 0 1px rgba(32, 54, 74, .1);
+  color: var(--navy);
+  font: 600 11.5px/1.15 var(--font-ui, inherit);
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease, transform .15s ease;
+}
+.vd-act svg {
+  flex: none;
+  color: var(--green);
+}
+.vd-act span {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.vd-act:active {
+  transform: scale(.97);
+}
+.vd-act.is-on {
+  background: var(--green-50, #E7EFEB);
+  box-shadow: inset 0 0 0 1.5px var(--green);
+  color: var(--green-700, #1C5448);
+}
+.vd-anchor {
+  height: 0;
+  scroll-margin-top: calc(64px + var(--safe-t, 0px));
+}
+.vd .section-head {
+  margin-top: 18px;
+}
+.vd .rep-note {
+  margin-top: 4px;
+  align-items: center;
+  font-size: 12px;
+}
+.vd-cats-wrap {
+  margin: 8px 0 10px;
+}
+.vd-budget-note {
+  margin: 0 0 10px;
+}
+/* Menü görselleri daha belirgin (92 → 104 px); oran ve hizalar korunur */
+.vd .mi2 {
+  grid-template-columns: 104px 1fr;
+}
+.vd .mi2__media,
+.vd .mi2__img {
+  width: 104px;
+}
+.vd .mi2__img {
+  height: 104px;
+  border-radius: 16px;
+}
+.vd .mi2__top h3 {
+  overflow-wrap: anywhere;
+}
+.vd-pick {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.vd-pick li + li {
+  border-top: 1px solid var(--line, rgba(32, 54, 74, .1));
+}
+.vd-pick button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 2px;
+  text-align: left;
+  font-size: 14.5px;
+  color: var(--navy);
+}
+.vd-pick button span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.vd-pick button b {
+  flex: none;
+  color: var(--green-700, #1C5448);
+}
+@media (max-width: 340px) {
+  .vd-act {
+    font-size: 10.5px;
+  }
+  .vd .mi2 {
+    grid-template-columns: 92px 1fr;
+  }
+  .vd .mi2__media,
+  .vd .mi2__img {
+    width: 92px;
+  }
+  .vd .mi2__img {
+    height: 92px;
+  }
+}
+
+/* ── M42 · canlı şifre kuralları: nötr → yeşil tik / kırmızı çarpı (yer değiştirmez) ── */
+.pw-rules li {
+  transition: background-color .18s ease, color .18s ease, box-shadow .18s ease;
+}
+.pw-rules__mark {
+  position: relative;
+  flex: none;
+  transition: background-color .18s ease, box-shadow .18s ease;
+}
+.pw-rules__mark svg {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  opacity: 0;
+  transform: scale(.5);
+  transition: opacity .16s ease, transform .16s cubic-bezier(.2, .8, .2, 1);
+}
+.pw-rules li.is-ok .pw-rules__mark svg:first-child,
+.pw-rules li.is-bad .pw-rules__mark svg:last-child {
+  opacity: 1;
+  transform: none;
+}
+.pw-rules li.is-bad {
+  background: #FBE9E7;
+  color: #A1261C;
+}
+.pw-rules li.is-bad .pw-rules__mark {
+  background: #C7372B;
+  box-shadow: none;
+}
+.ob .pw-rules li.is-bad {
+  background: rgba(232, 96, 80, .18);
+  color: #FFD3CC;
+  box-shadow: inset 0 0 0 1px rgba(240, 120, 104, .55);
+}
+.ob .pw-rules li.is-bad .pw-rules__mark {
+  background: #E2574A;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pw-rules li,
+  .pw-rules__mark,
+  .pw-rules__mark svg,
+  .vd-act {
+    transition: none;
+  }
+}
+.ob .pw-rules__mark {
+  box-shadow: inset 0 0 0 1.5px rgba(247, 244, 236, .38);
+}
+.ob .pw-rules li.is-ok .pw-rules__mark {
+  background: #2F9467;
+  box-shadow: none;
+}

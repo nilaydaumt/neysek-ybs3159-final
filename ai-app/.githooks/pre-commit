@@ -1,0 +1,6 @@
+#!/bin/sh
+# NEYSEK: commit'e eklenen dosyalarda gizli bilgi taraması. Etkinleştirme: npm install (veya git config core.hooksPath .githooks)
+node scripts/check-secrets.mjs --staged || {
+  echo "Commit durduruldu: gizli bilgi bulundu. Ayrıntılar: docs/GUVENLIK.md"
+  exit 1
+}

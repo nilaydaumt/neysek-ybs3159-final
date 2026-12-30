@@ -1,0 +1,17 @@
+# Her push ve PR'da: gizli bilgi taraması + backend güvenlik testleri (bağımlılık kurulumu gerekmez).
+name: guvenlik
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  guvenlik:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check-secrets.mjs
+      - run: node --test server/tests/*.test.ts

@@ -1,0 +1,214 @@
+{
+ "aciklama": "M16.1 — eksik ürün görselleri için ADAY fotoğraflar (Pexels Lisansı: ücretsiz, ticari kullanım ve düzenleme serbest). Adaylar yalnız başlık/açıklama metnine göre seçildi; indirildikten sonra tek tek GÖZLE incelenir, uygun olmayan kullanılmaz. Seçilenler data-review/gorsel-kaynaklari.json dosyasına işlenir.",
+ "secildi": "2026-12-08",
+ "adaylar": [
+  {
+   "file": "sarimsakli-ekmek-a.jpg",
+   "icin": "Sarımsaklı Ekmek (Terra Pizza)",
+   "pexelsId": 13062441,
+   "page": "https://www.pexels.com/photo/13062441/",
+   "download": "https://images.pexels.com/photos/13062441/pexels-photo-13062441.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "sarimsakli-ekmek-b.jpg",
+   "icin": "Sarımsaklı Ekmek (Terra Pizza)",
+   "pexelsId": 26838687,
+   "page": "https://www.pexels.com/photo/26838687/",
+   "download": "https://images.pexels.com/photos/26838687/pexels-photo-26838687.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "sarimsakli-ekmek-c.jpg",
+   "icin": "Sarımsaklı Ekmek (Terra Pizza)",
+   "pexelsId": 10067617,
+   "page": "https://www.pexels.com/photo/10067617/",
+   "download": "https://images.pexels.com/photos/10067617/pexels-photo-10067617.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "bulgur-pilavi-a.jpg",
+   "icin": "Bulgur Pilavı (Tavada Tavuk)",
+   "pexelsId": 35578778,
+   "page": "https://www.pexels.com/photo/35578778/",
+   "download": "https://images.pexels.com/photos/35578778/pexels-photo-35578778.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "bulgur-pilavi-b.jpg",
+   "icin": "Bulgur Pilavı (Tavada Tavuk)",
+   "pexelsId": 20476111,
+   "page": "https://www.pexels.com/photo/20476111/",
+   "download": "https://images.pexels.com/photos/20476111/pexels-photo-20476111.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "yogurt-a.jpg",
+   "icin": "Yoğurt 150 g (Baydöner)",
+   "pexelsId": 10809258,
+   "page": "https://www.pexels.com/photo/10809258/",
+   "download": "https://images.pexels.com/photos/10809258/pexels-photo-10809258.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "yogurt-b.jpg",
+   "icin": "Yoğurt 150 g (Baydöner)",
+   "pexelsId": 10809260,
+   "page": "https://www.pexels.com/photo/10809260/",
+   "download": "https://images.pexels.com/photos/10809260/pexels-photo-10809260.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "yogurt-c.jpg",
+   "icin": "Yoğurt 150 g (Baydöner)",
+   "pexelsId": 10809221,
+   "page": "https://www.pexels.com/photo/10809221/",
+   "download": "https://images.pexels.com/photos/10809221/pexels-photo-10809221.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "tirnak-pide-a.jpg",
+   "icin": "Tırnak Pide (Baydöner)",
+   "pexelsId": 6034086,
+   "page": "https://www.pexels.com/photo/6034086/",
+   "download": "https://images.pexels.com/photos/6034086/pexels-photo-6034086.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "tirnak-pide-b.jpg",
+   "icin": "Tırnak Pide (Baydöner)",
+   "pexelsId": 36934451,
+   "page": "https://www.pexels.com/photo/36934451/",
+   "download": "https://images.pexels.com/photos/36934451/pexels-photo-36934451.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "tirnak-pide-c.jpg",
+   "icin": "Tırnak Pide (Baydöner)",
+   "pexelsId": 20645732,
+   "page": "https://www.pexels.com/photo/20645732/",
+   "download": "https://images.pexels.com/photos/20645732/pexels-photo-20645732.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "affogato-a.jpg",
+   "icin": "Affogato (Callia Coffee)",
+   "pexelsId": 12914800,
+   "page": "https://www.pexels.com/photo/12914800/",
+   "download": "https://images.pexels.com/photos/12914800/pexels-photo-12914800.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "affogato-b.jpg",
+   "icin": "Affogato (Callia Coffee)",
+   "pexelsId": 36579971,
+   "page": "https://www.pexels.com/photo/36579971/",
+   "download": "https://images.pexels.com/photos/36579971/pexels-photo-36579971.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "affogato-c.jpg",
+   "icin": "Affogato (Callia Coffee)",
+   "pexelsId": 32972513,
+   "page": "https://www.pexels.com/photo/32972513/",
+   "download": "https://images.pexels.com/photos/32972513/pexels-photo-32972513.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "pirinc-pilavi-a.jpg",
+   "icin": "Pirinç Pilavı (Bursa Kebap Evi)",
+   "pexelsId": 8923092,
+   "page": "https://www.pexels.com/photo/8923092/",
+   "download": "https://images.pexels.com/photos/8923092/pexels-photo-8923092.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "pirinc-pilavi-b.jpg",
+   "icin": "Pirinç Pilavı (Bursa Kebap Evi)",
+   "pexelsId": 14518996,
+   "page": "https://www.pexels.com/photo/14518996/",
+   "download": "https://images.pexels.com/photos/14518996/pexels-photo-14518996.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "pirinc-pilavi-c.jpg",
+   "icin": "Pirinç Pilavı (Bursa Kebap Evi)",
+   "pexelsId": 39983844,
+   "page": "https://www.pexels.com/photo/39983844/",
+   "download": "https://images.pexels.com/photos/39983844/pexels-photo-39983844.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "pizza-menu-a.jpg",
+   "icin": "Combo / Şampiyon / Çocuk Menü (Terra Pizza, Pasaport Pizza): parça pizza + patates + içecek",
+   "pexelsId": 35181407,
+   "page": "https://www.pexels.com/photo/35181407/",
+   "download": "https://images.pexels.com/photos/35181407/pexels-photo-35181407.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "pizza-menu-b.jpg",
+   "icin": "Combo / Şampiyon / Çocuk Menü (Terra Pizza, Pasaport Pizza): parça pizza + patates + içecek",
+   "pexelsId": 845808,
+   "page": "https://www.pexels.com/photo/845808/",
+   "download": "https://images.pexels.com/photos/845808/pexels-photo-845808.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "pizza-menu-c.jpg",
+   "icin": "Combo / Şampiyon / Çocuk Menü (Terra Pizza, Pasaport Pizza): parça pizza + patates + içecek",
+   "pexelsId": 20313061,
+   "page": "https://www.pexels.com/photo/20313061/",
+   "download": "https://images.pexels.com/photos/20313061/pexels-photo-20313061.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "beyaz-sicak-cikolata-a.jpg",
+   "icin": "Beyaz Çikolata (Callia), Beyaz Sıcak Çikolata (Palas)",
+   "pexelsId": 10002425,
+   "page": "https://www.pexels.com/photo/10002425/",
+   "download": "https://images.pexels.com/photos/10002425/pexels-photo-10002425.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "beyaz-sicak-cikolata-b.jpg",
+   "icin": "Beyaz Çikolata (Callia), Beyaz Sıcak Çikolata (Palas)",
+   "pexelsId": 3427713,
+   "page": "https://www.pexels.com/photo/3427713/",
+   "download": "https://images.pexels.com/photos/3427713/pexels-photo-3427713.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "beyaz-sicak-cikolata-c.jpg",
+   "icin": "Beyaz Çikolata (Callia), Beyaz Sıcak Çikolata (Palas)",
+   "pexelsId": 7451870,
+   "page": "https://www.pexels.com/photo/7451870/",
+   "download": "https://images.pexels.com/photos/7451870/pexels-photo-7451870.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "yayla-corbasi-a.jpg",
+   "icin": "Yayla Çorbası (Mantı Keyfi)",
+   "pexelsId": 4870486,
+   "page": "https://www.pexels.com/photo/4870486/",
+   "download": "https://images.pexels.com/photos/4870486/pexels-photo-4870486.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "yayla-corbasi-b.jpg",
+   "icin": "Yayla Çorbası (Mantı Keyfi)",
+   "pexelsId": 19193024,
+   "page": "https://www.pexels.com/photo/19193024/",
+   "download": "https://images.pexels.com/photos/19193024/pexels-photo-19193024.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  },
+  {
+   "file": "pilav-ustu-doner-a.jpg",
+   "icin": "Pilav Üstü Döner (Bursa Kebap Evi)",
+   "pexelsId": 29306504,
+   "page": "https://www.pexels.com/photo/29306504/",
+   "download": "https://images.pexels.com/photos/29306504/pexels-photo-29306504.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "license": "Pexels Lisansı (https://www.pexels.com/license/)"
+  }
+ ]
+}

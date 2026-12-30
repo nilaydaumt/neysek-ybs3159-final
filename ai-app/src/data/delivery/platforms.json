@@ -1,0 +1,97 @@
+{
+  "_aciklama": "M49 · Yemek sipariş platformları kataloğu. Arayüz bu dosyadan üretilir; yeni platform eklemek için kod değişmez. Ayrıntı: docs/M49_TESLIMAT_YONETIMI.md",
+  "platforms": [
+    {
+      "id": "yemeksepeti",
+      "name": "Yemeksepeti",
+      "kind": "marketplace",
+      "logo": null,
+      "brandColor": "#FA0050",
+      "webUrl": "https://www.yemeksepeti.com/",
+      "appLinks": {
+        "ios": null,
+        "android": null,
+        "universal": true
+      },
+      "isActive": true,
+      "sortOrder": 10,
+      "allowedDomains": [
+        "yemeksepeti.com"
+      ]
+    },
+    {
+      "id": "trendyol-yemek",
+      "name": "Uber Eats Trendyol Go",
+      "kind": "marketplace",
+      "logo": null,
+      "brandColor": "#F27A1A",
+      "webUrl": "https://tgoyemek.com/",
+      "appLinks": {
+        "ios": null,
+        "android": null,
+        "universal": true
+      },
+      "isActive": false,
+      "sortOrder": 20,
+      "allowedDomains": [
+        "tgoyemek.com"
+      ],
+      "note": "27.12.2026: kullanıcı isteğiyle listeden kaldırıldı (pasif). Kayıt silinmedi."
+    },
+    {
+      "id": "getir-yemek",
+      "name": "Getir Yemek",
+      "kind": "marketplace",
+      "logo": null,
+      "brandColor": "#5D3EBC",
+      "webUrl": "https://getir.com/yemek/",
+      "appLinks": {
+        "ios": null,
+        "android": null,
+        "universal": true
+      },
+      "isActive": true,
+      "sortOrder": 30,
+      "allowedDomains": [
+        "getir.com"
+      ],
+      "note": "27.12.2026: kullanıcı isteğiyle yeniden etkin; yalnız platformun GENEL sayfası sunulur (restoran bağlantıları pasif kalır). 26.12.2026 kontrolünde getir.com/yemek adresi tgoyemek.com'a yönleniyordu; 27.12'de adrese erişilemedi, yeniden doğrulanamadı."
+    },
+    {
+      "id": "migros-yemek",
+      "name": "Migros Yemek",
+      "kind": "marketplace",
+      "logo": null,
+      "brandColor": "#FF7900",
+      "webUrl": "https://www.migros.com.tr/yemek",
+      "appLinks": {
+        "ios": null,
+        "android": null,
+        "universal": true
+      },
+      "isActive": true,
+      "sortOrder": 40,
+      "allowedDomains": [
+        "migros.com.tr"
+      ]
+    },
+    {
+      "id": "tikla-gelsin",
+      "name": "Tıkla Gelsin",
+      "kind": "marketplace",
+      "logo": null,
+      "brandColor": "#E30613",
+      "webUrl": "https://www.tiklagelsin.com/",
+      "appLinks": {
+        "ios": null,
+        "android": null,
+        "universal": true
+      },
+      "isActive": true,
+      "sortOrder": 50,
+      "allowedDomains": [
+        "tiklagelsin.com"
+      ]
+    }
+  ]
+}

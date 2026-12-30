@@ -1,0 +1,42 @@
+/* GEÇİCİ PROTOTİP — Aşama 7.2.5 afiş alternatifleri */
+.bp-glow { position: absolute; right: -8%; top: 50%; width: 62%; aspect-ratio: 1; transform: translateY(-46%); border-radius: 50%; background: radial-gradient(closest-side, rgba(96, 168, 140, .34), rgba(96, 168, 140, 0) 100%); }
+.bp-glow--wide { width: 78%; right: -12%; }
+.bp-plate { position: absolute; aspect-ratio: 1; height: auto; filter: drop-shadow(0 10px 12px rgba(0, 18, 12, .42)); }
+/* H1 · tek tabak: afişin sağında, alt-sağdan hafif taşar; yazı alanına girmez */
+.bp-plate--solo { width: 44%; right: -5%; top: 50%; transform: translateY(-37%) rotate(-8deg); }
+/* H2 · sofra: önde ızgara tabağı, arkada küçük ikinci tabak */
+.bp-plate--front { width: 39%; right: -6%; bottom: -36%; transform: rotate(-8deg); }
+.bp-plate--back { width: 23%; right: 27%; top: -20%; transform: rotate(14deg); filter: drop-shadow(0 8px 10px rgba(0, 18, 12, .4)); }
+/* H3 · sahne: fotoğraf sağ panelde, marka dalgasıyla kesilir; kenarda ince turuncu çizgi */
+.bp-scene { position: absolute; inset: 0 0 0 50%; clip-path: ellipse(92% 150% at 100% 62%); }
+.bp-scene img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 92%; }
+.bp-scene:after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 92% 150% at 100% 62%, rgba(1, 45, 35, 0) 78%, rgba(1, 45, 35, .55) 100%); }
+.bp-scene svg { display: none; }
+
+.hm-weekly__media.is-proto { overflow: visible; }
+/* W1 · madalyon */
+.bw1 { position: absolute; right: 58px; top: 50%; width: 84px; height: 84px; transform: translateY(-50%); }
+.bw1__ring { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 50%; overflow: hidden; background: #0B3A2E; color: #E99A45; box-shadow: 0 0 0 3px #F7F4EC, 0 0 0 6px #0F4433, 0 0 0 7.5px #E99A45, 0 12px 18px rgba(0, 0, 0, .28); }
+.bw1__ring img { width: 100%; height: 100%; object-fit: cover; }
+.bw1__badge { position: absolute; left: -8px; top: -6px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #E99A45; color: #0B3A2E; font-weight: 800; font-size: 15px; box-shadow: 0 0 0 3px #0F4433; }
+.bw1.is-empty .bw1__ring { background: rgba(247, 244, 236, .06); box-shadow: 0 0 0 1.5px rgba(247, 244, 236, .0), 0 0 0 6px #0F4433; outline: 2px dashed rgba(247, 244, 236, .45); outline-offset: 3px; color: rgba(233, 154, 69, .9); }
+.bw1.is-empty .bw1__badge { background: #F7F4EC; }
+/* W2 · dalga panel */
+.bw2 { position: absolute; inset: 0 0 0 -4%; clip-path: ellipse(96% 160% at 100% 50%); background: linear-gradient(160deg, #1F6652, #0B3A2E); box-shadow: inset 3px 0 0 #E99A45; }
+.bw2 img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bw2__art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bw2__edge { display: none; }
+/* W3 · eğik kart */
+.bw3 { position: absolute; right: 56px; top: 50%; width: 96px; height: 76px; transform: translateY(-50%); }
+.bw3__card { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 14px; overflow: hidden; border: 3px solid #F7F4EC; background: #0B3A2E; color: #E99A45; transform: rotate(5deg); box-shadow: 0 12px 18px rgba(0, 0, 0, .3); }
+.bw3__card img { width: 100%; height: 100%; object-fit: cover; }
+.bw3__card--ghost { transform: rotate(-7deg) translate(-8px, 3px); border-color: rgba(247, 244, 236, .28); background: rgba(247, 244, 236, .06); box-shadow: none; }
+.bw3__star { position: absolute; right: -9px; top: -11px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #E99A45; color: #0B3A2E; box-shadow: 0 0 0 3px #0F4433; }
+.bw3.is-empty .bw3__card { border-style: dashed; border-width: 2px; border-color: rgba(247, 244, 236, .5); background: rgba(247, 244, 236, .05); box-shadow: none; }
+.bw3.is-empty .bw3__star { background: #F7F4EC; }
+@media (max-width: 359px) {
+  .bw1 { right: 50px; width: 68px; height: 68px; }
+  .bw3 { right: 46px; width: 70px; height: 56px; }
+  .bp-scene { left: 57%; }
+  .bp-plate--solo { width: 42%; right: -7%; }
+}

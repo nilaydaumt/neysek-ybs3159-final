@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "stage": "M27",
+    "checkedAt": "2026-12-15",
+    "note": "Yalnız Google Place ID ve NEYSEK'in kendi eşleştirme notu saklanır (Google politikası: Place ID süresiz saklanabilir). Puan, değerlendirme sayısı, yorum, Google'daki ad/adres metni SAKLANMAZ. 'confirmed' = Google kaydının adı ve adresi NEYSEK şube kaydıyla eşleşti; 'unverified' = eşleşme kesin değil, Place ID kullanılmaz (yanlış şube puanı gösterilmesin)."
+  },
+  "places": {
+    "bnd-palas-kahve": { "placeId": "ChIJUbL4tAnTtRQRV0hVpki98JM", "status": "confirmed", "note": "Ad ve adres (Cumhuriyet Meydanı No:1) eşleşti." },
+    "bnd-callia-coffee": { "placeId": "ChIJoW9NAT_TtRQRciyKOcb4KII", "status": "confirmed", "note": "Google'da ad \"Callia\"; adres Paşakent, eşleşti." },
+    "bnd-albatros-cafe": { "placeId": "ChIJeQs8JsTTtRQR6dGQAuznH1s", "status": "confirmed", "note": "Google'da ad \"Albatros nargile cafe\"; adres Atatürk Cd. No:9 D:3, eşleşti." },
+    "bnd-komagene-haydar-cavus": { "placeId": "ChIJd8j1wPrTtRQRHasrzWlzEew", "status": "confirmed", "note": "\"Bandırma Komagene (Haydarçavuş)\", İsmet İnönü Cd. No:15 — NEYSEK kaydıyla aynı. (Markanın sitesi kapı numarasını 27 yazıyor; kapı numarası hâlâ teyitsiz.)" },
+    "bnd-kurtulus-pide": { "placeId": "ChIJx_xZxUfTtRQRLG8N3hP73hg", "status": "confirmed", "note": "Ad ve adres (Paşamescit, Kurtuluş Cd. 77/A) eşleşti." },
+    "bnd-neya-street-food": { "placeId": "ChIJpzDK-uDTtRQRajXZM0O3aAA", "status": "confirmed", "note": "Ad ve mahalle (Hacı Yusuf) eşleşti." },
+    "bnd-liman-avm-burger-king": { "placeId": "ChIJ4013C8vTtRQR9UnQcY9y7Hw", "status": "confirmed", "note": "\"Burger King - Liman Avm\", Liman AVM adresi." },
+    "bnd-liman-avm-arbys": { "placeId": "ChIJOV2YekvTtRQR9oDhVWhggXk", "status": "confirmed", "note": "\"Arby's - Liman Avm\", 17 Eylül Mah." },
+    "bnd-liman-avm-popeyes": { "placeId": "ChIJj0Q6kRjTtRQRnppbQrTTUPQ", "status": "confirmed", "note": "\"Popeyes - Liman Avm\", 17 Eylül Mah." },
+    "bnd-liman-avm-baydoner": { "placeId": "ChIJP72Hl67TtRQRmTxvZstdDTo", "status": "confirmed", "note": "Google'da ad \"Bay Doner\"; adres Liman AVM, Gönen Yolu Cd. No:2." },
+    "bnd-liman-avm-pasaport-pizza": { "placeId": "ChIJCcu7ObDTtRQRgQREtF-i-40", "status": "confirmed", "note": "\"Pasaport Pizza Liman AVM\"." },
+    "bnd-liman-avm-mado": { "placeId": "ChIJYw_5WGLTtRQRTyLEbD19frM", "status": "confirmed", "note": "\"MADO Bandırma Liman Avm\" (Paşakent şubesi değil)." },
+    "bnd-liman-avm-bursa-kebap-evi": { "placeId": "ChIJC-tWjyfTtRQRHalNpwFB1VU", "status": "confirmed", "note": "\"Bursa Kebap Evi\", Liman AVM adresi." },
+    "bnd-liman-avm-tavada-tavuk": { "placeId": "ChIJV7SKOafTtRQRJllMRWhatTg", "status": "confirmed", "note": "\"Tavada Tavuk Bandırma\", Liman AVM Kat 2." },
+    "bnd-liman-avm-manti-keyfi": { "placeId": "ChIJn3hxYIjTtRQRnpp9LNKhwFo", "status": "confirmed", "note": "\"Mantı Keyfi Liman AVM\"." },
+    "bnd-liman-avm-kumpir-box": { "placeId": "ChIJP72Hl67TtRQRn7yR2WzXZk0", "status": "confirmed", "note": "\"Kumpir Box Liman AVM\"." },
+    "bnd-liman-avm-terra-pizza": { "placeId": null, "status": "unverified", "note": "Liman AVM'de bulunan kayıt \"Pizza Pizza\" adını taşıyor; Terra Pizza olduğu kesin değil. Place ID kullanılmıyor." },
+    "bnd-liman-avm-tatlises-cigkofte": { "placeId": null, "status": "unverified", "note": "Bulunan kaydın adresi ve konumu Liman AVM ile tutmuyor; kayıt eski/hatalı görünüyor. Place ID kullanılmıyor." },
+    "bnd-snack-rice-foods": { "placeId": null, "status": "unverified", "note": "Google'da bu adla Bandırma kaydı bulunamadı. NEYSEK kaydında açık adres de yok." },
+    "bnd-green-cafe": { "placeId": null, "status": "unverified", "note": "Bulunan kayıt \"Green Coffee\" (Saatçiler Cd.); NEYSEK kaydında açık adres olmadığı için aynı işletme olduğu doğrulanamadı." }
+  }
+}

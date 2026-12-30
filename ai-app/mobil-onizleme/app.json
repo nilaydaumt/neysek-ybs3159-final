@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "NEYSEK Önizleme",
+    "slug": "neysek-onizleme",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android"],
+    "backgroundColor": "#f7f4ec",
+    "androidStatusBar": { "barStyle": "dark-content", "backgroundColor": "#f7f4ec" }
+  }
+}

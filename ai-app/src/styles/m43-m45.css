@@ -1,0 +1,253 @@
+/* ───────── M43–M45 · Son görsel revizyonlar ─────────
+   M43 yerleşim (boşluk, sıkışma, kesilme) · M44 restoran kartı sadeleştirme · M45 ana sayfa afişleri.
+   V1 tasarımı korunur: yeni renk, yazı tipi ya da bileşen dili yok; yalnız ölçü ve aralık düzeltmeleri. */
+
+/* ── M43 · kutucuklu etiketlerde iç boşluk: metin kenara yapışmaz, gerekirse iki satıra iner ── */
+.fit {
+  max-width: 100%;
+  padding: 4px 10px;
+  line-height: 1.25;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: break-word;
+  border-radius: 12px;
+}
+.fit svg {
+  flex: none;
+}
+.dish-grid .dcard__body .fit,
+.home .h-scroll .dcard__body .fit {
+  padding: 4px 9px;
+  font-size: 12px;
+}
+/* Restoran detayındaki eylemler: "Bütçeme uygun" gibi uzun etiketler kenara sıkışmaz; kelime ortasından bölünmez */
+.vd-cta__row {
+  gap: 6px;
+}
+.vd-act {
+  min-height: 64px;
+  padding: 8px 6px;
+  font-size: 11.5px;
+  line-height: 1.2;
+}
+.vd-act span {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+  text-wrap: balance;
+}
+@media (max-width: 379px) {
+  /* Dar ekranda dört eylem iki satıra (2 × 2) iner: her kutuda rahat iç boşluk kalır */
+  .vd-cta__row {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .vd-act {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 8px;
+    min-height: 48px;
+    padding: 8px 12px;
+    font-size: 12.5px;
+    text-align: left;
+  }
+}
+/* Ana sayfa bütçe kartı: iki düğme dar ekranda kesilmez */
+.hm-budget__actions {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.hm-budget__actions .hm-btn {
+  min-width: 0;
+  padding-inline: 10px;
+}
+@media (max-width: 359px) {
+  .hm-budget__actions {
+    gap: 8px;
+  }
+  .hm-budget__actions .hm-btn {
+    gap: 6px;
+    font-size: 14.5px;
+  }
+}
+/* Bölüm başlıkları: başlık ile sağdaki bağlantı aynı satır hizasında; uzun başlık iki satıra inebilir */
+.hm-sec {
+  align-items: center;
+}
+.hm-sec__txt h2 {
+  text-wrap: balance;
+}
+.section-head {
+  gap: 8px 12px;
+}
+.section-head h2 {
+  min-width: 0;
+}
+/* Haftanın Öğrenci Dostu: iki bilgi kutusu satırı eşit paylaşır (boş üçüncü sütun kalmaz); katkı satırları taşmaz */
+.weekly__scores {
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+}
+.weekly__scores span {
+  padding: 10px 12px;
+}
+.contrib__label {
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+}
+.contrib__label > :first-child {
+  min-width: 0;
+}
+/* Bütçe hazır tutarları: dar ekranda çip içi boşluk korunur */
+@media (max-width: 359px) {
+  .ob.setup .preset-row {
+    gap: 6px;
+  }
+  .ob.setup .preset-row .chip {
+    padding-inline: 9px;
+    font-size: 13.5px;
+  }
+}
+/* Kaldırılan satırların bıraktığı boşluklar */
+.result-count:empty,
+.rcard__meta:empty,
+.rcard__rating:empty {
+  display: none;
+}
+.dx-chips-wrap + .dish-grid,
+.dx-chips-wrap + .sr-only + .dish-grid {
+  margin-top: 0;
+}
+
+/* ── M44 · restoran kartı: V1 kartı, daha az etiket ── */
+.rcard--v2 .rcard__body {
+  gap: 5px;
+  padding: 12px 16px 14px;
+}
+.rcard__meta {
+  gap: 4px 14px;
+  margin-top: 1px;
+  color: var(--slate);
+}
+.rcard__meta .meta {
+  min-width: 0;
+}
+.rcard__menu {
+  min-height: 22px;
+  background: transparent;
+  padding: 0;
+  font-weight: 500;
+  color: var(--slate);
+  opacity: .85;
+}
+/* Bölüm düzeyinde tek "örnek puan" bilgilendirmesi (kartlardaki tekrarlanan kutucukların yerine) */
+.sample-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--slate);
+}
+.sample-note svg {
+  flex: none;
+  color: var(--orange-700, #A85A12);
+}
+.hm-sec + .sample-note {
+  margin-top: -4px;
+}
+
+/* ── M45 · ana sayfa afişleri (kabuk, dalga, renkler ve carousel ölçüleri aynı) ── */
+/* Tabak çerçevesi inceltildi */
+.hm-plate {
+  border-width: .45cqw;
+  box-shadow: 0 1.8cqw 2.8cqw rgba(2, 30, 20, .42);
+}
+/* 4 · Keşfet: üç tabak birbirini kapatmaz; büyük pizza solda, iki küçük tabak sağda üst üste ve aralıklı */
+.hm-plate--pizza {
+  left: 53.5%;
+  top: 30%;
+  width: 25cqw;
+}
+.hm-plate--burger {
+  left: 80.5%;
+  top: 17%;
+  width: 15.5cqw;
+}
+.hm-plate--waffle {
+  left: 80.5%;
+  top: 59%;
+  width: 15.5cqw;
+}
+.hm-hero--discover .hm-hero__title--alt {
+  max-width: 47%;
+}
+.hm-hero--discover .hm-hero__sub {
+  max-width: 44cqw;
+}
+/* 3 · "Kararsız mısın?" tek satır; alt çizgi ve balon yok; maskot sağda dikey ortada */
+.hm-hero__title--ask {
+  max-width: 62%;
+}
+.hm-hero__one {
+  margin-left: .9cqw;
+  font-size: clamp(22px, 7vw, 31px);
+  font-size: 7.7cqw;
+  font-weight: 800;
+  letter-spacing: -.03em;
+  line-height: 1.05;
+  white-space: nowrap;
+  color: #F7F4EC;
+}
+.hm-hero__one .hm-hero__q {
+  margin-left: .2cqw;
+}
+.hm-hero__title--ask .hm-hero__sub {
+  margin-top: 1.9cqw;
+  max-width: none;
+  white-space: nowrap;
+  font-size: 3.7cqw;
+}
+.hm-hero__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2cqw;
+  margin: 3.1cqw 0 0 .9cqw;
+  padding: 1.9cqw 3.8cqw;
+  border-radius: 999px;
+  background: #F59A23;
+  color: #10312A;
+  font-family: var(--font-ui);
+  font-size: clamp(12px, 3.5vw, 15px);
+  font-size: 3.75cqw;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.1;
+  white-space: nowrap;
+  text-shadow: none;
+  box-shadow: 0 1.2cqw 2.2cqw rgba(2, 30, 20, .35);
+}
+.hm-hero--assistant .hm-hero__mascot {
+  left: 68.5%;
+  top: 52%;
+  width: 26cqw;
+}
+.hm-hero--assistant .hm-hero__mc {
+  width: 26cqw;
+  height: 29.12cqw;
+}
+/* Ekran okuyucu metni (örnek puan) yatay kaydırılan raylarda sayfa genişliğini büyütmesin */
+.rv-badge {
+  position: relative;
+}
+/* Yemek ızgarasında uygunluk etiketi tek satıra zorlanmaz (dar kartta kesiliyordu) */
+.dish-grid .dcard__body .fit {
+  white-space: normal;
+  max-width: 100%;
+}
+
+/* ── M47 · sade dil: boş kalan menü durum satırı yer kaplamaz ── */
+.menu-durum:empty {
+  display: none;
+}

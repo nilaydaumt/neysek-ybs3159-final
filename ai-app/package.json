@@ -1,0 +1,57 @@
+{
+  "name": "neysek-app",
+  "private": true,
+  "version": "0.7.0",
+  "description": "NEYSEK? — öğrenci dostu yemek ve bütçe planlama uygulaması (kaynak kod; 11_4 prototipinden taşındı).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:sunum": "vite --mode sunum",
+    "mobil": "node mobil-onizleme/baslat.mjs",
+    "build": "node scripts/doctor.mjs && tsc --noEmit && vite build && node scripts/check-secrets.mjs --dist dist",
+    "preview": "vite preview",
+    "build:share": "node scripts/build-share.mjs",
+    "typecheck": "tsc --noEmit && tsc -p server/tsconfig.json",
+    "test": "tsx --import ./tests/register-assets.mjs --test tests/*.test.ts",
+    "gorsel:ata": "tsx --import ./tests/register-assets.mjs scripts/gorsel-ata.ts",
+    "gorsel:temizle": "node scripts/gorsel-ustveri-temizle.mjs",
+    "server": "node server/src/index.ts",
+    "test:server": "node --test server/tests/*.test.ts",
+    "check:secrets": "node scripts/check-secrets.mjs",
+    "check:secrets:dist": "node scripts/check-secrets.mjs --dist",
+    "release:check": "npm run doctor && npm run check:secrets && npm run typecheck && npm test && npm run test:server && npm run build && npm run build:share && npm run check:demo-free && npm run check:secrets:dist",
+    "prepare": "node -e \"try{require('child_process').execSync('git config core.hooksPath .githooks',{stdio:'ignore'})}catch(e){}\"",
+    "db:verify": "bash scripts/verify-migrations.sh",
+    "teslimat:kontrol": "tsx scripts/teslimat-baglanti-kontrol.ts",
+    "build:share:demo": "node scripts/build-share.mjs --demo",
+    "build:admin": "node scripts/build-share.mjs --admin",
+    "build:sunum": "node scripts/sunum-fixture.ts --check && node scripts/build-share.mjs --sunum",
+    "sunum:fixture": "node scripts/sunum-fixture.ts",
+    "doctor": "node scripts/doctor.mjs",
+    "check:demo-free": "node scripts/check-demo-free.mjs",
+    "check:secrets:history": "node scripts/check-secrets.mjs --history",
+    "db:check": "node scripts/supabase-check.mjs",
+    "api:check": "node scripts/api-check.ts",
+    "ai:check": "node scripts/ai-check.ts",
+    "test:e2e": "playwright test",
+    "test:e2e:update": "playwright test --update-snapshots"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

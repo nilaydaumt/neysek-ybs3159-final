@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "kind": "bandirma-mahalleleri",
+  "stage": "M15",
+  "count": 55,
+  "source": "Bandırma Belediyesi — \"Muhtarlarımız\" sayfası (resmî belediye sitesi; 55 mahalle muhtarlığı, 2 sayfa)",
+  "sourceUrl": "https://www.bandirma.bel.tr/gunluk-bilgi/muhtarlar",
+  "secondarySource": "T.C. İçişleri Bakanlığı Mülki İdare Birimleri Envanteri — Wikipedia \"Bandırma\" maddesindeki 55 mahallelik liste (erişim 22 Mayıs 2023)",
+  "checkedAt": "2026-12-08",
+  "note": "İki liste 55/55 birebir eşleşti (yalnız yazım farkı; ör. Çakıl = Çakılköy, Sahil Yenice = Yenice, Yeşilçomlu = Yeşilçonlu). Görünen ad belediyenin yazımıdır; \"aka\" diğer kaynaktaki ve günlük yazımlardır (yalnız eşleştirme için). Yalnız mahalle ADLARI: sınır ya da koordinat içermez; mahalle merkezi uydurulmaz. 2012’den beri köyler de mahalle statüsündedir; liste kırsal mahalleleri de içerir."
+ },
+ "mahalleler": [
+  {
+   "name": "100. Yıl",
+   "aka": [
+    "Yüzüncü Yıl",
+    "Yüzüncüyıl",
+    "100.Yıl"
+   ]
+  },
+  {
+   "name": "17 Eylül",
+   "aka": [
+    "Onyedieylül",
+    "Onyedi Eylül",
+    "17Eylül"
+   ]
+  },
+  {
+   "name": "600 Evler",
+   "aka": [
+    "Altıyüzevler",
+    "Altıyüz Evler",
+    "600Evler"
+   ]
+  },
+  {
+   "name": "Akçapınar"
+  },
+  {
+   "name": "Aksakal"
+  },
+  {
+   "name": "Ayyıldız"
+  },
+  {
+   "name": "Bentbaşı"
+  },
+  {
+   "name": "Bereketli"
+  },
+  {
+   "name": "Beyköy"
+  },
+  {
+   "name": "Bezirci"
+  },
+  {
+   "name": "Çakıl",
+   "aka": [
+    "Çakılköy"
+   ]
+  },
+  {
+   "name": "Çalışkanlar"
+  },
+  {
+   "name": "Çarık",
+   "aka": [
+    "Çarıkköy"
+   ]
+  },
+  {
+   "name": "Çepni"
+  },
+  {
+   "name": "Çınarlı"
+  },
+  {
+   "name": "Çinge"
+  },
+  {
+   "name": "Dedeoba"
+  },
+  {
+   "name": "Dere"
+  },
+  {
+   "name": "Doğa"
+  },
+  {
+   "name": "Doğanpınar"
+  },
+  {
+   "name": "Doğruca"
+  },
+  {
+   "name": "Dutliman"
+  },
+  {
+   "name": "Edincik"
+  },
+  {
+   "name": "Emre"
+  },
+  {
+   "name": "Ergili"
+  },
+  {
+   "name": "Erikli"
+  },
+  {
+   "name": "Eski Ziraatlı",
+   "aka": [
+    "Eskiziraatli",
+    "Eskiziraatlı"
+   ]
+  },
+  {
+   "name": "Gölyaka"
+  },
+  {
+   "name": "Günaydın"
+  },
+  {
+   "name": "Hacı Yusuf",
+   "aka": [
+    "Hacıyusuf"
+   ]
+  },
+  {
+   "name": "Haydar Çavuş",
+   "aka": [
+    "Haydarçavuş"
+   ]
+  },
+  {
+   "name": "Hıdır",
+   "aka": [
+    "Hıdırköy"
+   ]
+  },
+  {
+   "name": "İhsaniye"
+  },
+  {
+   "name": "Karaçalılık"
+  },
+  {
+   "name": "Kayacık"
+  },
+  {
+   "name": "Kirazlı"
+  },
+  {
+   "name": "Külefli"
+  },
+  {
+   "name": "Kuşcenneti",
+   "aka": [
+    "Kuş Cenneti"
+   ]
+  },
+  {
+   "name": "Levent"
+  },
+  {
+   "name": "Mahbubeler"
+  },
+  {
+   "name": "Misakça"
+  },
+  {
+   "name": "Orhaniye"
+  },
+  {
+   "name": "Ömerli"
+  },
+  {
+   "name": "Paşabayır"
+  },
+  {
+   "name": "Paşakent"
+  },
+  {
+   "name": "Paşakonak"
+  },
+  {
+   "name": "Paşamescit"
+  },
+  {
+   "name": "Sahil Yenice",
+   "aka": [
+    "Yenice",
+    "Sahilyenice"
+   ]
+  },
+  {
+   "name": "Sunullah"
+  },
+  {
+   "name": "Şirinçavuş"
+  },
+  {
+   "name": "Yeni",
+   "aka": [
+    "Yeni Mahalle",
+    "Yenimahalle"
+   ]
+  },
+  {
+   "name": "Yeni Sığırcı",
+   "aka": [
+    "Yenisığırcı"
+   ]
+  },
+  {
+   "name": "Yeni Yenice",
+   "aka": [
+    "Yeniyenice"
+   ]
+  },
+  {
+   "name": "Yeni Ziraatlı",
+   "aka": [
+    "Yeniziraatli",
+    "Yeniziraatlı"
+   ]
+  },
+  {
+   "name": "Yeşilçomlu",
+   "aka": [
+    "Yeşilçonlu"
+   ]
+  }
+ ]
+}
