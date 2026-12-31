@@ -18,7 +18,7 @@ Yeni kaydın sayfa yenilendikten sonra korunması ve yinelenen bir isteğin ikin
 
 ## Gösterim ortamları
 
-- **Bağlantılı sürüm** dış uygulamadan gelen müşteri kaydını göstermek için kullanılır. Gösterimde yalnızca sentetik müşteri bilgileri kullanılmalıdır.
+- **Bağlantılı sürüm** ([`crm/NEYSEK_CRM_Supabase_Entegre.html`](../crm/NEYSEK_CRM_Supabase_Entegre.html)) dış uygulamadan gelen müşteri kaydını göstermek için kullanılır. Ortak Supabase veritabanındaki `crm_app_customers` fonksiyonunu, `crm` rolü atanmış bir hesabın oturumuyla çağırır; yalnız görünen ad ve kayıt tarihi alınır. Gösterimde yalnızca sentetik müşteri bilgileri kullanılmalıdır.
 - **Bağımsız HTML** sabit başlangıç değeriyle üretilen 800 sentetik müşteriyle çevrimdışı çalışır. Ortak sistemdeki yeni kayıtlar bu dosyaya otomatik eklenmez.
 - **Yerel SQL doğrulaması** referans şemayı bellekte sınar. Ortak veritabanında değişiklik yapmaz.
 

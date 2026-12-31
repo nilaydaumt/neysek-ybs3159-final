@@ -7,6 +7,14 @@
 
 **Hızlı demo** — Bu klasördeki [NEYSEK_CRM_Final_Enterprise_Tested.html](NEYSEK_CRM_Final_Enterprise_Tested.html) dosyasını Chrome ile açın. Terminal, internet ve API anahtarı gerekmez.
 
+**Supabase entegre sürüm** — [NEYSEK_CRM_Supabase_Entegre.html](NEYSEK_CRM_Supabase_Entegre.html) dosyasını Chrome ile açın ve bağlantı formunu doldurun:
+
+1. **Project URL:** `https://….supabase.co` biçimindeki proje adresi.
+2. **Publishable key:** Supabase'in herkese açık anahtarı. Gizli (secret / service_role) anahtar kabul edilmez.
+3. **E-posta ve şifre:** Supabase'de `app_metadata.roles` alanına `crm` (ya da `admin`) rolü atanmış bir hesap.
+
+Veritabanında [`../database/supabase-semasi.sql`](../database/supabase-semasi.sql) içindeki `crm_app_customers` fonksiyonu kurulu olmalıdır. Bu sürüm sentetik portföyün yanında, uygulamaya kayıt olan kullanıcıların yalnız görünen adını ve kayıt tarihini gösterir; bu kayıtlar grafik ve analizlere katılmaz. Şifre ve anahtar dosyada saklanmaz.
+
 [Test raporu](../docs/crm-test-raporu.md) · [Teknik belge](../docs/crm-teknik-dokumantasyon.md) · [CRM istemleri · PDF](../docs/crm-istemleri.pdf) · [Markdown](../docs/crm-istemleri.md)
 
 ## 1. NEYSEK? CRM sistemi nedir?
@@ -52,7 +60,7 @@ Panel geçerli planları, aktif bireyleri, ilk kez aktive olanları, tekrar kull
 
 ## 9. Yapay zekâ uygulamasıyla entegrasyon
 
-**Müşteri kaydı entegrasyonu tamamlandı.** CRM sorumlusu, yapay zekâ uygulamasında oluşturulan yeni müşteri kaydını ortak sürümde CRM üzerinden görüntüledi. Bu kontrolün kapsamı [entegrasyon raporunda](../docs/crm-entegrasyon-aciklamasi.md) açıklanmıştır. Çevrimdışı HTML sürümü kendi sentetik kayıtlarını kullanır.
+**Müşteri kaydı entegrasyonu tamamlandı.** CRM sorumlusu, yapay zekâ uygulamasında oluşturulan yeni müşteri kaydını ortak sürümde CRM üzerinden görüntüledi. Bu kontrolün kapsamı [entegrasyon raporunda](../docs/crm-entegrasyon-aciklamasi.md) açıklanmıştır. Bağlantılı sürüm bu klasördeki [NEYSEK_CRM_Supabase_Entegre.html](NEYSEK_CRM_Supabase_Entegre.html) dosyasıdır. Çevrimdışı HTML sürümü kendi sentetik kayıtlarını kullanır.
 
 ## 10. Yerel kurulum adımları
 

@@ -75,6 +75,7 @@ Menüler farklı sitelerde, QR kodlarda ve sosyal medyada dağınıktır; bütç
 |---|---|---|
 | **Web sitesi** | https://neysek-vercel.vercel.app | Vercel’de yayında |
 | **CRM** | [`crm/NEYSEK_CRM_Final_Enterprise_Tested.html`](crm/NEYSEK_CRM_Final_Enterprise_Tested.html) | Herkese açık canlı adresi yok; dosya indirilip Chrome ile açılan çevrimdışı demo |
+| **CRM (Supabase entegre)** | [`crm/NEYSEK_CRM_Supabase_Entegre.html`](crm/NEYSEK_CRM_Supabase_Entegre.html) | Herkese açık canlı adresi yok; Chrome ile açılır, ortak Supabase veritabanına bağlanır ([6.2](#62-crm)) |
 | **Yapay zekâ uygulaması** | — | Herkese açık canlı adresi yok; yerelde sunum kipinde çalışır ([6.3](#63-yapay-zekâ-uygulaması)) |
 
 ## 4. Ürünler ve bütünleşik yapı
@@ -95,7 +96,7 @@ Menüler farklı sitelerde, QR kodlarda ve sosyal medyada dağınıktır; bütç
                                                    CRM · müşteri ekranı
 ```
 
-**Entegrasyon durumu:** Uygulamada oluşturulan yeni müşteri kaydının bağlantılı CRM sürümünde görüntülendiği, CRM sorumlusu tarafından elle doğrulandı. Kapsam ve sınırları: [`docs/crm-entegrasyon-aciklamasi.md`](docs/crm-entegrasyon-aciklamasi.md). Depodaki çevrimdışı CRM demosu kendi sentetik verisiyle çalışır; ortak veritabanına bağlanmaz. Web sitesi ve uygulama aynı marka sistemini (renkler, Manrope ve Inter, logo) kullanır.
+**Entegrasyon durumu:** Uygulamada oluşturulan yeni müşteri kaydının bağlantılı CRM sürümünde görüntülendiği, CRM sorumlusu tarafından elle doğrulandı. Kapsam ve sınırları: [`docs/crm-entegrasyon-aciklamasi.md`](docs/crm-entegrasyon-aciklamasi.md). Bu bağlantılı sürüm depoda [`crm/NEYSEK_CRM_Supabase_Entegre.html`](crm/NEYSEK_CRM_Supabase_Entegre.html) dosyasıdır: uygulamaya kayıt olan kullanıcıları ortak Supabase veritabanından okur. Çevrimdışı CRM demosu ise kendi sentetik verisiyle çalışır; ortak veritabanına bağlanmaz. Web sitesi ve uygulama aynı marka sistemini (renkler, Manrope ve Inter, logo) kullanır.
 
 ## 5. Depo yapısı
 
@@ -110,6 +111,7 @@ neysek-ybs3159-final/
 │   ├── index.html  vite.config.js  build-offline.mjs
 │   ├── package.json  package-lock.json
 │   ├── NEYSEK_CRM_Final_Enterprise_Tested.html   Çevrimdışı demo
+│   ├── NEYSEK_CRM_Supabase_Entegre.html          Supabase'e bağlanan sürüm
 │   └── README.md
 ├── ai-app/                  Yapay zekâ uygulaması (React + Vite + TypeScript)
 │   ├── src/  server/  tests/  e2e/  scripts/  docs/
@@ -164,6 +166,8 @@ Tarayıcıda `http://localhost:8000` adresine gidin. Ayrıntılar: [`website/REA
 ### 6.2 CRM
 
 **Hızlı demo:** [`crm/NEYSEK_CRM_Final_Enterprise_Tested.html`](crm/NEYSEK_CRM_Final_Enterprise_Tested.html) dosyasını Chrome ile açın. Terminal ve internet gerekmez.
+
+**Supabase entegre sürüm:** [`crm/NEYSEK_CRM_Supabase_Entegre.html`](crm/NEYSEK_CRM_Supabase_Entegre.html) dosyasını Chrome ile açın. Bağlantı formuna Supabase proje adresini (`https://….supabase.co`), **Publishable key**'i ve `crm` rolü atanmış bir hesabın e-posta ve şifresini girin. Veritabanında [`database/supabase-semasi.sql`](database/supabase-semasi.sql) içindeki `crm_app_customers` fonksiyonu kurulu olmalıdır. Anahtar ve şifre dosyada saklanmaz; gizli (secret / service_role) anahtar kabul edilmez. İnternet bağlantısı gerekir.
 
 **Kaynaktan:**
 
@@ -276,6 +280,7 @@ Bütün demolar yalnız **sentetik ya da herkese açık** veriyle çalışır; h
 |---|---|---|---|
 | Web sitesi | https://neysek-vercel.vercel.app | Herkese açık, giriş yok | İşletmelerin herkese açık menüleri (4 Aralık 2026) |
 | CRM | `crm/NEYSEK_CRM_Final_Enterprise_Tested.html` | Chrome ile açın; demo yönetici rolüyle açılır, şifre yok | 800 sentetik müşteri, 2.500 plan, 6 kampanya, 120 destek talebi (sabit başlangıç değeri 20261205) |
+| CRM (Supabase entegre) | `crm/NEYSEK_CRM_Supabase_Entegre.html` | Chrome ile açın; proje adresi, Publishable key ve `crm` rolü atanmış bir hesapla bağlanılır. Erişim bilgileri depoda yer almaz | Sentetik portföy aynı; ek olarak uygulamaya kayıt olan kullanıcıların yalnız görünen adı ve kayıt tarihi gösterilir, bunlar analizlere katılmaz |
 | Yapay zekâ uygulaması | `npm run dev:sunum` | Sunum kipi hesap istemez; sunucuyla çalışan normal kipte **“Misafir olarak devam et”** seçilir | Depodaki katalog verisi; örnek değerlendirmeler “örnek” etiketlidir |
 
 > Demolarda gerçek isim, e-posta, telefon ya da şifre girmeyin.
